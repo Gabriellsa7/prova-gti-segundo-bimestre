@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resumo Gestão de Projetos</title>
+  <meta name="description" content="Resumo detalhado da primeira aula de Gestão de Projetos: conceitos, ciclo de vida, PMBOK, RACI, riscos e SCRUM.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn" id="menu-btn" aria-label="Abrir sumário">☰</button>
+  <div class="title">Gestão de Projetos — Resumo da 1ª Aula</div>
+  <button class="icon-btn" id="theme-btn" aria-label="Alternar tema">◐ Tema</button>
+  <div class="progress" id="progress"></div>
+</header>
+
+<div class="layout">
+  <nav class="sidebar" id="sidebar">
+    <h2>Sumário</h2>
+    <ol>
+      <li><a href="#projeto">O que é um projeto</a></li>
+      <li><a href="#projeto-processo">Projetos x Processos</a></li>
+      <li><a href="#fases">Fases de um projeto</a></li>
+      <li><a href="#variaveis">Variáveis do projeto</a></li>
+      <li><a href="#ciclo">Ciclo de vida detalhado</a></li>
+      <li><a href="#gestao">O que é Gestão de Projetos</a></li>
+      <li><a href="#pilares">PMBOK: pilares</a></li>
+      <li><a href="#areas">PMBOK: 10 áreas</a></li>
+      <li><a href="#fluxo">Fluxo de processos</a></li>
+      <li><a href="#ferramentas">RACI, Comunicação e Riscos</a></li>
+      <li><a href="#scrum">Software e SCRUM</a></li>
+      <li><a href="#revisao">Revisão para a prova</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <div class="eyebrow">GTI · 2º bimestre</div>
+      <h1>Introdução à Gestão de Projetos</h1>
+      <p>Resumo detalhado dos materiais da primeira aula: conceitos de projeto, ciclo de vida, as 10 áreas de conhecimento do PMBOK, o fluxo dos 49 processos, Matriz RACI, gestão de riscos e SCRUM.</p>
+      <ul class="sources">
+        <li>Introdução à Gestão de Projetos (texto)</li>
+        <li>Slides — Prof. Telmo Oliveira (IFS)</li>
+        <li>Fluxo de Processos PMBOK 6ª ed.</li>
+        <li>Complemento — Quadro</li>
+      </ul>
+    </div>
+
+    <!-- 1 -->
+    <section id="projeto">
+      <h2><span class="num">1</span>O que é um projeto</h2>
+      <div class="definition">Um <strong>projeto</strong> é um <strong>esforço temporário</strong> (com início e fim definidos) realizado para <strong>criar um produto, serviço ou resultado único</strong>.</div>
+      <ul>
+        <li><strong>Projetos fazem parte da nossa vida</strong>: realizar um sonho, planejar uma viagem, um casamento, concluir uma graduação.</li>
+        <li><strong>Metas se transformam em projetos</strong>: toda empresa tem metas, e para alcançá-las cria projetos.</li>
+        <li><strong>Atividades coordenadas e controladas</strong>: não é um conjunto solto de tarefas; tudo precisa ser organizado e acompanhado.</li>
+        <li><strong>Possui limitações</strong>: tempo, custo e recursos são sempre limitados.</li>
+        <li><strong>Planejamento é fundamental</strong>: sem ele o projeto não tem direção.</li>
+      </ul>
+      <h3>Exemplos de projetos</h3>
+      <ul>
+        <li>Dobrar (ou aumentar em 30%) o faturamento de uma loja;</li>
+        <li>Reduzir a evasão escolar em 10%;</li>
+        <li>Construir uma ponte ou um edifício;</li>
+        <li>Desenvolver uma pesquisa para uma vacina;</li>
+        <li>Fusão de duas organizações;</li>
+        <li>Aquisição ou criação de um novo sistema.</li>
+      </ul>
+      <div class="callout tip"><p>Todos os exemplos têm um <strong>objetivo específico</strong>, <strong>começo e fim</strong> e geram um <strong>resultado único</strong>.</p></div>
+    </section>
+
+    <!-- 2 -->
+    <section id="projeto-processo">
+      <h2><span class="num">2</span>Projetos x Processos</h2>
+      <p>Esta distinção costuma cair em prova:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th></th><th>Projeto</th><th>Processo (rotina/operação)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Duração</strong></td><td><strong>Temporário</strong> (início e fim)</td><td><strong>Contínuo / repetitivo</strong></td></tr>
+            <tr><td><strong>Resultado</strong></td><td><strong>Único / exclusivo</strong></td><td><strong>Padronizado / repetido</strong></td></tr>
+            <tr><td><strong>Exemplos</strong></td><td>Construir uma ponte, criar um sistema, desenvolver uma vacina</td><td>Pagamento de funcionários, fabricação de carros em linha de produção, realizar uma venda</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li><strong>Processo</strong> = algo que se repete sempre da mesma forma (rotina da empresa).</li>
+        <li><strong>Projeto</strong> = algo novo, feito uma vez, com objetivo definido.</li>
+      </ul>
+    </section>
+
+    <!-- 3 -->
+    <section id="fases">
+      <h2><span class="num">3</span>Fases de um projeto</h2>
+      <div class="phases">
+        <div class="phase"><div class="step">1</div><h4>Iniciar</h4><p>Ideias iniciais — o que se quer alcançar.</p></div>
+        <div class="phase"><div class="step">2</div><h4>Planejar</h4><p>Viabilidade, custos e prazos.</p></div>
+        <div class="phase"><div class="step">3</div><h4>Executar / Controlar</h4><p>Realizar o trabalho; o controle acontece durante todo o projeto.</p></div>
+        <div class="phase"><div class="step">4</div><h4>Finalizar</h4><p>Lições aprendidas e comemoração.</p></div>
+      </div>
+      <div class="callout"><p>“Quanto mais controlado, mais sucesso o projeto terá!”</p></div>
+      <p>Nos slides as fases aparecem separadas como: <strong>Iniciação, Planejamento, Execução, Controle e Finalização</strong>.</p>
+    </section>
+
+    <!-- 4 -->
+    <section id="variaveis">
+      <h2><span class="num">4</span>Variáveis do projeto (restrição tripla)</h2>
+      <div class="grid">
+        <div class="card"><h4>Escopo</h4><p>O que fazer e o que <strong>não</strong> fazer — os limites do trabalho.</p></div>
+        <div class="card"><h4>Tempo</h4><p>O prazo para realizar o projeto.</p></div>
+        <div class="card"><h4>Custo</h4><p>O orçamento disponível.</p></div>
+      </div>
+      <p>Essas variáveis estão <strong>interligadas</strong>: se uma muda, as outras são afetadas. Ex.: aumentar o escopo normalmente aumenta o tempo e o custo.</p>
+      <p>No material complementar aparece o <strong>triângulo do projeto</strong>: <strong>Escopo</strong> no centro, <strong>Tempo</strong> e <strong>Custos</strong> nos lados e <strong>Qualidade</strong> na base. Em volta ficam <strong>Integração, Comunicações e Riscos</strong>, apoiados por <strong>Recursos Humanos</strong> e <strong>Aquisições</strong>. Outra versão mostra <em>Scope</em> no centro com <em>Time</em>, <em>Resource</em> e <em>Quality</em> nas pontas.</p>
+    </section>
+
+    <!-- 5 -->
+    <section id="ciclo">
+      <h2><span class="num">5</span>Ciclo de vida do projeto (detalhado)</h2>
+      <p>Cada fase tem uma metáfora que ajuda a lembrar seu propósito:</p>
+      <div class="grid">
+        <div class="card">
+          <div class="meta">“Definir o destino”</div>
+          <h4>Iniciação</h4>
+          <ul>
+            <li>Identificação das <strong>necessidades</strong>;</li>
+            <li>Elaboração de <strong>ideias</strong>;</li>
+            <li>Definição de <strong>soluções para os problemas</strong>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="meta">“Traçar o caminho”</div>
+          <h4>Planejamento</h4>
+          <ul>
+            <li>Detalhamento das <strong>metas e objetivos</strong> (a partir da proposta inicial);</li>
+            <li>Definição do <strong>gerente de projeto</strong>;</li>
+            <li>Detalhamento das atividades e <strong>estrutura analítica do projeto</strong> (etapas) → <strong>cronograma</strong>;</li>
+            <li>Determinação dos resultados: entregas e <strong>marcos do projeto</strong>;</li>
+            <li>Planejamento da equipe: habilidades, contratação, participação <em>full time</em>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="meta">“Manter o rumo”</div>
+          <h4>Execução</h4>
+          <ul>
+            <li>Executar as atividades previstas e programadas;</li>
+            <li><strong>Comunicação</strong> entre a equipe (atrasos, atividades sem clareza, conflitos);</li>
+            <li><strong>Monitoramento</strong> das atividades (status);</li>
+            <li><strong>Reprogramação</strong> do projeto (ações corretivas);</li>
+            <li>Aceleração das atividades atrasadas.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="meta">“Apurar e aprender”</div>
+          <h4>Finalização</h4>
+          <ul>
+            <li><strong>Realocação da equipe</strong> para outras atividades;</li>
+            <li><strong>Memória técnica</strong> (lições aprendidas);</li>
+            <li>Comemoração.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 -->
+    <section id="gestao">
+      <h2><span class="num">6</span>O que é Gestão de Projetos</h2>
+      <div class="definition"><strong>Gestão de Projetos</strong> é a aplicação de <strong>conhecimentos, habilidades, ferramentas e técnicas</strong> às atividades do projeto a fim de <strong>cumprir os seus requisitos</strong>.</div>
+      <div class="grid">
+        <div class="card">
+          <h4>Benefícios</h4>
+          <ul>
+            <li>Cumprir os objetivos do projeto;</li>
+            <li>Satisfazer as expectativas das partes interessadas;</li>
+            <li>Resolver problemas e questões;</li>
+            <li>Aumentar a chance de sucesso;</li>
+            <li>Otimizar os recursos organizacionais.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Desafios</h4>
+          <ul>
+            <li><strong>Produto:</strong> definir os requisitos e construir a solução;</li>
+            <li><strong>Equipe:</strong> mobilização, direção e monitoramento;</li>
+            <li><strong>Comunicação:</strong> expectativas, avanços e gestão de mudanças.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 -->
+    <section id="pilares">
+      <h2><span class="num">7</span>PMBOK: pilares estratégicos</h2>
+      <p>O <strong>PMBOK</strong> (<em>Project Management Body of Knowledge</em> — Guia do Conjunto de Conhecimentos em Gerenciamento de Projetos) é publicado pelo <strong>PMI</strong> (<em>Project Management Institute</em>) e reúne as boas práticas da área.</p>
+      <ol>
+        <li><strong>Previsibilidade para ambientes complexos</strong> — monitora e antecipa problemas.</li>
+        <li><strong>Padroniza a forma de trabalhar</strong> — evita ruídos e inconsistências.</li>
+        <li><strong>Melhora a tomada de decisão</strong> — com informações críticas organizadas (escopo, riscos, prazos), reduz percepções subjetivas e o “achismo”.</li>
+        <li><strong>Aumenta a visibilidade do projeto</strong> — indicadores e acompanhamento contínuo.</li>
+      </ol>
+    </section>
+
+    <!-- 8 -->
+    <section id="areas">
+      <h2><span class="num">8</span>PMBOK: as 10 áreas de conhecimento</h2>
+      <p>Clique em cada área para ver os detalhes.</p>
+
+      <details class="area" open>
+        <summary><span class="n">1</span>Gerenciamento da Integração</summary>
+        <div class="body">
+          <ul>
+            <li><strong>Integração = unificação, consolidação e articulação.</strong></li>
+            <li>Combina as várias partes do projeto para que todos trabalhem rumo a um <strong>objetivo comum</strong>.</li>
+            <li>Exige escolhas sobre <strong>alocação de recursos</strong>, concessões entre objetivos e alternativas conflitantes.</li>
+            <li>A <strong>comunicação</strong> é essencial: distribuir recursos, equilibrar demandas, alinhar prazos, gerenciar mudanças.</li>
+            <li>É <strong>papel do gerente de projetos</strong> garantir que os componentes funcionem juntos.</li>
+            <li>Habilidades: <strong>negociação</strong>, gestão de conflitos de interesse, boa comunicação, organização e familiaridade técnica com o produto.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="area">
+        <summary><span class="n">2</span>Gerenciamento do Escopo</summary>
+        <div class="body">
+          <ul>
+            <li>Garante que o projeto inclua <strong>todo o trabalho necessário e somente o necessário</strong>.</li>
+            <li>Objetivo: <strong>definir e controlar</strong> o que faz parte do projeto, evitando que o escopo se expanda com o tempo (<em>scope creep</em>).</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="area">
+        <summary><span class="n">3</span>Gerenciamento do Cronograma (Tempo)</summary>
+        <div class="body">
+          <ul>
+            <li>Mantém uma <strong>sequência de eventos precisa e atualizada</strong>.</li>
+            <li>Busca o cumprimento dos prazos, podendo haver <strong>ajustes</strong> se necessário.</li>
+            <li>Estima as <strong>tarefas, recursos e durações</strong> para que o projeto termine no prazo.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="area">
+        <summary><span class="n">4</span>Gerenciamento dos Custos</summary>
+        <div class="body">
+          <ul>
+            <li>Envolve <strong>estimativas, orçamentos e controle dos custos</strong>.</li>
+            <li>Objetivo: terminar <strong>dentro do orçamento aprovado</strong>, mantendo mão de obra, materiais e equipamentos dentro do planejado.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="area">
+        <summary><span class="n">5</span>Gerenciamento da Qualidade</summary>
+        <div class="body">
+          <ul>
+            <li>Define <strong>políticas, objetivos, requisitos e responsabilidades</strong> de qualidade para que o projeto atenda às necessidades para as quais foi criado.</li>
+            <li>Promove a <strong>melhoria contínua</strong> dos processos.</li>
+            <li>Ferramentas:
+              <ul>
+                <li><strong>Ciclo PDCA</strong> — Plan (planejar), Do (executar), Check/Control (verificar), Act (agir);</li>
+                <li><strong>Análise SWOT</strong> — Forças, Fraquezas, Oportunidades e Ameaças;</li>
+                <li><strong>Diagrama de Pareto</strong> — 80% dos problemas vêm de 20% das causas.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="area">
+        <summary><span class="n">6</span>Gerenciamento dos Recursos (Recursos Humanos)</summary>
+        <div class="body">
+          <ul>
+            <li>Organiza e gerencia a <strong>equipe do projeto</strong>.</li>
+            <li>Descreve as <strong>necessidades de pessoal</strong>, capacidades e habilidades.</li>
+            <li>Foco: aproveitar ao máximo o conhecimento e a experiência de cada pessoa.</li>
+            <li><strong>Envolver a equipe desde o início</strong> agrega conhecimento e fortalece o comprometimento.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="area">
+        <summary><span class="n">7</span>Gerenciamento das Comunicações</summary>
+        <div class="body">
+          <p>Garante que as informações do projeto sejam <strong>geradas, coletadas, distribuídas, armazenadas, recuperadas e organizadas</strong> de maneira oportuna e apropriada.</p>
+        </div>
+      </details>
+
+      <details class="area">
+        <summary><span class="n">8</span>Gerenciamento dos Riscos</summary>
+        <div class="body">
+          <ul>
+            <li>Planejamento, identificação, análise, <strong>plano de resposta</strong> e monitoramento dos riscos (incertezas).</li>
+            <li><strong>“Melhor prevenir do que remediar!”</strong></li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Risco</th><th>Problema</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Pode</strong> ocorrer (futuro)</td><td><strong>Está</strong> ocorrendo (presente)</td></tr>
+                <tr><td>Gerenciável</td><td>Solucionável</td></tr>
+                <tr><td>É <strong>identificado</strong></td><td>É <strong>descoberto</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Risco ≠ problema, mas um <strong>risco pode se tornar um problema</strong>.</p>
+          <p><strong>Objetivos:</strong> aumentar a probabilidade e o impacto dos eventos <strong>positivos</strong> e reduzir a probabilidade e o impacto dos eventos <strong>negativos</strong>.</p>
+        </div>
+      </details>
+
+      <details class="area">
+        <summary><span class="n">9</span>Gerenciamento das Aquisições</summary>
+        <div class="body">
+          <ul>
+            <li>Processos para <strong>comprar ou adquirir</strong> produtos, serviços ou resultados externos ao projeto, incluindo a <strong>gestão de contratos</strong>.</li>
+            <li>Define <strong>o que será adquirido e como</strong>.</li>
+            <li>Escolher o <strong>fornecedor</strong> e formalizar um <strong>contrato</strong> com valor, penalidades, condição de pagamento e cronograma.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="area">
+        <summary><span class="n">10</span>Gerenciamento das Partes Interessadas</summary>
+        <div class="body">
+          <ul>
+            <li><strong>Identificação, planejamento, engajamento e gerenciamento</strong> das partes interessadas.</li>
+            <li><strong>Stakeholders</strong> = pessoas/organizações afetadas pelo projeto ou que podem afetá-lo (clientes, patrocinadores, equipe, fornecedores, usuários…).</li>
+            <li>Objetivo: <strong>aumentar o apoio e o comprometimento</strong>, gerenciando suas expectativas.</li>
+          </ul>
+        </div>
+      </details>
+
+      <div class="callout tip"><p><strong>Para memorizar:</strong> Integração, Escopo, Cronograma, Custos, Qualidade, Recursos, Comunicações, Riscos, Aquisições, Partes interessadas.</p></div>
+    </section>
+
+    <!-- 9 -->
+    <section id="fluxo">
+      <h2><span class="num">9</span>Fluxo de processos do PMBOK (6ª edição)</h2>
+      <p>O PMBOK 6ª edição tem <strong>49 processos</strong> em <strong>5 grupos</strong>. O número antes de cada processo indica a área: 4 Integração · 5 Escopo · 6 Cronograma · 7 Custos · 8 Qualidade · 9 Recursos · 10 Comunicações · 11 Riscos · 12 Aquisições · 13 Partes interessadas.</p>
+
+      <div class="groups">
+        <div class="group">
+          <header>Iniciação <span>2</span></header>
+          <ul>
+            <li><b>4.1</b> Desenvolver o Termo de Abertura</li>
+            <li><b>13.1</b> Identificar as Partes Interessadas</li>
+          </ul>
+        </div>
+
+        <div class="group">
+          <header>Planejamento <span>24</span></header>
+          <ul>
+            <li><b>4.2</b> Desenvolver o Plano de Gerenciamento do Projeto</li>
+            <li><b>5.1</b> Planejar o gerenciamento do escopo</li>
+            <li><b>5.2</b> Coletar os requisitos</li>
+            <li><b>5.3</b> Definir o escopo</li>
+            <li><b>5.4</b> Criar a EAP</li>
+            <li><b>6.1</b> Planejar o gerenciamento do cronograma</li>
+            <li><b>6.2</b> Definir as atividades</li>
+            <li><b>6.3</b> Sequenciar as atividades</li>
+            <li><b>6.4</b> Estimar as durações</li>
+            <li><b>6.5</b> Desenvolver o cronograma</li>
+            <li><b>7.1</b> Planejar o gerenciamento dos custos</li>
+            <li><b>7.2</b> Estimar os custos</li>
+            <li><b>7.3</b> Determinar o orçamento</li>
+            <li><b>8.1</b> Planejar o gerenciamento da qualidade</li>
+            <li><b>9.1</b> Planejar o gerenciamento dos recursos</li>
+            <li><b>9.2</b> Estimar os recursos das atividades</li>
+            <li><b>10.1</b> Planejar o gerenciamento das comunicações</li>
+            <li><b>11.1</b> Planejar o gerenciamento dos riscos</li>
+            <li><b>11.2</b> Identificar os riscos</li>
+            <li><b>11.3</b> Análise qualitativa dos riscos</li>
+            <li><b>11.4</b> Análise quantitativa dos riscos</li>
+            <li><b>11.5</b> Planejar as respostas aos riscos</li>
+            <li><b>12.1</b> Planejar o gerenciamento das aquisições</li>
+            <li><b>13.2</b> Planejar o engajamento das partes interessadas</li>
+          </ul>
+        </div>
+
+        <div class="group">
+          <header>Execução <span>10</span></header>
+          <ul>
+            <li><b>4.3</b> Orientar e gerenciar o trabalho do projeto</li>
+            <li><b>4.4</b> Gerenciar o conhecimento do projeto</li>
+            <li><b>8.2</b> Gerenciar a qualidade</li>
+            <li><b>9.3</b> Adquirir recursos</li>
+            <li><b>9.4</b> Desenvolver a equipe</li>
+            <li><b>9.5</b> Gerenciar a equipe</li>
+            <li><b>10.2</b> Gerenciar as comunicações</li>
+            <li><b>11.6</b> Implementar respostas a riscos</li>
+            <li><b>12.2</b> Conduzir as aquisições</li>
+            <li><b>13.3</b> Gerenciar o engajamento das partes interessadas</li>
+          </ul>
+        </div>
+
+        <div class="group">
+          <header>Monitoramento e Controle <span>12</span></header>
+          <ul>
+            <li><b>4.5</b> Monitorar e controlar o trabalho do projeto</li>
+            <li><b>4.6</b> Realizar o controle integrado de mudanças</li>
+            <li><b>5.5</b> Validar o escopo</li>
+            <li><b>5.6</b> Controlar o escopo</li>
+            <li><b>6.6</b> Controlar o cronograma</li>
+            <li><b>7.4</b> Controlar os custos</li>
+            <li><b>8.3</b> Controlar a qualidade</li>
+            <li><b>9.6</b> Controlar os recursos</li>
+            <li><b>10.3</b> Monitorar as comunicações</li>
+            <li><b>11.7</b> Monitorar os riscos</li>
+            <li><b>12.3</b> Controlar as aquisições</li>
+            <li><b>13.4</b> Monitorar o engajamento das partes interessadas</li>
+          </ul>
+        </div>
+
+        <div class="group">
+          <header>Encerramento <span>1</span></header>
+          <ul>
+            <li><b>4.7</b> Encerrar o projeto ou fase</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout tip"><p>A <strong>Integração</strong> aparece em <strong>todos</strong> os grupos (é ela que “costura” o projeto), e o <strong>Planejamento</strong> é o grupo com mais processos, reforçando que <strong>planejamento é fundamental</strong>.</p></div>
+    </section>
+
+    <!-- 10 -->
+    <section id="ferramentas">
+      <h2><span class="num">10</span>Ferramentas complementares</h2>
+
+      <h3>Matriz RACI (área de Recursos)</h3>
+      <p>Define <strong>quem faz o quê</strong> em cada atividade. Melhora a comunicação, a transparência, a colaboração e a eficiência.</p>
+      <div class="grid">
+        <div class="card"><h4><span class="tag r">R</span> Responsible</h4><p><strong>Responsável:</strong> quem <strong>executa</strong> a tarefa.</p></div>
+        <div class="card"><h4><span class="tag a">A</span> Accountable</h4><p><strong>Aprovador:</strong> responde pela entrega e tem a decisão final. <strong>Apenas um A por atividade.</strong></p></div>
+        <div class="card"><h4><span class="tag c">C</span> Consulted</h4><p><strong>Consultado:</strong> ouvido antes da decisão/execução — comunicação de <strong>mão dupla</strong>.</p></div>
+        <div class="card"><h4><span class="tag i">I</span> Informed</h4><p><strong>Informado:</strong> apenas atualizado sobre o andamento — comunicação de <strong>mão única</strong>.</p></div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="raci">
+          <thead><tr><th>Atividade</th><th>Diretor</th><th>Gerente</th><th>Analista</th><th>Assistente</th></tr></thead>
+          <tbody>
+            <tr><td>Planejar e aprovar o calendário</td><td><span class="tag a">A</span></td><td><span class="tag r">R</span></td><td><span class="tag c">C</span></td><td><span class="tag i">I</span></td></tr>
+            <tr><td>Desenhar o novo sistema</td><td><span class="tag i">I</span></td><td><span class="tag a">A</span></td><td><span class="tag r">R</span></td><td><span class="tag i">I</span></td></tr>
+            <tr><td>Desenvolver o software</td><td><span class="tag i">I</span></td><td><span class="tag a">A</span></td><td><span class="tag r">R</span></td><td><span class="tag i">I</span></td></tr>
+            <tr><td>Corrigir falhas</td><td><span class="tag i">I</span></td><td><span class="tag a">A</span></td><td><span class="tag r">R</span></td><td><span class="tag i">I</span></td></tr>
+            <tr><td>Validar última versão</td><td><span class="tag c">C</span></td><td><span class="tag a">R/A</span></td><td><span class="tag c">C</span></td><td><span class="tag i">I</span></td></tr>
+            <tr><td>Testar</td><td><span class="tag i">I</span></td><td><span class="tag a">A</span></td><td><span class="tag r">R</span></td><td><span class="tag c">C</span></td></tr>
+            <tr><td>Lançar o novo sistema</td><td><span class="tag a">R/A</span></td><td><span class="tag c">C</span></td><td><span class="tag i">I</span></td><td><span class="tag i">I</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><p><strong>Leitura:</strong> em “Desenvolver o software”, o Analista executa (R), o Gerente aprova e responde pela entrega (A), e Diretor e Assistente apenas são informados (I).</p></div>
+
+      <h3>Plano de Comunicação do Projeto</h3>
+      <p>Tabela que organiza as comunicações do projeto:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Tipo de comunicação</th><th>Objetivo</th><th>Dono</th><th>Meio</th><th>Frequência</th><th>Entregas</th></tr></thead>
+          <tbody><tr><td>Reunião de status</td><td>Informar o andamento</td><td>Gerente do projeto</td><td>Videoconferência</td><td>Semanal</td><td>Ata / relatório</td></tr></tbody>
+        </table>
+      </div>
+      <p style="color:var(--muted);font-size:14px">A linha acima é só ilustrativa; o material mostra apenas o cabeçalho.</p>
+
+      <h3>Níveis de criticidade de riscos</h3>
+      <div class="grid">
+        <div class="card" style="border-left:4px solid var(--bad)"><h4>Alta criticidade</h4><p>Reuniões <strong>frequentes</strong>, <strong>reserva de contingência</strong> (recursos guardados para imprevistos e perdas prováveis) e monitoramento rigoroso do <strong>caminho crítico</strong> e dos riscos.</p></div>
+        <div class="card" style="border-left:4px solid var(--warn)"><h4>Média criticidade</h4><p>Acompanhamento <strong>periódico padrão</strong>, <strong>marcos de controle</strong> definidos e mitigação direcionada aos principais gargalos.</p></div>
+        <div class="card" style="border-left:4px solid var(--good)"><h4>Baixa criticidade</h4><p>Acompanhamento <strong>leve</strong>, processos simplificados e revisão espaçada, para não sobrecarregar o <strong>PMO</strong> ou o time.</p></div>
+      </div>
+    </section>
+
+    <!-- 11 -->
+    <section id="scrum">
+      <h2><span class="num">11</span>Gestão de Projetos de Software e SCRUM</h2>
+      <p>O <strong>SCRUM</strong> é um <strong>framework ágil</strong> muito usado em projetos de software, com ciclos curtos e entregas incrementais.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h4>Artefatos</h4>
+          <ul>
+            <li><strong>Product Backlog:</strong> lista de itens/histórias a implementar no produto.</li>
+            <li><strong>Sprint:</strong> ciclo de trabalho de <strong>2 a 4 semanas</strong>.</li>
+            <li><strong>Sprint Backlog:</strong> histórias selecionadas para a sprint.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Papéis</h4>
+          <ul>
+            <li><strong>Product Owner (PO):</strong> pessoa de negócio; define e prioriza o product backlog.</li>
+            <li><strong>Dev Team:</strong> realiza o trabalho da sprint.</li>
+            <li><strong>Scrum Master:</strong> facilitador (coach); remove obstáculos.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Reuniões</h4>
+          <ul>
+            <li><strong>Sprint Planning:</strong> define a próxima sprint e a alocação da equipe.</li>
+            <li><strong>Daily Scrum:</strong> reunião curta pela manhã sobre o andamento.</li>
+            <li><strong>Sprint Review:</strong> ao fim da sprint, mostra ao PO o que foi feito.</li>
+            <li><strong>Retrospective:</strong> pontos positivos e negativos de cada sprint.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>Desafios</h3>
+      <ul>
+        <li><strong>Cultura organizacional:</strong> resistência, treinamento insuficiente, pouca participação da liderança, design organizacional, falta de confiança.</li>
+        <li><strong>Implantação</strong> (saída do método tradicional): estruturar a mudança (de uma vez ou em fases) — <em>“Invista tempo!”</em></li>
+        <li><strong>Não é “receita de bolo”:</strong> adaptar à organização mantendo <strong>transparência, adaptação e inspeção</strong> — <em>“Adapte sem medo!”</em></li>
+        <li><strong>Gestão da sprint:</strong> mudanças não devem atropelar as sprints; o backlog deve ser bem gerenciado — <em>“Cuidado com o caos!”</em></li>
+        <li><strong>O PO deve existir de verdade:</strong> uma pessoa (não um comitê), que decide e é ativa — <em>“Dinamismo!”</em></li>
+      </ul>
+
+      <h3>Mitos x Verdades</h3>
+      <div class="myth"><div class="no">❌ Agilidade é entregar mais rápido.</div><div class="yes">✅ Agilidade é se <strong>adaptar às mudanças</strong>.</div></div>
+      <div class="myth"><div class="no">❌ Ágil dispensa disciplina e documentação.</div><div class="yes">✅ Agilidade <strong>precisa de disciplina</strong>; documentação e rotinas continuam, com mais flexibilidade.</div></div>
+      <div class="myth"><div class="no">❌ É fácil de implementar.</div><div class="yes">✅ Exige mudança cultural e esforço.</div></div>
+      <div class="myth"><div class="no">❌ É só para gente jovem.</div><div class="yes">✅ Qualquer equipe pode usar.</div></div>
+    </section>
+
+    <!-- 12 -->
+    <section id="revisao">
+      <h2><span class="num">12</span>Revisão rápida para a prova</h2>
+      <ul class="review">
+        <li><strong>Projeto</strong> = esforço <strong>temporário</strong> para um resultado <strong>único</strong>. <strong>Processo</strong> = rotina <strong>repetitiva</strong>.</li>
+        <li><strong>Fases:</strong> Iniciação → Planejamento → Execução → (Controle o tempo todo) → Finalização.</li>
+        <li><strong>Metáforas:</strong> Definir o destino · Traçar o caminho · Manter o rumo · Apurar e aprender.</li>
+        <li><strong>Variáveis:</strong> Escopo, Tempo e Custo (+ Qualidade).</li>
+        <li><strong>Gestão de Projetos</strong> = aplicar conhecimentos, habilidades, ferramentas e técnicas para cumprir os requisitos.</li>
+        <li><strong>PMBOK</strong> (PMI) → 10 áreas, 5 grupos, 49 processos (6ª ed.).</li>
+        <li><strong>Escopo</strong> = todo o trabalho necessário e <strong>somente</strong> o necessário.</li>
+        <li><strong>Risco</strong> (pode ocorrer, identificado) ≠ <strong>Problema</strong> (está ocorrendo, descoberto).</li>
+        <li><strong>Qualidade</strong> → PDCA, SWOT, Pareto.</li>
+        <li><strong>RACI</strong> → R executa · A aprova (só um) · C é consultado (mão dupla) · I é informado (mão única).</li>
+        <li><strong>Criticidade de riscos:</strong> alta (reuniões frequentes + contingência) · média (periódico + marcos) · baixa (leve).</li>
+        <li><strong>SCRUM:</strong> Product Backlog, Sprint, Sprint Backlog · PO, Dev Team, Scrum Master · Planning, Daily, Review, Retrospective.</li>
+        <li><strong>Agilidade ≠ velocidade</strong>: é adaptação às mudanças, com disciplina.</li>
+      </ul>
+    </section>
+
+    <footer>Resumo de estudo · Gestão de Projetos · 1ª aula</footer>
+  </main>
+</div>
+
+<script>
+  // Tema claro/escuro
+  (function () {
+    var root = document.documentElement;
+    try { var saved = localStorage.getItem("theme"); if (saved) root.setAttribute("data-theme", saved); } catch (e) {}
+    document.getElementById("theme-btn").addEventListener("click", function () {
+      var current = root.getAttribute("data-theme") || "dark";
+      var next = current === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+  })();
+
+  // Menu mobile
+  document.getElementById("menu-btn").addEventListener("click", function () {
+    document.body.classList.toggle("menu-open");
+  });
+  document.querySelectorAll(".sidebar a").forEach(function (a) {
+    a.addEventListener("click", function () { document.body.classList.remove("menu-open"); });
+  });
+
+  // Barra de progresso + item ativo no sumário
+  var links = Array.prototype.slice.call(document.querySelectorAll(".sidebar a"));
+  var sections = links.map(function (a) { return document.querySelector(a.getAttribute("href")); });
+  function onScroll() {
+    var h = document.documentElement;
+    var pct = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight) * 100;
+    document.getElementById("progress").style.width = pct + "%";
+    var idx = 0;
+    sections.forEach(function (s, i) { if (s && s.getBoundingClientRect().top < 120) idx = i; });
+    links.forEach(function (a, i) { a.classList.toggle("active", i === idx); });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+</script>
+</body>
+</html>
