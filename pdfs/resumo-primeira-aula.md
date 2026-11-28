@@ -127,6 +127,30 @@ Cada fase tem uma "metáfora" que ajuda a lembrar seu propósito:
 | Execução | Manter o rumo | Executar, comunicar, monitorar, corrigir |
 | Finalização | Apurar e aprender | Lições aprendidas, realocar equipe, comemorar |
 
+### 5.5 Gráfico: intensidade das fases ao longo do tempo ⚠️ (pode cair na prova!)
+
+![Gráfico de intensidade das fases do projeto ao longo do tempo](grafico-fases-projeto.jpg)
+
+**Como ler:** o eixo horizontal é o **tempo** (do início ao fim do projeto) e o eixo vertical é a **intensidade** (esforço, atividade, recursos usados). Cada curva mostra quanto de cada fase está acontecendo em cada momento.
+
+| Curva | Quando acontece | O que o formato mostra |
+|---|---|---|
+| **Iniciação** | Logo no começo | Pico **curto e baixo**, cai rápido. Depois que o projeto é autorizado, ela praticamente acaba. |
+| **Planejamento** | Começa junto com a iniciação, pico antes da execução | Sobe forte no início e depois cai, mas **não zera**: o projeto é replanejado até quase o fim (planejamento contínuo). |
+| **Execução** | Meio do projeto | É a **curva mais alta**: fase de maior esforço, mais pessoas, mais tempo e mais custo. |
+| **Controle** | Do início ao fim | Curva **baixa e achatada que atravessa todo o projeto**: o controle nunca para ("quanto mais controlado, mais sucesso"). |
+| **Encerramento** | Só no final | Começa quando a execução diminui, tem um pico e termina junto com o projeto. |
+
+**Ideias principais para explicar na prova:**
+
+1. **As fases se sobrepõem**: uma não espera a outra terminar para começar (por exemplo, o planejamento continua durante a execução).
+2. **A execução é a fase de maior intensidade**: é onde se concentram o trabalho e os gastos.
+3. **O controle acontece durante todo o projeto**, com intensidade mais constante.
+4. **A iniciação é curta e o encerramento fica no final**, mas ambos são essenciais: um autoriza o projeto, o outro registra as lições aprendidas.
+5. **Todas as curvas começam e terminam em zero**, porque o projeto é **temporário** (tem início e fim).
+
+> **Resposta modelo:** "O gráfico mostra a intensidade de cada fase ao longo do tempo. A iniciação ocorre no começo e dura pouco; o planejamento atinge seu pico antes da execução, mas continua até o fim; a execução é a fase de maior esforço; o controle acompanha o projeto inteiro; e o encerramento acontece no final. As fases se sobrepõem, ou seja, não são totalmente sequenciais."
+
 ---
 
 ## 6. O que é Gestão de Projetos
@@ -369,6 +393,7 @@ O **SCRUM** é um **framework ágil** muito usado em projetos de software. Ele t
 - **Fases:** Iniciação → Planejamento → Execução → (Controle durante todo o projeto) → Finalização.
 - **Metáforas:** Definir o destino / Traçar o caminho / Manter o rumo / Apurar e aprender.
 - **Variáveis:** Escopo, Tempo e Custo (+ Qualidade no centro do triângulo).
+- **Gráfico das fases:** fases se sobrepõem; execução é o pico mais alto; controle vai do início ao fim; planejamento continua durante o projeto.
 - **Gestão de Projetos** = aplicar conhecimentos, habilidades, ferramentas e técnicas para cumprir os requisitos.
 - **PMBOK** (do PMI) → **10 áreas de conhecimento**, **5 grupos de processos**, **49 processos** (6ª edição).
 - **Escopo** = todo o trabalho necessário e **somente** o necessário.

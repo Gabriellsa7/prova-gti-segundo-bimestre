@@ -261,6 +261,53 @@ tr:last-child td { border-bottom: none; }
 .phase h4 { margin: 2px 0 4px; font-size: 16px; }
 .phase p { margin: 0; font-size: 14px; color: var(--muted); }
 
+/* Expandable phase cards */
+.hint { color: var(--muted); font-size: 14px; margin-bottom: 4px; }
+details.phase { padding: 0; }
+details.phase summary { list-style: none; cursor: pointer; padding: 14px; position: relative; }
+details.phase summary::-webkit-details-marker { display: none; }
+details.phase summary::after {
+  content: "+";
+  position: absolute;
+  top: 10px; right: 14px;
+  font-size: 22px;
+  color: var(--accent);
+}
+details.phase[open] summary::after { content: "–"; }
+details.phase[open] { grid-column: 1 / -1; }
+details.phase .more {
+  border-top: 1px solid var(--border);
+  margin: 0 14px;
+  padding: 12px 0 4px;
+  font-size: 15px;
+}
+details.phase .more p { color: var(--text); font-size: 15px; margin-bottom: 8px; }
+
+/* Phase chart */
+.chart {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+}
+.chart svg { width: 100%; height: auto; display: block; }
+.chart figcaption { color: var(--muted); font-size: 13px; text-align: center; margin-top: 6px; }
+.axis { stroke: var(--muted); stroke-width: 2; }
+.axis-head { fill: var(--muted); }
+.axis-label { fill: var(--text); font-size: 15px; font-weight: 700; font-family: var(--font); }
+.curve { fill: none; stroke-width: 4; stroke-linecap: round; }
+.lbl { font-size: 15px; font-weight: 600; font-family: var(--font); }
+.c-init { --c: #3fb7a8; }
+.c-plan { --c: #4ea1ff; }
+.c-exec { --c: #8b8fff; }
+.c-ctrl { --c: #ff6b6b; }
+.c-end  { --c: #3ecf6a; }
+.curve.c-init, .curve.c-plan, .curve.c-exec, .curve.c-ctrl, .curve.c-end { stroke: var(--c); }
+.l-init { fill: #3fb7a8; } .l-plan { fill: #4ea1ff; } .l-exec { fill: #8b8fff; } .l-ctrl { fill: #ff6b6b; } .l-end { fill: #3ecf6a; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 8px; }
+h4.sub { font-size: 16px; margin: 20px 0 8px; }
+
 /* Knowledge areas (details) */
 details.area {
   border: 1px solid var(--border);

@@ -24,7 +24,7 @@
       <li><a href="#projeto-processo">Projetos x Processos</a></li>
       <li><a href="#fases">Fases de um projeto</a></li>
       <li><a href="#variaveis">Variáveis do projeto</a></li>
-      <li><a href="#ciclo">Ciclo de vida detalhado</a></li>
+      <li><a href="#ciclo">Ciclo de vida + gráfico</a></li>
       <li><a href="#gestao">O que é Gestão de Projetos</a></li>
       <li><a href="#pilares">PMBOK: pilares</a></li>
       <li><a href="#areas">PMBOK: 10 áreas</a></li>
@@ -94,11 +94,78 @@
     <!-- 3 -->
     <section id="fases">
       <h2><span class="num">3</span>Fases de um projeto</h2>
+      <p class="hint">Toque em cada fase para ver a explicação completa.</p>
       <div class="phases">
-        <div class="phase"><div class="step">1</div><h4>Iniciar</h4><p>Ideias iniciais — o que se quer alcançar.</p></div>
-        <div class="phase"><div class="step">2</div><h4>Planejar</h4><p>Viabilidade, custos e prazos.</p></div>
-        <div class="phase"><div class="step">3</div><h4>Executar / Controlar</h4><p>Realizar o trabalho; o controle acontece durante todo o projeto.</p></div>
-        <div class="phase"><div class="step">4</div><h4>Finalizar</h4><p>Lições aprendidas e comemoração.</p></div>
+        <details class="phase">
+          <summary><div class="step">1</div><h4>Iniciar</h4><p>Ideias iniciais — o que se quer alcançar.</p></summary>
+          <div class="more">
+            <p><strong>Metáfora:</strong> “Definir o destino”.</p>
+            <p>É o ponto de partida. Aqui se descobre <strong>por que</strong> o projeto existe e <strong>aonde</strong> se quer chegar.</p>
+            <ul>
+              <li>Identificar a <strong>necessidade</strong> ou o problema a resolver;</li>
+              <li>Levantar <strong>ideias</strong> e possíveis soluções;</li>
+              <li>Definir o <strong>objetivo geral</strong> do projeto;</li>
+              <li>Identificar as <strong>partes interessadas</strong> (PMBOK 13.1);</li>
+              <li>Elaborar o <strong>Termo de Abertura</strong> (PMBOK 4.1), documento que <strong>autoriza formalmente</strong> o projeto.</li>
+            </ul>
+            <p><strong>Resultado:</strong> o projeto é aprovado e passa a existir oficialmente.</p>
+            <p><strong>Exemplo:</strong> uma loja quer aumentar o faturamento em 30% → surge a ideia de criar uma loja virtual.</p>
+          </div>
+        </details>
+        <details class="phase">
+          <summary><div class="step">2</div><h4>Planejar</h4><p>Viabilidade, custos e prazos.</p></summary>
+          <div class="more">
+            <p><strong>Metáfora:</strong> “Traçar o caminho”.</p>
+            <p>Define <strong>como</strong> chegar ao destino. É a fase com mais processos no PMBOK (24 de 49), por isso “planejamento é fundamental”.</p>
+            <ul>
+              <li>Estudar a <strong>viabilidade</strong> do projeto;</li>
+              <li>Detalhar metas e o <strong>escopo</strong> (o que fazer e o que não fazer);</li>
+              <li>Montar a <strong>EAP</strong> e o <strong>cronograma</strong> de atividades;</li>
+              <li>Estimar <strong>custos</strong> e definir o <strong>orçamento</strong>;</li>
+              <li>Definir o <strong>gerente</strong> e planejar a <strong>equipe</strong>;</li>
+              <li>Definir entregas e <strong>marcos</strong>, planejar <strong>riscos</strong> e <strong>comunicação</strong>.</li>
+            </ul>
+            <p><strong>Resultado:</strong> o Plano de Gerenciamento do Projeto. O planejamento não termina aqui: ele continua em menor intensidade durante o projeto (replanejamento).</p>
+            <p><strong>Exemplo:</strong> definir que a loja virtual terá catálogo e pagamento online, em 4 meses, com orçamento de R$ 50 mil.</p>
+          </div>
+        </details>
+        <details class="phase">
+          <summary><div class="step">3</div><h4>Executar / Controlar</h4><p>Realizar o trabalho; o controle acontece durante todo o projeto.</p></summary>
+          <div class="more">
+            <p><strong>Metáfora:</strong> “Manter o rumo”.</p>
+            <p><strong>Execução</strong> é colocar o plano em prática. É a fase de <strong>maior esforço</strong>, que mais consome tempo, pessoas e dinheiro.</p>
+            <ul>
+              <li>Executar as atividades programadas;</li>
+              <li>Manter a <strong>comunicação</strong> da equipe (atrasos, dúvidas, conflitos);</li>
+              <li>Conduzir aquisições e gerenciar a equipe.</li>
+            </ul>
+            <p><strong>Controle</strong> é comparar o <strong>planejado com o realizado</strong> o tempo todo, do início ao fim do projeto:</p>
+            <ul>
+              <li><strong>Monitorar</strong> o status das atividades;</li>
+              <li>Aplicar <strong>ações corretivas</strong> e reprogramar o projeto;</li>
+              <li><strong>Acelerar</strong> atividades atrasadas;</li>
+              <li>Controlar escopo, cronograma, custos, qualidade e riscos.</li>
+            </ul>
+            <p>“Quanto mais controlado, mais sucesso o projeto terá!”</p>
+            <p><strong>Exemplo:</strong> a equipe desenvolve o site; o gerente vê que o pagamento atrasou uma semana e realoca um desenvolvedor.</p>
+          </div>
+        </details>
+        <details class="phase">
+          <summary><div class="step">4</div><h4>Finalizar</h4><p>Lições aprendidas e comemoração.</p></summary>
+          <div class="more">
+            <p><strong>Metáfora:</strong> “Apurar e aprender”.</p>
+            <p>Encerra formalmente o projeto (PMBOK 4.7 — Encerrar o projeto ou fase).</p>
+            <ul>
+              <li>Entregar o resultado e obter o <strong>aceite</strong>;</li>
+              <li>Encerrar <strong>contratos</strong> com fornecedores;</li>
+              <li>Registrar a <strong>memória técnica</strong> (lições aprendidas: o que deu certo e errado);</li>
+              <li><strong>Realocar a equipe</strong> para outras atividades;</li>
+              <li><strong>Comemorar</strong> o resultado.</li>
+            </ul>
+            <p><strong>Por que importa:</strong> as lições aprendidas evitam repetir os mesmos erros nos próximos projetos.</p>
+            <p><strong>Exemplo:</strong> a loja virtual entra no ar, a equipe registra que subestimou o prazo do pagamento online e comemora o lançamento.</p>
+          </div>
+        </details>
       </div>
       <div class="callout"><p>“Quanto mais controlado, mais sucesso o projeto terá!”</p></div>
       <p>Nos slides as fases aparecem separadas como: <strong>Iniciação, Planejamento, Execução, Controle e Finalização</strong>.</p>
@@ -173,6 +240,60 @@
           </tbody>
         </table>
       </div>
+
+      <h3 id="grafico">Gráfico: intensidade das fases ao longo do tempo</h3>
+      <div class="callout warn"><p><strong>Pode cair na prova!</strong> O professor pode pedir para explicar este gráfico.</p></div>
+      <figure class="chart">
+        <svg viewBox="0 0 800 340" role="img" aria-label="Gráfico de intensidade das fases do projeto ao longo do tempo: iniciação, planejamento, execução, controle e encerramento">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,0 L10,5 L0,10 z" class="axis-head"/>
+            </marker>
+          </defs>
+          <line x1="60" y1="290" x2="785" y2="290" class="axis" marker-end="url(#arrow)"/>
+          <line x1="60" y1="290" x2="60" y2="20" class="axis" marker-end="url(#arrow)"/>
+          <text x="785" y="318" class="axis-label" text-anchor="end">Tempo</text>
+          <text x="30" y="160" class="axis-label" text-anchor="middle" transform="rotate(-90 30 160)">Intensidade</text>
+
+          <path class="curve c-init" d="M64,290 C100,200 115,126 140,126 C175,126 210,230 241,290"/>
+          <path class="curve c-plan" d="M90,290 C170,180 250,91 321,91 C400,91 450,190 520,240 C590,285 650,288 692,290"/>
+          <path class="curve c-exec" d="M144,290 C250,280 330,74 482,74 C620,74 640,180 700,250 C730,285 745,290 751,290"/>
+          <path class="curve c-ctrl" d="M81,290 C200,240 380,198 498,198 C560,198 600,200 650,225 C700,255 735,280 755,290"/>
+          <path class="curve c-end" d="M524,290 C580,220 640,168 680,168 C725,168 745,240 758,290"/>
+
+          <text x="140" y="112" class="lbl l-init" text-anchor="middle">Iniciação</text>
+          <text x="321" y="77" class="lbl l-plan" text-anchor="middle">Planejamento</text>
+          <text x="482" y="60" class="lbl l-exec" text-anchor="middle">Execução</text>
+          <text x="560" y="188" class="lbl l-ctrl" text-anchor="middle">Controle</text>
+          <text x="690" y="154" class="lbl l-end" text-anchor="middle">Encerramento</text>
+        </svg>
+        <figcaption>Nível de esforço de cada grupo de processos durante o ciclo de vida do projeto.</figcaption>
+      </figure>
+
+      <p><strong>Como ler:</strong> o eixo horizontal é o <strong>tempo</strong> (do início ao fim do projeto) e o eixo vertical é a <strong>intensidade</strong> (esforço, atividade, recursos usados). Cada curva mostra quanto de cada fase está acontecendo em cada momento.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Curva</th><th>Quando acontece</th><th>O que o formato mostra</th></tr></thead>
+          <tbody>
+            <tr><td><span class="dot c-init"></span><strong>Iniciação</strong></td><td>Logo no começo</td><td>Pico <strong>curto e baixo</strong>, cai rápido. Depois que o projeto é autorizado, ela praticamente acaba.</td></tr>
+            <tr><td><span class="dot c-plan"></span><strong>Planejamento</strong></td><td>Começa junto com a iniciação, pico antes da execução</td><td>Sobe forte no início e depois cai, mas <strong>não zera</strong>: o projeto é replanejado até quase o fim (planejamento contínuo).</td></tr>
+            <tr><td><span class="dot c-exec"></span><strong>Execução</strong></td><td>Meio do projeto</td><td>É a <strong>curva mais alta</strong>: fase de maior esforço, mais pessoas, mais tempo e mais custo.</td></tr>
+            <tr><td><span class="dot c-ctrl"></span><strong>Controle</strong></td><td>Do início ao fim</td><td>Curva <strong>baixa e achatada que atravessa todo o projeto</strong>: o controle nunca para (“quanto mais controlado, mais sucesso”).</td></tr>
+            <tr><td><span class="dot c-end"></span><strong>Encerramento</strong></td><td>Só no final</td><td>Começa quando a execução diminui, tem um pico e termina junto com o projeto.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="sub">Ideias principais para explicar na prova</h4>
+      <ol>
+        <li><strong>As fases se sobrepõem</strong>: uma não espera a outra terminar para começar (por exemplo, o planejamento continua durante a execução).</li>
+        <li><strong>A execução é a fase de maior intensidade</strong>: é onde se concentram o trabalho e os gastos.</li>
+        <li><strong>O controle acontece durante todo o projeto</strong>, com intensidade mais constante.</li>
+        <li><strong>A iniciação é curta e o encerramento fica no final</strong>, mas ambos são essenciais: um autoriza o projeto, o outro registra as lições aprendidas.</li>
+        <li><strong>Todas as curvas começam e terminam em zero</strong>, porque o projeto é <strong>temporário</strong> (tem início e fim).</li>
+      </ol>
+      <div class="callout"><p><strong>Resposta modelo:</strong> “O gráfico mostra a intensidade de cada fase ao longo do tempo. A iniciação ocorre no começo e dura pouco; o planejamento atinge seu pico antes da execução, mas continua até o fim; a execução é a fase de maior esforço; o controle acompanha o projeto inteiro; e o encerramento acontece no final. As fases se sobrepõem, ou seja, não são totalmente sequenciais.”</p></div>
     </section>
 
     <!-- 6 -->
@@ -539,6 +660,7 @@
         <li><strong>Fases:</strong> Iniciação → Planejamento → Execução → (Controle o tempo todo) → Finalização.</li>
         <li><strong>Metáforas:</strong> Definir o destino · Traçar o caminho · Manter o rumo · Apurar e aprender.</li>
         <li><strong>Variáveis:</strong> Escopo, Tempo e Custo (+ Qualidade).</li>
+        <li><strong>Gráfico das fases:</strong> fases se sobrepõem; execução é o pico mais alto; controle vai do início ao fim; planejamento continua durante o projeto.</li>
         <li><strong>Gestão de Projetos</strong> = aplicar conhecimentos, habilidades, ferramentas e técnicas para cumprir os requisitos.</li>
         <li><strong>PMBOK</strong> (PMI) → 10 áreas, 5 grupos, 49 processos (6ª ed.).</li>
         <li><strong>Escopo</strong> = todo o trabalho necessário e <strong>somente</strong> o necessário.</li>
