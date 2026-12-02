@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Resumo Gestão de Projetos</title>
-  <meta name="description" content="Resumo detalhado da primeira aula de Gestão de Projetos: conceitos, ciclo de vida, PMBOK, RACI, riscos e SCRUM.">
+  <meta name="description" content="Resumo detalhado da primeira aula de Gestão de Projetos: conceitos, ciclo de vida, PMBOK, RACI, riscos, SCRUM, CMM e CMMI.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -31,6 +31,7 @@
       <li><a href="#fluxo">Fluxo de processos</a></li>
       <li><a href="#ferramentas">RACI, Comunicação e Riscos</a></li>
       <li><a href="#scrum">Software e SCRUM</a></li>
+      <li><a href="#cmmi">CMM e CMMI</a></li>
       <li><a href="#revisao">Revisão para a prova</a></li>
     </ol>
   </nav>
@@ -39,12 +40,13 @@
     <div class="hero">
       <div class="eyebrow">GTI · 2º bimestre</div>
       <h1>Introdução à Gestão de Projetos</h1>
-      <p>Resumo detalhado dos materiais da primeira aula: conceitos de projeto, ciclo de vida, as 10 áreas de conhecimento do PMBOK, o fluxo dos 49 processos, Matriz RACI, gestão de riscos e SCRUM.</p>
+      <p>Resumo detalhado dos materiais da primeira aula: conceitos de projeto, ciclo de vida, as 10 áreas de conhecimento do PMBOK, o fluxo dos 49 processos, Matriz RACI, gestão de riscos, SCRUM e os modelos de maturidade CMM e CMMI.</p>
       <ul class="sources">
         <li>Introdução à Gestão de Projetos (texto)</li>
         <li>Slides — Prof. Telmo Oliveira (IFS)</li>
         <li>Fluxo de Processos PMBOK 6ª ed.</li>
         <li>Complemento — Quadro</li>
+        <li>Vídeos — CMM e CMMI</li>
       </ul>
     </div>
 
@@ -267,6 +269,13 @@
           <text x="560" y="188" class="lbl l-ctrl" text-anchor="middle">Controle</text>
           <text x="690" y="154" class="lbl l-end" text-anchor="middle">Encerramento</text>
         </svg>
+        <ul class="chart-legend" aria-hidden="true">
+          <li><span class="dot c-init"></span>Iniciação</li>
+          <li><span class="dot c-plan"></span>Planejamento</li>
+          <li><span class="dot c-exec"></span>Execução</li>
+          <li><span class="dot c-ctrl"></span>Controle</li>
+          <li><span class="dot c-end"></span>Encerramento</li>
+        </ul>
         <figcaption>Nível de esforço de cada grupo de processos durante o ciclo de vida do projeto.</figcaption>
       </figure>
 
@@ -653,8 +662,172 @@
     </section>
 
     <!-- 12 -->
+    <section id="cmmi">
+      <h2><span class="num">12</span>CMM e CMMI (aulas em vídeo)</h2>
+      <p style="color:var(--muted);font-size:14px">Resumo das transcrições dos dois vídeos da pasta <code>videos/</code>. Onde o vídeo foi incompleto ou a transcrição errou um nome, a correção está indicada.</p>
+
+      <h3>Por que esses modelos existem</h3>
+      <p>Imagine contratar uma empresa para criar um site ou aplicativo e receber <strong>prazos não cumpridos</strong>, <strong>gastos excessivos</strong> por falta de planejamento financeiro e um <strong>software desorganizado</strong>. O CMM e o CMMI foram criados para evitar isso: eles <strong>medem e orientam a maturidade</strong> de quem desenvolve software, para que o cliente (por exemplo, um órgão público) não arrisque tempo e dinheiro comprando um software que não funciona ou não tem a qualidade desejada.</p>
+
+      <h3>CMM: Capability Maturity Model</h3>
+      <div class="definition"><strong>CMM</strong> (<em>Capability Maturity Model</em>, ou <strong>Modelo de Maturidade da Capacidade</strong>) é o modo de <strong>medir a maturidade de uma empresa</strong> no desenvolvimento e na administração de software. Ele traça planos para a <strong>evolução</strong> da empresa.</div>
+      <ul>
+        <li>Na área de software, o nome correto é <strong>SW-CMM</strong>, porque depois foram criados CMMs para outras áreas.</li>
+        <li>É um modelo de <strong>capacitação dos processos de desenvolvimento de software</strong>.</li>
+        <li>Foi desenvolvido pelo <strong>SEI</strong> (<em>Software Engineering Institute</em>, Instituto de Engenharia de Software) da <strong>Universidade Carnegie Mellon</strong> (Pittsburgh, Pensilvânia, EUA). A transcrição escreve “CEI”, mas a sigla certa é SEI.</li>
+        <li>Foi patrocinado pelo <strong>Departamento de Defesa dos EUA</strong> (mais especificamente a <strong>Força Aérea</strong>), que queria <strong>avaliar a capacidade dos fornecedores de software</strong>.</li>
+        <li>O projeto foi liderado por <strong>Watts Humphrey</strong>, engenheiro de hardware que antes chefiava o desenvolvimento de software da <strong>IBM</strong>.</li>
+      </ul>
+
+      <h3>Empresa imatura x empresa madura</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th></th><th><strong>Organização imatura</strong></th><th><strong>Organização madura</strong> (o objetivo)</th></tr></thead>
+          <tbody>
+            <tr><td>Processo</td><td>Improvisado, imprevisível, sem controle (“caótico”)</td><td>Controlado, definido e com qualidade muito boa</td></tr>
+            <tr><td>Papéis</td><td>Indefinidos; dependem de “heróis” que apagam incêndios</td><td><strong>Papéis e responsabilidades bem definidos</strong></td></tr>
+            <tr><td>Histórico</td><td>Sem registros; não dá para medir evolução</td><td><strong>Base histórica</strong>: registro das atividades para medir e verificar a evolução do desempenho</td></tr>
+            <tr><td>Comunicação</td><td>Descoordenada</td><td><strong>Comunicação efetiva</strong> entre o gerente e toda a equipe</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Linha do tempo do CMM</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Data</th><th>Fato</th></tr></thead>
+          <tbody>
+            <tr><td>Década de 1980 / 1986</td><td>Início dos trabalhos de criação do CMM</td></tr>
+            <tr><td>Junho de 1987</td><td>Primeira descrição do modelo de maturidade do processo de software</td></tr>
+            <tr><td>Setembro de 1987</td><td>Versão preliminar do <strong>questionário de maturidade</strong></td></tr>
+            <tr><td>Agosto de 1991</td><td><strong>CMM 1.0</strong>, a primeira versão publicada</td></tr>
+            <tr><td>1993</td><td><strong>CMM 1.1</strong>, versão melhorada</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>O SW-CMM foi um <strong>sucesso</strong>, mas era <strong>específico para software</strong>. Por isso surgiram outros CMMs:</p>
+      <ul>
+        <li><strong>P-CMM (People-CMM):</strong> recursos humanos;</li>
+        <li><strong>SA-CMM:</strong> aquisição de software;</li>
+        <li><strong>SE-CMM:</strong> engenharia de sistemas.</li>
+      </ul>
+      <div class="callout"><p><strong>Problema:</strong> cada modelo usava <strong>termos diferentes</strong>, o que dificultava aplicar vários CMMs juntos na mesma empresa. Foi isso que motivou a criação do <strong>CMMI</strong>.</p></div>
+
+      <h3>Os 5 níveis de maturidade do CMM (SW-CMM)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Nível</th><th>Processo</th><th>Áreas-chave de processo (KPAs)</th><th>Pessoas</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1 – Inicial</strong></td><td><strong>Imprevisível e sem controle</strong> (caótico)</td><td><strong>Não tem KPAs</strong>: o trabalho é feito de qualquer maneira</td><td>“<strong>Heróis</strong>” individuais apagando incêndios e controlando crises; disciplinas descoordenadas</td></tr>
+            <tr><td><strong>2 – Repetível</strong></td><td><strong>Disciplinado</strong>, com regras</td><td><strong>Planejamento de projetos</strong>, <strong>gerenciamento de requisitos</strong> (atividades bem controladas)</td><td>Apoio administrativo, mais comprometimento</td></tr>
+            <tr><td><strong>3 – Definido</strong></td><td><strong>Consistente e padronizado</strong></td><td>Engenharia de produto de software, <strong>coordenação intergrupos</strong>, revisões (por pares), <strong>programa de treinamento</strong></td><td><strong>Treinamento planejado</strong>; grupos bem definidos trabalhando juntos</td></tr>
+            <tr><td><strong>4 – Gerenciado</strong></td><td><strong>Previsível e controlado</strong>: sabe-se as datas e aonde se vai chegar</td><td><strong>Gerenciamento quantitativo do processo</strong>, gerenciamento da qualidade</td><td>Forte senso de trabalho em equipe</td></tr>
+            <tr><td><strong>5 – Otimizado</strong></td><td><strong>Continuamente melhorado</strong>: qualidade excelente</td><td><strong>Prevenção de defeitos</strong>, <strong>gerenciamento de mudança de tecnologia</strong>, gerenciamento de mudança de processo</td><td>Equipe integrada e <strong>todos envolvidos na melhoria do processo</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout tip"><p><strong>Chave do nível 5:</strong> melhoria <strong>contínua</strong> do processo. Compare o 1 (<strong>imprevisível</strong>) com o 4 (<strong>previsível</strong>). <strong>KPA</strong> = <em>Key Process Area</em> (área-chave de processo).</p></div>
+
+      <h3>CMMI: Capability Maturity Model Integration</h3>
+      <div class="definition"><strong>CMMI</strong> (<em>Capability Maturity Model Integration</em>, ou <strong>Modelo de Capacitação e Maturidade Integrado</strong>) é um <strong>conjunto de boas práticas</strong> que orienta a implementação de atividades para alcançar <strong>metas pré-estabelecidas</strong>, <strong>aumentando a maturidade organizacional</strong> e ajudando a obter os resultados esperados pela área de TI.</div>
+      <ul>
+        <li>O <strong>“I” significa Integração</strong>: o CMMI juntou os vários CMMs num modelo só, facilitando a implantação.</li>
+        <li>É o <strong>sucessor do CMM</strong>. Tem origem em <strong>três modelos</strong>: <strong>SW-CMM</strong> (software), <strong>EIA-SECM</strong> (engenharia de sistemas) e <strong>IPD-CMM</strong> (desenvolvimento integrado de produto).</li>
+        <li>Integra disciplinas como <strong>engenharia de software</strong> e <strong>engenharia de sistemas</strong> (que vale para qualquer sistema, não só computacional), além do <strong>desenvolvimento integrado do produto e do processo</strong>.</li>
+        <li>Usa a <strong>colaboração dos stakeholders</strong> para satisfazer os requisitos e as expectativas dos clientes, e também controla as <strong>fontes de aquisição</strong> (fornecedores).</li>
+        <li>O CMMI <strong>descreve orientações</strong> para definir e implantar processos. Ele <strong>não descreve os processos propriamente ditos</strong> (diz <em>o que</em> fazer, não <em>como</em>).</li>
+        <li><strong>Objetivo principal</strong> (questão CESPE, considerada <strong>CERTA</strong>): dar às organizações <strong>diretrizes baseadas em melhores práticas</strong> para melhorar processos e habilidades, cobrindo o <strong>ciclo de vida completo</strong> de produtos e serviços: <strong>concepção, desenvolvimento, aquisição, entrega e manutenção</strong>.</li>
+      </ul>
+
+      <h3>Linha do tempo do CMMI</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Data</th><th>Versão / fato</th></tr></thead>
+          <tbody>
+            <tr><td>1999</td><td>Primeiro esboço (<em>draft</em>), versão <strong>0.2</strong></td></tr>
+            <tr><td>Agosto de 2000</td><td><strong>CMMI 1.0</strong></td></tr>
+            <tr><td>Março de 2002</td><td><strong>CMMI 1.1</strong> (o vídeo curto chama essa de “primeira versão”)</td></tr>
+            <tr><td>Agosto de 2006</td><td><strong>CMMI 1.2</strong></td></tr>
+            <tr><td>Novembro de 2010</td><td><strong>CMMI 1.3</strong>: suporte ao <strong>desenvolvimento ágil</strong> e melhoria nas práticas de alta maturidade</td></tr>
+            <tr><td>2016</td><td>O Instituto CMMI foi <strong>comprado pela ISACA</strong>, que hoje o administra</td></tr>
+            <tr><td>Março de 2018</td><td><strong>CMMI 2.0</strong>, a versão mais recente citada</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Em 2015, mais de <strong>1,9 mil empresas</strong> do mundo estavam no ranking de maturidade CMMI, com crescimento de mais de <strong>28%</strong> sobre o ano anterior.</p>
+
+      <h3>Os 5 níveis de maturidade do CMMI</h3>
+      <div class="grid">
+        <div class="card"><h4>1 – Inicial</h4><p>Processo imprevisível, pouco controlado, reativo.</p></div>
+        <div class="card"><h4>2 – Gerenciado</h4><p>Processos planejados e controlados por <strong>projeto</strong>.</p></div>
+        <div class="card"><h4>3 – Definido</h4><p>Processos padronizados para a <strong>organização</strong>.</p></div>
+        <div class="card"><h4>4 – Quantitativamente gerenciado</h4><p>Processo <strong>medido</strong> e controlado com números.</p></div>
+        <div class="card"><h4>5 – Em otimização</h4><p><strong>Melhoria contínua</strong> da organização.</p></div>
+      </div>
+      <div class="callout"><p><strong>Pegadinha:</strong> o nível 2 do <strong>CMM</strong> é <strong>Repetível</strong>, e o do <strong>CMMI</strong> é <strong>Gerenciado</strong>. O nível 4 do CMM é <strong>Gerenciado</strong>, e o do CMMI é <strong>Quantitativamente gerenciado</strong>.</p></div>
+      <p style="color:var(--muted);font-size:14px">Complemento (não está no vídeo, mas ajuda a entender a questão abaixo): o CMMI 1.3 tem duas representações. A <strong>por estágios</strong> usa os <strong>níveis de maturidade</strong> 1 a 5 acima, para a organização inteira. A <strong>contínua</strong> usa <strong>níveis de capacidade</strong> por área de processo: <strong>0 Incompleto, 1 Executado, 2 Gerenciado, 3 Definido</strong>.</p>
+
+      <h3>Benefícios do CMMI 2.0 (dados do Instituto CMMI)</h3>
+      <div class="grid">
+        <div class="card"><h4>−54%</h4><p>de retrabalho</p></div>
+        <div class="card"><h4>até +70%</h4><p>de qualidade do produto</p></div>
+        <div class="card"><h4>até +54%</h4><p>de produtividade</p></div>
+        <div class="card"><h4>até +23%</h4><p>na contenção de defeitos (média)</p></div>
+        <div class="card"><h4>até +38%</h4><p>de velocidade de desenvolvimento</p></div>
+      </div>
+      <p>Ou seja: adotar o CMMI melhora o <strong>processo de desenvolvimento como um todo</strong>, e não só a medição da capacidade.</p>
+
+      <h3>Avaliação: SCAMPI</h3>
+      <p>O CMMI tem um método de avaliação (<em>appraisal</em>) chamado <strong>SCAMPI</strong> (<em>Standard CMMI Appraisal Method for Process Improvement</em>; a transcrição escreve “SCAMP”). É um <strong>método de checagem</strong> que determina o <strong>nível de aderência</strong> de um processo, ou conjunto de processos, ao <strong>modelo de referência</strong> do CMMI.</p>
+      <ul>
+        <li>A <strong>certificação expira</strong>: depois de um tempo, a empresa precisa ser <strong>reavaliada</strong> para manter o nível.</li>
+        <li>O site do Instituto CMMI permite buscar avaliações por <strong>país, nível e ano</strong>. Cada resultado mostra a empresa, o líder da avaliação, os patrocinadores (<em>sponsors</em>), a empresa parceira e a <strong>validade</strong>.</li>
+      </ul>
+
+      <h3>Estrutura do CMMI</h3>
+      <ul>
+        <li><strong>Área de Processo (PA, <em>Process Area</em>):</strong> conjunto de práticas relacionadas que, executadas <strong>coletivamente</strong>, satisfazem metas importantes para melhorar aquela área. É o equivalente às KPAs do CMM.</li>
+        <li><strong>Metas específicas:</strong> valem para <strong>uma</strong> área de processo; descrevem o que deve ser implementado para satisfazê-la e são usadas nas avaliações.</li>
+        <li><strong>Práticas específicas</strong>, com <strong>produtos típicos de trabalho</strong> e <strong>subpráticas</strong>.</li>
+        <li><strong>Metas genéricas</strong> e <strong>práticas genéricas</strong> (valem para várias áreas), com subpráticas e elaborações.</li>
+        <li>Cada PA tem <strong>propósito</strong>, <strong>notas introdutórias</strong> e <strong>áreas relacionadas</strong> (as PAs formam uma rede).</li>
+        <li>Tipos de componente: <strong>requerido</strong> (metas), <strong>esperado</strong> (práticas) e <strong>informativo</strong> (subpráticas, produtos típicos, notas).</li>
+      </ul>
+      <div class="callout tip"><p><strong>Exemplo, PA Gerenciamento de Requisitos.</strong> Meta específica: <strong>gerenciar os requisitos</strong> e identificar as <strong>inconsistências</strong> com os planos e produtos de trabalho. Prática específica: <strong>manter a rastreabilidade bidirecional</strong> dos requisitos (saber de onde veio cada um, por exemplo de uma entrevista). Produtos de trabalho: <strong>matriz de rastreabilidade</strong> e <strong>sistema de acompanhamento dos requisitos</strong>.</p></div>
+
+      <h3>As 4 categorias de áreas de processo</h3>
+      <div class="grid">
+        <div class="card"><h4>1. Gerenciamento de Processos</h4><p>Definição, planejamento, recursos e melhoria dos processos: foco no processo organizacional, definição do processo organizacional, treinamento organizacional, desempenho do processo organizacional, inovação e desenvolvimento organizacional.</p></div>
+        <div class="card"><h4>2. Gerenciamento de Projetos</h4><p>Gerência dos projetos: planejamento de projetos, monitoramento e controle de projetos, gerência de fornecedores etc.</p></div>
+        <div class="card"><h4>3. Engenharia</h4><p>Desenvolvimento e manutenção comuns às engenharias: gerência de requisitos, desenvolvimento de requisitos, solução técnica etc.</p></div>
+        <div class="card"><h4>4. Suporte</h4><p>Apoio ao desenvolvimento e à manutenção: gerência de configuração, garantia da qualidade do processo e do produto etc.</p></div>
+      </div>
+
+      <h3>CMMI na prática</h3>
+      <ul>
+        <li><strong>Empresas certificadas no Brasil</strong> (exemplos do vídeo): nível 2, SERPRO, HP, BSI Tecnologia, Embraer, Serasa, Linknet; nível 3, IBM São Paulo (SW-CMM), Politec, Unitec (BA), CPqD (SP); nível 4, CPM Praxis (BA); nível 5, IBM, CPM Praxis, Accenture e Instituto Atlântico (CE).</li>
+        <li><strong>Avaliações de 2008 a 2018:</strong> a maioria das empresas avaliadas ficou no <strong>nível 3</strong>, e muitas no nível 5. Foram milhares de empresas.</li>
+        <li><strong>Avaliações por país:</strong> 1º <strong>China</strong> (crescimento disparado, quase <strong>1.800 avaliações em 2018</strong>), 2º <strong>EUA</strong>, 3º <strong>Índia</strong> (polo de software terceirizado em busca de qualidade), 4º <strong>México</strong>.</li>
+        <li><strong>Licitações:</strong> o CMMI é usado como exigência em compras públicas. Exemplo: o edital da <strong>Ancine (2011)</strong> exigia certificado válido de <strong>CMMI nível 3</strong> ou <strong>MPS.BR nível C</strong>. O <strong>MPS.BR</strong> é o <strong>concorrente brasileiro</strong> do CMMI. Para empresas de software, a certificação é um <strong>investimento</strong> necessário para participar de licitações.</li>
+        <li><strong>Livros indicados:</strong> um de 2010 sobre como <strong>integrar o CMMI com métodos ágeis</strong>, e um de 2016 sobre <strong>CMMI-DEV e CMMI-SVC</strong> aplicados em três organizações de Maringá (PR).</li>
+      </ul>
+
+      <h3>Questões de concurso comentadas</h3>
+      <div class="card">
+        <h4>1) Câmara de Carmo do Cajuru/MG, 2018</h4>
+        <p>“O nível de capacidade 2 do CMMI, na versão 1.3, corresponde ao nível: a) definido · b) executado · c) <strong>gerenciado</strong> · d) incompleto.”</p>
+        <p><strong>Resposta: C, Gerenciado.</strong> Pela escala de capacidade, 0 = Incompleto, 1 = Executado, 2 = Gerenciado, 3 = Definido.</p>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <h4>2) CESPE/Cebraspe, 2011 (certo ou errado)</h4>
+        <p>“O objetivo principal do CMMI é prover as organizações de diretrizes fundamentadas em melhores práticas e contribuir, assim, para a melhoria dos processos e habilidades organizacionais, cobrindo o ciclo de vida de produtos e serviços completos nas fases de concepção, desenvolvimento, aquisição, entrega e manutenção.”</p>
+        <p><strong>Resposta: CERTO.</strong></p>
+      </div>
+    </section>
+
+    <!-- 13 -->
     <section id="revisao">
-      <h2><span class="num">12</span>Revisão rápida para a prova</h2>
+      <h2><span class="num">13</span>Revisão rápida para a prova</h2>
       <ul class="review">
         <li><strong>Projeto</strong> = esforço <strong>temporário</strong> para um resultado <strong>único</strong>. <strong>Processo</strong> = rotina <strong>repetitiva</strong>.</li>
         <li><strong>Fases:</strong> Iniciação → Planejamento → Execução → (Controle o tempo todo) → Finalização.</li>
@@ -670,6 +843,15 @@
         <li><strong>Criticidade de riscos:</strong> alta (reuniões frequentes + contingência) · média (periódico + marcos) · baixa (leve).</li>
         <li><strong>SCRUM:</strong> Product Backlog, Sprint, Sprint Backlog · PO, Dev Team, Scrum Master · Planning, Daily, Review, Retrospective.</li>
         <li><strong>Agilidade ≠ velocidade</strong>: é adaptação às mudanças, com disciplina.</li>
+        <li><strong>CMM</strong> = Modelo de Maturidade da Capacidade (SW-CMM), criado pelo <strong>SEI/Carnegie Mellon</strong> para o <strong>Departamento de Defesa dos EUA</strong> avaliar fornecedores de software. CMM 1.0 em 1991.</li>
+        <li><strong>Níveis do CMM:</strong> 1 Inicial (caótico, heróis, sem KPAs) → 2 <strong>Repetível</strong> → 3 Definido → 4 <strong>Gerenciado</strong> → 5 Otimizado (melhoria contínua).</li>
+        <li><strong>CMMI</strong>: o “I” é de <strong>Integração</strong>, juntando SW-CMM, EIA-SECM e IPD-CMM. Diz <em>o que</em> fazer, não <em>como</em>. Hoje é administrado pela <strong>ISACA</strong> (desde 2016). Versão mais recente: 2.0 (2018).</li>
+        <li><strong>Níveis de maturidade do CMMI:</strong> 1 Inicial → 2 <strong>Gerenciado</strong> → 3 Definido → 4 <strong>Quantitativamente gerenciado</strong> → 5 Em otimização.</li>
+        <li><strong>Níveis de capacidade do CMMI 1.3:</strong> 0 Incompleto · 1 Executado · 2 <strong>Gerenciado</strong> · 3 Definido.</li>
+        <li><strong>SCAMPI</strong> = método de avaliação do CMMI (aderência ao modelo). A certificação <strong>expira</strong>.</li>
+        <li><strong>4 categorias de PAs:</strong> Gerenciamento de Processos · Gerenciamento de Projetos · Engenharia · Suporte.</li>
+        <li><strong>Gerenciamento de Requisitos:</strong> rastreabilidade bidirecional → matriz de rastreabilidade.</li>
+        <li><strong>MPS.BR</strong> é o concorrente brasileiro. Licitações exigem, por exemplo, <strong>CMMI 3 ou MPS.BR C</strong> (Ancine 2011).</li>
       </ul>
     </section>
 

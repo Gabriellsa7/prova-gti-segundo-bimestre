@@ -307,6 +307,20 @@ details.phase .more p { color: var(--text); font-size: 15px; margin-bottom: 8px;
 .l-init { fill: #3fb7a8; } .l-plan { fill: #4ea1ff; } .l-exec { fill: #8b8fff; } .l-ctrl { fill: #ff6b6b; } .l-end { fill: #3ecf6a; }
 .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 8px; }
 h4.sub { font-size: 16px; margin: 20px 0 8px; }
+.chart-legend { display: none; list-style: none; margin: 10px 0 0; padding: 0; gap: 6px 14px; flex-wrap: wrap; justify-content: center; font-size: 14px; font-weight: 600; }
+.chart-legend li { display: flex; align-items: center; }
+
+/* Gráfico no celular: o SVG encolhe junto com a tela, então os textos dentro
+   dele ficariam ilegíveis. Escondemos os rótulos das curvas, usamos a legenda
+   em HTML e engrossamos eixos/linhas (medidas em unidades do viewBox). */
+@media (max-width: 600px) {
+  .chart { padding: 10px 6px; margin-left: -6px; margin-right: -6px; }
+  .chart .lbl { display: none; }
+  .chart .axis-label { font-size: 30px; }
+  .chart .axis { stroke-width: 3; }
+  .chart .curve { stroke-width: 7; }
+  .chart-legend { display: flex; }
+}
 
 /* Knowledge areas (details) */
 details.area {
