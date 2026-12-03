@@ -248,40 +248,80 @@ tr:last-child td { border-bottom: none; }
 .card ul { margin: 0; padding-left: 18px; font-size: 15px; }
 .card p { font-size: 15px; margin: 0; }
 
-/* Phases timeline */
-.phases { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 14px 0; }
-.phase {
-  position: relative;
-  border-radius: 10px;
-  padding: 14px;
-  background: var(--accent-soft);
-  border: 1px solid var(--border);
-}
-.phase .step { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
-.phase h4 { margin: 2px 0 4px; font-size: 16px; }
-.phase p { margin: 0; font-size: 14px; color: var(--muted); }
-
-/* Expandable phase cards */
+/* ===== Itens expansíveis (fases, áreas e grupos de processos) =====
+   Todos seguem o mesmo padrão: lista vertical, cabeçalho clicável com seta
+   que gira e conteúdo que aparece logo abaixo, sem mudar o layout ao redor. */
 .hint { color: var(--muted); font-size: 14px; margin-bottom: 4px; }
-details.phase { padding: 0; }
-details.phase summary { list-style: none; cursor: pointer; padding: 14px; position: relative; }
-details.phase summary::-webkit-details-marker { display: none; }
-details.phase summary::after {
-  content: "+";
+.phases, .groups { display: flex; flex-direction: column; gap: 10px; margin: 14px 0; }
+
+details.phase, details.area, details.group {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  overflow: hidden;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+details.area { margin: 10px 0; }
+details.phase:hover, details.area:hover, details.group:hover { border-color: var(--accent); }
+details.phase[open], details.area[open], details.group[open] {
+  border-color: var(--accent);
+  box-shadow: 0 2px 10px rgba(0,0,0,.06);
+}
+
+details.phase > summary, details.area > summary, details.group > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 14px 44px 14px 16px;
+  position: relative;
+  font-weight: 650;
+  user-select: none;
+}
+details.phase > summary::-webkit-details-marker,
+details.area > summary::-webkit-details-marker,
+details.group > summary::-webkit-details-marker { display: none; }
+
+/* Seta (chevron) */
+details.phase > summary::after, details.area > summary::after, details.group > summary::after {
+  content: "";
   position: absolute;
-  top: 10px; right: 14px;
-  font-size: 22px;
-  color: var(--accent);
+  right: 18px; top: 50%;
+  width: 8px; height: 8px;
+  border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted);
+  transform: translateY(-70%) rotate(45deg);
+  transition: transform .2s ease, border-color .2s ease;
 }
-details.phase[open] summary::after { content: "–"; }
-details.phase[open] { grid-column: 1 / -1; }
-details.phase .more {
+details[open] > summary::after { transform: translateY(-30%) rotate(-135deg); border-color: var(--accent); }
+details.phase[open] > summary, details.area[open] > summary, details.group[open] > summary {
+  background: var(--accent-soft);
+}
+
+/* Conteúdo aberto */
+details.phase .more, details.area .body, details.group > ul {
   border-top: 1px solid var(--border);
-  margin: 0 14px;
-  padding: 12px 0 4px;
-  font-size: 15px;
+  padding: 14px 16px 6px;
+  animation: abrir .2s ease;
 }
-details.phase .more p { color: var(--text); font-size: 15px; margin-bottom: 8px; }
+@keyframes abrir { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+/* Fases */
+details.phase > summary {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas: "step title" "step desc";
+  column-gap: 12px;
+  align-items: center;
+}
+.phase .step {
+  grid-area: step;
+  display: grid; place-items: center;
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--accent); color: var(--surface);
+  font-size: 14px; font-weight: 700;
+}
+.phase h4 { grid-area: title; margin: 0; font-size: 16px; }
+.phase summary p { grid-area: desc; margin: 0; font-size: 14px; font-weight: 400; color: var(--muted); }
+details.phase .more p { color: var(--text); font-size: 15px; margin: 0 0 8px; }
 
 /* Phase chart */
 .chart {
@@ -322,41 +362,36 @@ h4.sub { font-size: 16px; margin: 20px 0 8px; }
   .chart-legend { display: flex; }
 }
 
-/* Knowledge areas (details) */
-details.area {
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  margin: 10px 0;
-  background: var(--bg);
-}
-details.area summary {
-  cursor: pointer;
-  padding: 14px 16px;
-  font-weight: 650;
-  list-style: none;
-  display: flex;
-  gap: 10px;
-  align-items: center;
-}
-details.area summary::-webkit-details-marker { display: none; }
-details.area summary::after { content: "+"; margin-left: auto; color: var(--muted); font-size: 20px; line-height: 1; }
-details.area[open] summary::after { content: "–"; }
+/* Áreas de conhecimento */
+details.area > summary { display: flex; gap: 10px; align-items: center; }
 details.area summary .n {
   display: inline-grid; place-items: center;
   width: 26px; height: 26px; border-radius: 7px;
   background: var(--accent); color: var(--surface);
   font-size: 13px; flex: none;
 }
-details.area .body { padding: 0 16px 14px 52px; }
+details.area .body { padding-left: 52px; }
 
-/* Process groups */
-.groups { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
-.group { border: 1px solid var(--border); border-radius: 10px; overflow: hidden; background: var(--bg); }
-.group header { padding: 10px 14px; background: var(--surface-2); font-weight: 700; display: flex; justify-content: space-between; }
-.group header span { color: var(--accent); }
-.group ul { list-style: none; padding: 10px 14px; margin: 0; font-size: 14.5px; }
-.group li { padding: 3px 0; }
-.group b { font-variant-numeric: tabular-nums; color: var(--muted); margin-right: 4px; }
+/* Grupos de processos */
+details.group > summary { display: flex; align-items: center; gap: 10px; }
+details.group .count {
+  margin-left: auto;
+  font-size: 12.5px; font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  padding: 2px 10px; border-radius: 999px;
+  white-space: nowrap;
+}
+details.group[open] .count { background: var(--surface); }
+details.group > ul {
+  list-style: none; margin: 0;
+  padding-bottom: 12px;
+  font-size: 14.5px;
+  columns: 2 280px; column-gap: 28px;
+}
+details.group li { padding: 4px 0; break-inside: avoid; }
+details.group b { font-variant-numeric: tabular-nums; color: var(--accent); margin-right: 6px; }
 
 /* Myths */
 .myth { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0; }
@@ -386,18 +421,16 @@ footer { color: var(--muted); font-size: 13px; text-align: center; padding: 20px
   body.menu-open .sidebar { transform: none; }
   main { padding: 20px 16px 60px; }
   section, .hero { padding: 20px 16px; }
-  .phases { grid-template-columns: 1fr 1fr; }
   details.area .body { padding-left: 16px; }
 }
 
 @media (max-width: 520px) {
-  .phases, .myth { grid-template-columns: 1fr; }
+  .myth { grid-template-columns: 1fr; }
   section > h2 { font-size: 20px; }
 }
 
 @media print {
   .topbar, .sidebar { display: none; }
   .layout { display: block; }
-  details.area { break-inside: avoid; }
-  details.area .body { display: block; }
+  details.area, details.phase, details.group { break-inside: avoid; }
 }
