@@ -31,6 +31,7 @@
       <li><a href="#fluxo">Fluxo de processos</a></li>
       <li><a href="#ferramentas">RACI, Comunicação e Riscos</a></li>
       <li><a href="#scrum">Software e SCRUM</a></li>
+      <li><a href="#abordagens">PMI e abordagens</a></li>
       <li><a href="#cmmi">CMM e CMMI</a></li>
       <li><a href="#revisao">Revisão para a prova</a></li>
     </ol>
@@ -667,9 +668,98 @@
       <div class="myth"><div class="no">❌ É só para gente jovem.</div><div class="yes">✅ Qualquer equipe pode usar.</div></div>
     </section>
 
-    <!-- 12 -->
+        <!-- 12 -->
+    <section id="abordagens">
+      <h2><span class="num">12</span>PMI e abordagens: preditiva, adaptativa e híbrida</h2>
+      <div class="callout warn"><p><strong>Assunto falado em aula, sem material em PDF.</strong> Este resumo usa o conteúdo padrão do PMI e do PMBOK. Confira os termos com as suas anotações da aula.</p></div>
+
+      <h3>PMI: Project Management Institute</h3>
+      <div class="definition">O <strong>PMI</strong> (<em>Project Management Institute</em>) é a <strong>maior associação de profissionais de gerenciamento de projetos do mundo</strong>. É uma organização <strong>sem fins lucrativos</strong>, fundada em <strong>1969</strong> nos <strong>EUA</strong>.</div>
+      <ul>
+        <li>Publica o <strong>Guia PMBOK</strong>, que reúne as <strong>boas práticas</strong> de gerenciamento de projetos, além de outros padrões.</li>
+        <li>Oferece <strong>certificações</strong>. A mais conhecida é a <strong>PMP</strong> (<em>Project Management Professional</em>). Outras são a <strong>CAPM</strong> (nível iniciante) e a <strong>PMI-ACP</strong> (práticas ágeis).</li>
+        <li>Tem <strong>capítulos</strong> (sedes regionais) em vários países, inclusive no Brasil.</li>
+        <li><strong>6ª edição do PMBOK (2017):</strong> baseada em <strong>processos</strong> (5 grupos, 10 áreas, 49 processos). É a do material da aula. Já cita as abordagens preditiva, adaptativa e híbrida, e veio junto com o <em>Guia Ágil</em>.</li>
+        <li><strong>7ª edição (2021):</strong> deixou de ser centrada em processos e passou a ser baseada em <strong>princípios</strong> e <strong>domínios de desempenho</strong>, para servir a <strong>qualquer abordagem</strong>.</li>
+      </ul>
+      <div class="callout"><p><strong>Não confundir:</strong> o <strong>PMI</strong> é a <strong>instituição</strong>, e o <strong>PMBOK</strong> é o <strong>guia</strong> que ela publica. O <strong>CMM/CMMI</strong> veio do <strong>SEI</strong> (Carnegie Mellon), <strong>não</strong> do PMI.</p></div>
+
+      <h3>As três abordagens (ciclos de vida de desenvolvimento)</h3>
+      <p>A abordagem define <strong>como o produto é planejado e entregue</strong> ao longo do projeto.</p>
+      <div class="grid">
+        <div class="card">
+          <h4>Preditiva (tradicional, “cascata”)</h4>
+          <ul>
+            <li><strong>Escopo, prazo e custo definidos no início</strong>, com planejamento detalhado antes de executar.</li>
+            <li>Fases <strong>sequenciais</strong>.</li>
+            <li><strong>Mudanças evitadas</strong>; quando necessárias, passam pelo <strong>controle integrado de mudanças</strong>.</li>
+            <li><strong>Entrega única, no final</strong>.</li>
+            <li>O <strong>gerente de projeto</strong> planeja e controla, com documentação formal.</li>
+            <li><strong>Quando usar:</strong> requisitos <strong>claros e estáveis</strong>, pouca incerteza, áreas reguladas.</li>
+            <li><strong>Ex.:</strong> ponte, prédio, obras.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Adaptativa (ágil)</h4>
+          <ul>
+            <li><strong>Requisitos evoluem</strong>; planejamento <strong>contínuo</strong>, a cada iteração ou sprint.</li>
+            <li><strong>Mudanças são bem-vindas</strong>.</li>
+            <li><strong>Entregas frequentes e incrementais</strong>, que geram valor cedo.</li>
+            <li><strong>Cliente participa o tempo todo</strong> (<em>feedback</em>).</li>
+            <li>Time auto-organizado (no SCRUM: <strong>PO</strong> e <strong>Scrum Master</strong>).</li>
+            <li><strong>Iterativa</strong> (refina em ciclos) e <strong>incremental</strong> (entrega partes que se somam).</li>
+            <li><strong>Quando usar:</strong> <strong>alta incerteza</strong>, inovação, software. <strong>Ex.:</strong> app com SCRUM ou Kanban.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Híbrida</h4>
+          <ul>
+            <li><strong>Combina</strong> preditiva e adaptativa, escolhendo para cada parte o que funciona melhor.</li>
+            <li><strong>Ex.:</strong> planejamento, orçamento e contrato <strong>preditivos</strong> + desenvolvimento em <strong>sprints</strong>.</li>
+            <li><strong>Ex.:</strong> hardware/infraestrutura preditivo + software ágil.</li>
+            <li><strong>Quando usar:</strong> projetos com <strong>partes estáveis e partes incertas</strong>, ou empresas em <strong>transição</strong> do tradicional para o ágil.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>Comparação</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th></th><th>Preditiva</th><th>Adaptativa (ágil)</th><th>Híbrida</th></tr></thead>
+          <tbody>
+            <tr><td>Requisitos</td><td>Definidos no início, estáveis</td><td>Evoluem durante o projeto</td><td>Parte definida, parte evolui</td></tr>
+            <tr><td>Planejamento</td><td>Detalhado, <strong>antes</strong> de executar</td><td><strong>Contínuo</strong>, a cada iteração</td><td>Plano geral + ciclos curtos</td></tr>
+            <tr><td>Mudanças</td><td>Evitadas / controle formal</td><td><strong>Bem-vindas</strong></td><td>Controladas onde é estável, livres onde é incerto</td></tr>
+            <tr><td>Entregas</td><td><strong>Única, no final</strong></td><td><strong>Frequentes e incrementais</strong></td><td>Mistas</td></tr>
+            <tr><td>Cliente</td><td>Participa no início e no fim</td><td>Participa <strong>o tempo todo</strong></td><td>Participação frequente</td></tr>
+            <tr><td>Quem conduz</td><td>Gerente de projeto</td><td>Time auto-organizado (PO, SM)</td><td>Gerente + time ágil</td></tr>
+            <tr><td>Exemplo</td><td>Ponte, prédio</td><td>Aplicativo com SCRUM</td><td>Contrato preditivo + desenvolvimento em sprints</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Triângulo de ferro x triângulo invertido</h3>
+      <p>Ligação com a <a href="#variaveis">restrição tripla</a>:</p>
+      <ul>
+        <li><strong>Preditiva:</strong> o <strong>escopo é fixo</strong>, e o <strong>tempo e o custo são estimados</strong> a partir dele (podem variar).</li>
+        <li><strong>Adaptativa:</strong> o <strong>tempo e o custo são fixos</strong> (sprints de duração fixa, time fixo), e o <strong>escopo varia</strong>: entra o que cabe, conforme a prioridade do <em>backlog</em>.</li>
+      </ul>
+
+      <h3>Como escolher a abordagem</h3>
+      <ul>
+        <li><strong>Grau de incerteza</strong> e estabilidade dos requisitos;</li>
+        <li><strong>Frequência de mudanças</strong> esperada;</li>
+        <li>Possibilidade de fazer <strong>entregas parciais</strong>;</li>
+        <li><strong>Disponibilidade do cliente</strong> para participar;</li>
+        <li><strong>Regulação e contratos</strong>;</li>
+        <li><strong>Cultura</strong> e experiência da equipe.</li>
+      </ul>
+      <div class="callout tip"><p><strong>Pegadinhas:</strong> ágil <strong>não</strong> é falta de planejamento (o planejamento é <strong>contínuo</strong>). Preditiva <strong>não</strong> é errada nem ultrapassada: é a melhor quando o escopo é estável. Híbrida <strong>não</strong> é bagunça: é uma combinação <strong>planejada</strong>. O fluxo de processos do PMBOK 6 e o gráfico das fases mostram uma visão <strong>preditiva</strong>; o <strong>SCRUM</strong> é um exemplo de abordagem <strong>adaptativa</strong>.</p></div>
+    </section>
+
+    <!-- 13 -->
     <section id="cmmi">
-      <h2><span class="num">12</span>CMM e CMMI (aulas em vídeo)</h2>
+      <h2><span class="num">13</span>CMM e CMMI (aulas em vídeo)</h2>
       <p style="color:var(--muted);font-size:14px">Resumo das transcrições dos dois vídeos da pasta <code>videos/</code>. Onde o vídeo foi incompleto ou a transcrição errou um nome, a correção está indicada.</p>
 
       <h3>Por que esses modelos existem</h3>
@@ -844,9 +934,9 @@
       </div>
     </section>
 
-    <!-- 13 -->
+    <!-- 14 -->
     <section id="revisao">
-      <h2><span class="num">13</span>Revisão rápida para a prova</h2>
+      <h2><span class="num">14</span>Revisão rápida para a prova</h2>
       <ul class="review">
         <li><strong>Projeto</strong> = esforço <strong>temporário</strong> para um resultado <strong>único</strong>. <strong>Processo</strong> = rotina <strong>repetitiva</strong>.</li>
         <li><strong>Fases:</strong> Iniciação → Planejamento → Execução → (Controle o tempo todo) → Finalização.</li>
@@ -862,6 +952,9 @@
         <li><strong>Criticidade de riscos:</strong> alta (reuniões frequentes + contingência) · média (periódico + marcos) · baixa (leve).</li>
         <li><strong>SCRUM:</strong> Product Backlog, Sprint, Sprint Backlog · PO, Dev Team, Scrum Master · Planning, Daily, Review, Retrospective.</li>
         <li><strong>Agilidade ≠ velocidade</strong>: é adaptação às mudanças, com disciplina.</li>
+        <li><strong>PMI</strong> = instituição (EUA, 1969, sem fins lucrativos) que publica o <strong>PMBOK</strong> e certifica (<strong>PMP</strong>).</li>
+        <li><strong>Abordagens:</strong> <strong>preditiva</strong> (tudo planejado no início, entrega no final, ex.: ponte) · <strong>adaptativa/ágil</strong> (planejamento contínuo, entregas frequentes, ex.: SCRUM) · <strong>híbrida</strong> (combina as duas).</li>
+        <li><strong>Preditiva fixa o escopo</strong>; <strong>ágil fixa tempo e custo</strong>, e o escopo varia.</li>
         <li><strong>CMM</strong> = Modelo de Maturidade da Capacidade (SW-CMM), criado pelo <strong>SEI/Carnegie Mellon</strong> para o <strong>Departamento de Defesa dos EUA</strong> avaliar fornecedores de software. CMM 1.0 em 1991.</li>
         <li><strong>Níveis do CMM:</strong> 1 Inicial (caótico, heróis, sem KPAs) → 2 <strong>Repetível</strong> → 3 Definido → 4 <strong>Gerenciado</strong> → 5 Otimizado (melhoria contínua).</li>
         <li><strong>CMMI</strong>: o “I” é de <strong>Integração</strong>, juntando SW-CMM, EIA-SECM e IPD-CMM. Diz <em>o que</em> fazer, não <em>como</em>. Hoje é administrado pela <strong>ISACA</strong> (desde 2016). Versão mais recente: 2.0 (2018).</li>

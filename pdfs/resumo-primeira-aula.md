@@ -5,6 +5,7 @@
 > - **introducao-gestao-projetos-slide.pdf** (slides do Prof. Telmo Oliveira – IFS/Tobias Barreto: projetos, gestão de projetos e SCRUM)
 > - **3.4 - PMBOK - Fluxo de Processos.pdf** (fluxo dos 49 processos do PMBOK 6ª edição, adaptado por Ricardo Vargas)
 > - **3.25 - Complemento - Quadro.pdf** (pilares do PMBOK, Matriz RACI, plano de comunicação e níveis de risco)
+> - **Explicação em aula (sem PDF):** PMI e abordagens preditiva, adaptativa e híbrida
 > - **Vídeos sobre CMM e CMMI** (`videos/`, transcrições em `videos/transcriptions/`)
 
 ---
@@ -22,8 +23,9 @@
 9. [Fluxo de processos do PMBOK (6ª edição)](#9-fluxo-de-processos-do-pmbok-6ª-edição)
 10. [Ferramentas complementares: RACI, Plano de Comunicação e Criticidade de Riscos](#10-ferramentas-complementares)
 11. [Gestão de Projetos de Software e SCRUM](#11-gestão-de-projetos-de-software-e-scrum)
-12. [CMM e CMMI (aulas em vídeo)](#12-cmm-e-cmmi-aulas-em-vídeo)
-13. [Revisão rápida para a prova](#13-revisão-rápida-para-a-prova)
+12. [PMI e abordagens: preditiva, adaptativa e híbrida](#12-pmi-e-abordagens-preditiva-adaptativa-e-híbrida)
+13. [CMM e CMMI (aulas em vídeo)](#13-cmm-e-cmmi-aulas-em-vídeo)
+14. [Revisão rápida para a prova](#14-revisão-rápida-para-a-prova)
 
 ---
 
@@ -389,14 +391,96 @@ O **SCRUM** é um **framework ágil** muito usado em projetos de software. Ele t
 
 ---
 
-## 12. CMM e CMMI (aulas em vídeo)
+## 12. PMI e abordagens: preditiva, adaptativa e híbrida
+
+> ⚠️ Assunto falado em aula, **sem material em PDF**. Este resumo usa o conteúdo padrão do PMI e do PMBOK. Confira os termos com as suas anotações da aula.
+
+### 12.1 PMI: Project Management Institute
+- O **PMI** (*Project Management Institute*) é a **maior associação de profissionais de gerenciamento de projetos do mundo**. É uma organização **sem fins lucrativos**, fundada em **1969** nos **EUA**.
+- Publica o **Guia PMBOK**, que reúne as **boas práticas** de gerenciamento de projetos, além de outros padrões.
+- Oferece **certificações**. A mais conhecida é a **PMP** (*Project Management Professional*). Outras são a **CAPM** (nível iniciante) e a **PMI-ACP** (práticas ágeis).
+- Tem **capítulos** (sedes regionais) em vários países, inclusive no Brasil.
+- **Evolução do PMBOK:**
+  - A **6ª edição (2017)** é baseada em **processos**: 5 grupos, 10 áreas de conhecimento e 49 processos. É a que está no material da aula. Ela já cita as abordagens preditiva, adaptativa e híbrida, e veio junto com o *Guia Ágil*.
+  - A **7ª edição (2021)** deixou de ser centrada em processos e passou a ser baseada em **princípios** e **domínios de desempenho**, para servir a **qualquer abordagem** (preditiva, adaptativa ou híbrida).
+
+> ⚠️ **Não confundir:** o **PMI** é a **instituição**, e o **PMBOK** é o **guia** que ela publica. O **CMM/CMMI** veio do **SEI** (Carnegie Mellon), **não** do PMI.
+
+### 12.2 As três abordagens (ciclos de vida de desenvolvimento)
+A abordagem define **como o produto é planejado e entregue** ao longo do projeto.
+
+#### Preditiva (tradicional ou "cascata", *waterfall*)
+- **Escopo, prazo e custo são definidos no início**, com um planejamento detalhado antes de executar.
+- As fases são **sequenciais**: uma começa quando a anterior termina.
+- **Mudanças são evitadas**. Quando necessárias, passam pelo **controle integrado de mudanças**.
+- A entrega acontece **uma única vez, no final**.
+- O **gerente de projeto** planeja e controla, com **documentação formal**.
+- **Quando usar:** requisitos **claros e estáveis**, pouca incerteza, áreas reguladas ou quando mudar custa caro.
+- **Exemplos:** construir uma ponte ou um prédio, obras, fabricar um avião.
+
+#### Adaptativa (ágil)
+- Os **requisitos evoluem** durante o projeto. O planejamento é **contínuo**, feito a cada ciclo curto (**iteração** ou **sprint**).
+- **Mudanças são bem-vindas**, porque fazem parte do processo.
+- **Entregas frequentes e incrementais**, que geram valor desde cedo.
+- O **cliente participa o tempo todo**, dando *feedback* a cada entrega.
+- **Time auto-organizado**. No SCRUM, com **Product Owner** e **Scrum Master**.
+- É **iterativa** (refina o produto em ciclos repetidos) e **incremental** (entrega partes prontas que vão se somando).
+- **Quando usar:** **alta incerteza**, requisitos que mudam, inovação e software.
+- **Exemplos:** desenvolver um aplicativo com **SCRUM** ou **Kanban**.
+
+#### Híbrida
+- **Combina** elementos da preditiva e da adaptativa, escolhendo para cada parte do projeto o que funciona melhor.
+- **Exemplos:** planejamento geral, orçamento e contrato **preditivos**, com o desenvolvimento feito em **sprints**. Ou o hardware/infraestrutura **preditivo** e o software **ágil**.
+- **Quando usar:** projetos com **partes estáveis e partes incertas**, ou empresas em **transição** do tradicional para o ágil (veja o desafio da "implantação" do SCRUM na seção 11).
+
+### 12.3 Comparação
+
+| | **Preditiva** | **Adaptativa (ágil)** | **Híbrida** |
+|---|---|---|---|
+| Requisitos | Definidos no início, estáveis | Evoluem durante o projeto | Parte definida, parte evolui |
+| Planejamento | Detalhado, **antes** de executar | **Contínuo**, a cada iteração | Plano geral + ciclos curtos |
+| Mudanças | Evitadas / controle formal | **Bem-vindas** | Controladas onde é estável, livres onde é incerto |
+| Entregas | **Única, no final** | **Frequentes e incrementais** | Mistas |
+| Cliente | Participa no início e no fim | Participa **o tempo todo** | Participação frequente |
+| Quem conduz | Gerente de projeto | Time auto-organizado (PO, SM) | Gerente + time ágil |
+| Exemplo | Ponte, prédio | Aplicativo com SCRUM | Contrato preditivo + desenvolvimento em sprints |
+
+### 12.4 Triângulo de ferro x triângulo invertido
+Ligação com a **restrição tripla** (seção 4):
+- **Preditiva:** o **escopo é fixo**, e o **tempo e o custo são estimados** a partir dele (podem variar).
+- **Adaptativa:** o **tempo e o custo são fixos** (sprints de duração fixa, time fixo), e o **escopo varia**: entra o que cabe, conforme a prioridade do *backlog*.
+
+### 12.5 Como escolher a abordagem
+- **Grau de incerteza** e estabilidade dos requisitos;
+- **Frequência de mudanças** esperada;
+- Possibilidade de fazer **entregas parciais**;
+- **Disponibilidade do cliente** para participar;
+- **Regulação e contratos**;
+- **Cultura** e experiência da equipe.
+
+> 💡 **Pegadinhas:**
+> - Ágil **não** é falta de planejamento: o planejamento é **contínuo**.
+> - Preditiva **não** é errada nem ultrapassada: é a melhor quando o escopo é estável.
+> - Híbrida **não** é bagunça: é uma combinação **planejada**.
+> - O fluxo de processos do PMBOK 6 e o gráfico das fases mostram uma visão **preditiva**. O **SCRUM** é um exemplo de abordagem **adaptativa**.
+
+### 12.6 Revisão rápida: PMI e abordagens
+- **PMI** = instituição (EUA, 1969, sem fins lucrativos) que publica o **PMBOK** e certifica (**PMP**).
+- **Preditiva** = tudo planejado no início, fases sequenciais, mudanças evitadas, entrega única no final (ex.: ponte).
+- **Adaptativa (ágil)** = planejamento contínuo, iterativa e incremental, mudanças bem-vindas, entregas frequentes (ex.: SCRUM).
+- **Híbrida** = combina as duas (ex.: contrato preditivo + desenvolvimento em sprints).
+- **Preditiva fixa o escopo**; **ágil fixa tempo e custo**, e o escopo varia.
+
+---
+
+## 13. CMM e CMMI (aulas em vídeo)
 
 > Resumo das transcrições dos dois vídeos da pasta `videos/` (`videos/transcriptions/`). Onde o vídeo foi incompleto ou a transcrição errou um nome, a correção está indicada.
 
-### 12.1 Por que esses modelos existem
+### 13.1 Por que esses modelos existem
 Imagine contratar uma empresa para criar um site ou aplicativo e receber **prazos não cumpridos**, **gastos excessivos** por falta de planejamento financeiro e um **software desorganizado**. O CMM e o CMMI foram criados para evitar isso: eles **medem e orientam a maturidade** de quem desenvolve software, para que o cliente (por exemplo, um órgão público) não arrisque tempo e dinheiro comprando um software que não funciona ou não tem a qualidade desejada.
 
-### 12.2 CMM: Capability Maturity Model
+### 13.2 CMM: Capability Maturity Model
 **CMM** (*Capability Maturity Model*, ou **Modelo de Maturidade da Capacidade**) é o modo de **medir a maturidade de uma empresa** no desenvolvimento e na administração de software. Ele traça planos para a **evolução** da empresa.
 
 - Na área de software, o nome correto é **SW-CMM**, porque depois foram criados CMMs para outras áreas.
@@ -405,7 +489,7 @@ Imagine contratar uma empresa para criar um site ou aplicativo e receber **prazo
 - Foi patrocinado pelo **Departamento de Defesa dos EUA** (mais especificamente a **Força Aérea**), que queria **avaliar a capacidade dos fornecedores de software**.
 - O projeto foi liderado por **Watts Humphrey**, engenheiro de hardware que antes chefiava o desenvolvimento de software da **IBM**.
 
-### 12.3 Empresa imatura x empresa madura
+### 13.3 Empresa imatura x empresa madura
 
 | | **Organização imatura** | **Organização madura** (o objetivo) |
 |---|---|---|
@@ -414,7 +498,7 @@ Imagine contratar uma empresa para criar um site ou aplicativo e receber **prazo
 | Histórico | Sem registros; não dá para medir evolução | **Base histórica**: registro das atividades para medir e verificar a evolução do desempenho |
 | Comunicação | Descoordenada | **Comunicação efetiva** entre o gerente e toda a equipe |
 
-### 12.4 Linha do tempo do CMM
+### 13.4 Linha do tempo do CMM
 
 | Data | Fato |
 |---|---|
@@ -431,7 +515,7 @@ O SW-CMM foi um **sucesso**, mas era **específico para software**. Por isso sur
 
 > ⚠️ **Problema:** cada modelo usava **termos diferentes**, o que dificultava aplicar vários CMMs juntos na mesma empresa. Foi isso que motivou a criação do **CMMI**.
 
-### 12.5 Os 5 níveis de maturidade do CMM (SW-CMM)
+### 13.5 Os 5 níveis de maturidade do CMM (SW-CMM)
 
 | Nível | Processo | Áreas-chave de processo (KPAs) | Pessoas |
 |---|---|---|---|
@@ -443,7 +527,7 @@ O SW-CMM foi um **sucesso**, mas era **específico para software**. Por isso sur
 
 > 💡 **Chave do nível 5:** melhoria **contínua** do processo. Compare o 1 (**imprevisível**) com o 4 (**previsível**). **KPA** = *Key Process Area* (área-chave de processo).
 
-### 12.6 CMMI: Capability Maturity Model Integration
+### 13.6 CMMI: Capability Maturity Model Integration
 **CMMI** (*Capability Maturity Model Integration*, ou **Modelo de Capacitação e Maturidade Integrado**) é um **conjunto de boas práticas** que orienta a implementação de atividades para alcançar **metas pré-estabelecidas**, **aumentando a maturidade organizacional** e ajudando a obter os resultados esperados pela área de TI.
 
 - O **“I” significa Integração**: o CMMI juntou os vários CMMs num modelo só, facilitando a implantação.
@@ -453,7 +537,7 @@ O SW-CMM foi um **sucesso**, mas era **específico para software**. Por isso sur
 - O CMMI **descreve orientações** para definir e implantar processos. Ele **não descreve os processos propriamente ditos** (diz *o que* fazer, não *como*).
 - **Objetivo principal** (questão CESPE, considerada **CERTA**): dar às organizações **diretrizes baseadas em melhores práticas** para melhorar processos e habilidades, cobrindo o **ciclo de vida completo** de produtos e serviços: **concepção, desenvolvimento, aquisição, entrega e manutenção**.
 
-### 12.7 Linha do tempo do CMMI
+### 13.7 Linha do tempo do CMMI
 
 | Data | Versão / fato |
 |---|---|
@@ -467,7 +551,7 @@ O SW-CMM foi um **sucesso**, mas era **específico para software**. Por isso sur
 
 Em 2015, mais de **1,9 mil empresas** do mundo estavam no ranking de maturidade CMMI, com crescimento de mais de **28%** sobre o ano anterior.
 
-### 12.8 Os 5 níveis de maturidade do CMMI
+### 13.8 Os 5 níveis de maturidade do CMMI
 
 | Nível | Nome | Ideia |
 |---|---|---|
@@ -481,7 +565,7 @@ Em 2015, mais de **1,9 mil empresas** do mundo estavam no ranking de maturidade 
 
 > ℹ️ *Complemento (não está no vídeo, mas ajuda a entender a questão 1 abaixo):* o CMMI 1.3 tem duas representações. A **por estágios** usa os **níveis de maturidade** 1 a 5 acima, para a organização inteira. A **contínua** usa **níveis de capacidade** por área de processo: **0 Incompleto, 1 Executado, 2 Gerenciado, 3 Definido**.
 
-### 12.9 Benefícios do CMMI 2.0 (dados do Instituto CMMI)
+### 13.9 Benefícios do CMMI 2.0 (dados do Instituto CMMI)
 - **−54%** de retrabalho;
 - até **+70%** de qualidade do produto;
 - até **+54%** de produtividade;
@@ -490,12 +574,12 @@ Em 2015, mais de **1,9 mil empresas** do mundo estavam no ranking de maturidade 
 
 Ou seja: adotar o CMMI melhora o **processo de desenvolvimento como um todo**, e não só a medição da capacidade.
 
-### 12.10 Avaliação: SCAMPI
+### 13.10 Avaliação: SCAMPI
 O CMMI tem um método de avaliação (*appraisal*) chamado **SCAMPI** (*Standard CMMI Appraisal Method for Process Improvement*; a transcrição escreve “SCAMP”). É um **método de checagem** que determina o **nível de aderência** de um processo, ou conjunto de processos, ao **modelo de referência** do CMMI.
 - A **certificação expira**: depois de um tempo, a empresa precisa ser **reavaliada** para manter o nível.
 - O site do Instituto CMMI permite buscar avaliações por **país, nível e ano**. Cada resultado mostra a empresa, o líder da avaliação, os patrocinadores (*sponsors*), a empresa parceira e a **validade**.
 
-### 12.11 Estrutura do CMMI
+### 13.11 Estrutura do CMMI
 - **Área de Processo (PA, *Process Area*):** conjunto de práticas relacionadas que, executadas **coletivamente**, satisfazem metas importantes para melhorar aquela área. É o equivalente às KPAs do CMM.
 - **Metas específicas:** valem para **uma** área de processo; descrevem o que deve ser implementado para satisfazê-la e são usadas nas avaliações.
 - **Práticas específicas**, com **produtos típicos de trabalho** e **subpráticas**.
@@ -505,7 +589,7 @@ O CMMI tem um método de avaliação (*appraisal*) chamado **SCAMPI** (*Standard
 
 > 💡 **Exemplo, PA Gerenciamento de Requisitos.** Meta específica: **gerenciar os requisitos** e identificar as **inconsistências** com os planos e produtos de trabalho. Prática específica: **manter a rastreabilidade bidirecional** dos requisitos (saber de onde veio cada um, por exemplo de uma entrevista). Produtos de trabalho: **matriz de rastreabilidade** e **sistema de acompanhamento dos requisitos**.
 
-### 12.12 As 4 categorias de áreas de processo
+### 13.12 As 4 categorias de áreas de processo
 
 | Categoria | O que envolve | Exemplos de PAs |
 |---|---|---|
@@ -514,14 +598,14 @@ O CMMI tem um método de avaliação (*appraisal*) chamado **SCAMPI** (*Standard
 | **3. Engenharia** | Desenvolvimento e manutenção comuns às engenharias | Gerência de requisitos, desenvolvimento de requisitos, solução técnica |
 | **4. Suporte** | Apoio ao desenvolvimento e à manutenção | Gerência de configuração, garantia da qualidade do processo e do produto |
 
-### 12.13 CMMI na prática
+### 13.13 CMMI na prática
 - **Empresas certificadas no Brasil** (exemplos do vídeo): nível 2, SERPRO, HP, BSI Tecnologia, Embraer, Serasa, Linknet; nível 3, IBM São Paulo (SW-CMM), Politec, Unitec (BA), CPqD (SP); nível 4, CPM Praxis (BA); nível 5, IBM, CPM Praxis, Accenture e Instituto Atlântico (CE).
 - **Avaliações de 2008 a 2018:** a maioria das empresas avaliadas ficou no **nível 3**, e muitas no nível 5. Foram milhares de empresas.
 - **Avaliações por país:** 1º **China** (crescimento disparado, quase **1.800 avaliações em 2018**), 2º **EUA**, 3º **Índia** (polo de software terceirizado em busca de qualidade), 4º **México**.
 - **Licitações:** o CMMI é usado como exigência em compras públicas. Exemplo: o edital da **Ancine (2011)** exigia certificado válido de **CMMI nível 3** ou **MPS.BR nível C**. O **MPS.BR** é o **concorrente brasileiro** do CMMI. Para empresas de software, a certificação é um **investimento** necessário para participar de licitações.
 - **Livros indicados:** um de 2010 sobre como **integrar o CMMI com métodos ágeis**, e um de 2016 sobre **CMMI-DEV e CMMI-SVC** aplicados em três organizações de Maringá (PR).
 
-### 12.14 Questões de concurso comentadas
+### 13.14 Questões de concurso comentadas
 
 **1) Câmara de Carmo do Cajuru/MG, 2018.** “O nível de capacidade 2 do CMMI, na versão 1.3, corresponde ao nível: a) definido · b) executado · c) gerenciado · d) incompleto.”
 → **Resposta: C, Gerenciado.** Pela escala de capacidade, 0 = Incompleto, 1 = Executado, 2 = Gerenciado, 3 = Definido.
@@ -529,7 +613,7 @@ O CMMI tem um método de avaliação (*appraisal*) chamado **SCAMPI** (*Standard
 **2) CESPE/Cebraspe, 2011 (certo ou errado).** “O objetivo principal do CMMI é prover as organizações de diretrizes fundamentadas em melhores práticas e contribuir, assim, para a melhoria dos processos e habilidades organizacionais, cobrindo o ciclo de vida de produtos e serviços completos nas fases de concepção, desenvolvimento, aquisição, entrega e manutenção.”
 → **Resposta: CERTO.**
 
-### 12.15 Revisão rápida: CMM e CMMI
+### 13.15 Revisão rápida: CMM e CMMI
 - **CMM** = Modelo de Maturidade da Capacidade (SW-CMM), criado pelo **SEI/Carnegie Mellon** para o **Departamento de Defesa dos EUA** avaliar fornecedores de software. CMM 1.0 em 1991.
 - **Níveis do CMM:** 1 Inicial (caótico, heróis, sem KPAs) → 2 **Repetível** → 3 Definido → 4 **Gerenciado** → 5 Otimizado (melhoria contínua).
 - **CMMI**: o “I” é de **Integração**, juntando SW-CMM, EIA-SECM e IPD-CMM. Diz *o que* fazer, não *como*. Hoje é administrado pela **ISACA** (desde 2016). Versão mais recente: 2.0 (2018).
@@ -542,7 +626,7 @@ O CMMI tem um método de avaliação (*appraisal*) chamado **SCAMPI** (*Standard
 
 ---
 
-## 13. Revisão rápida para a prova
+## 14. Revisão rápida para a prova
 
 - **Projeto** = esforço **temporário** para criar um resultado **único**. **Processo** = rotina **repetitiva**.
 - **Fases:** Iniciação → Planejamento → Execução → (Controle durante todo o projeto) → Finalização.
@@ -558,4 +642,5 @@ O CMMI tem um método de avaliação (*appraisal*) chamado **SCAMPI** (*Standard
 - **Riscos por criticidade:** alta (reuniões frequentes + reserva de contingência), média (acompanhamento periódico + marcos), baixa (acompanhamento leve).
 - **SCRUM:** artefatos (Product Backlog, Sprint, Sprint Backlog), papéis (PO, Dev Team, Scrum Master), reuniões (Planning, Daily, Review, Retrospective).
 - **Agilidade ≠ velocidade**: é **adaptação às mudanças**, com disciplina.
-- **CMM/CMMI:** veja a revisão específica na seção 12.15 (níveis, SCAMPI, categorias de PAs, MPS.BR).
+- **Abordagens:** preditiva (tudo planejado no início, entrega no final) · adaptativa/ágil (planejamento contínuo, entregas frequentes) · híbrida (combina as duas). Veja a seção 12.6.
+- **CMM/CMMI:** veja a revisão específica na seção 13.15 (níveis, SCAMPI, categorias de PAs, MPS.BR).
