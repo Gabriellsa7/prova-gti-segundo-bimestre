@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resumo Gestão de Projetos</title>
-  <meta name="description" content="Resumo detalhado da primeira aula de Gestão de Projetos: conceitos, ciclo de vida, PMBOK, RACI, riscos, SCRUM, CMM e CMMI.">
+  <title>Resumo GTI · Recuperação</title>
+  <meta name="description" content="Resumo para a recuperação oral de GTI: Governança de TI, Gerenciamento de Serviços e Gestão de Projetos (PMBOK, RACI, riscos, SCRUM, abordagens).">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="topbar">
   <button class="icon-btn" id="menu-btn" aria-label="Abrir sumário">☰</button>
-  <div class="title">Gestão de Projetos — Resumo da 1ª Aula</div>
+  <div class="title">GTI · Resumo para a Recuperação (oral)</div>
   <button class="icon-btn" id="theme-btn" aria-label="Alternar tema">◐ Tema</button>
   <div class="progress" id="progress"></div>
 </header>
@@ -19,7 +19,15 @@
 <div class="layout">
   <nav class="sidebar" id="sidebar">
     <h2>Sumário</h2>
+    <p class="nav-part">Parte 1 · Governança</p>
     <ol>
+      <li><a href="#gov-gestao">Governança x Gestão</a></li>
+      <li><a href="#gov-motivacao">Gov. de TI: motivação</a></li>
+      <li><a href="#gov-ti">Governança em TI</a></li>
+      <li><a href="#servicos">Gerenciamento de Serviços</a></li>
+    </ol>
+    <p class="nav-part">Parte 2 · Projetos</p>
+    <ol start="5">
       <li><a href="#projeto">O que é um projeto</a></li>
       <li><a href="#projeto-processo">Projetos x Processos</a></li>
       <li><a href="#fases">Fases de um projeto</a></li>
@@ -32,28 +40,285 @@
       <li><a href="#ferramentas">RACI, Comunicação e Riscos</a></li>
       <li><a href="#scrum">Software e SCRUM</a></li>
       <li><a href="#abordagens">PMI e abordagens</a></li>
-      <li><a href="#cmmi">CMM e CMMI</a></li>
-      <li><a href="#revisao">Revisão para a prova</a></li>
+    </ol>
+    <p class="nav-part">Parte 3 · Prova oral</p>
+    <ol start="17">
+      <li><a href="#oral">Perguntas da oral</a></li>
+      <li><a href="#revisao">Revisão rápida</a></li>
     </ol>
   </nav>
 
   <main>
     <div class="hero">
-      <div class="eyebrow">GTI · 2º bimestre</div>
-      <h1>Introdução à Gestão de Projetos</h1>
-      <p>Resumo detalhado dos materiais da primeira aula: conceitos de projeto, ciclo de vida, as 10 áreas de conhecimento do PMBOK, o fluxo dos 49 processos, Matriz RACI, gestão de riscos, SCRUM e os modelos de maturidade CMM e CMMI.</p>
+      <div class="eyebrow">GTI · Recuperação (prova oral)</div>
+      <h1>Governança de TI e Gestão de Projetos</h1>
+      <p>Todo o conteúdo da recuperação em um só lugar: governança x gestão, accountability, motivação e Lei Sarbanes-Oxley, as 5 áreas e os 6 passos da Governança de TI, gerenciamento de serviços, e toda a parte de projetos (ciclo de vida, PMBOK, RACI, riscos, SCRUM, abordagens). No fim, 21 perguntas prováveis da oral com resposta modelo.</p>
+      <div class="callout warn"><p><strong>Não caem na recuperação:</strong> ITIL e CMM/CMMI.</p></div>
       <ul class="sources">
+        <li>Slides 0.1, 1.2, 1.3 e 2.0 (1º bimestre)</li>
         <li>Introdução à Gestão de Projetos (texto)</li>
         <li>Slides — Prof. Telmo Oliveira (IFS)</li>
         <li>Fluxo de Processos PMBOK 6ª ed.</li>
         <li>Complemento — Quadro</li>
-        <li>Vídeos — CMM e CMMI</li>
       </ul>
     </div>
 
-    <!-- 1 -->
+    <div class="part-title" id="parte-1">Parte 1 · Governança de TI (1º bimestre)</div>
+
+    <!-- G1 -->
+    <section id="gov-gestao">
+      <h2><span class="num">1</span>Governança x Gestão</h2>
+      <div class="definition"><strong>Gestão</strong> é <strong>“como fazer algo”</strong>. <strong>Governança</strong> é <strong>“o que e por quê”</strong>.</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th></th><th>Gestão</th><th>Governança</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Pergunta</strong></td><td><strong>Como</strong> fazer</td><td><strong>O que</strong> fazer e <strong>por quê</strong></td></tr>
+            <tr><td><strong>Natureza</strong></td><td>Processos e práticas aplicados para chegar a um objetivo da empresa</td><td>Regras, normas, políticas e regulamentos</td></tr>
+            <tr><td><strong>Envolve</strong></td><td>Tomada de decisões, alocação de recursos, planejamento estratégico, organização interna, liderança, monitoramento do desempenho</td><td>Atuar de forma <strong>ética, transparente</strong> e em <strong>conformidade</strong> com as leis; proteger as <strong>partes interessadas</strong> (acionistas, clientes, funcionários, sociedade)</td></tr>
+            <tr><td><strong>Nível</strong></td><td>Mais <strong>operacional</strong></td><td>Estrutura de <strong>decisão</strong> e mecanismos de <strong>controle</strong></td></tr>
+            <tr><td><strong>Resultado</strong></td><td>Execução adequada das estratégias e uso eficiente dos recursos</td><td>Crescimento <strong>sustentável</strong> (mais confiança dos investidores)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li>As duas são <strong>essenciais e complementares</strong>: a governança cria a estrutura de decisão e os controles para que a gestão seja feita de forma ética e responsável; a gestão executa.</li>
+        <li>Juntas promovem <strong>transparência, prestação de contas e confiança</strong>.</li>
+        <li>Valem para qualquer organização: empresas, governo, ONGs.</li>
+        <li><em>“São dois setores/departamentos?”</em> <strong>Não.</strong> São <strong>papéis e níveis</strong> diferentes dentro da mesma organização.</li>
+      </ul>
+
+      <h3>Accountability (responsabilização)</h3>
+      <div class="definition"><strong>Accountability</strong> é a obrigação de quem tem uma função importante de <strong>prestar contas</strong> e <strong>responder pelas suas ações</strong> a instâncias controladoras. Engloba <strong>transparência, responsabilidade</strong> e o compromisso de <strong>justificar atos e assumir consequências</strong>.</div>
+      <div class="grid">
+        <div class="card"><h4>1 · See it</h4><p><strong>Enxergar</strong> o problema, ver a realidade sem filtro ou negação.</p></div>
+        <div class="card"><h4>2 · Own it</h4><p><strong>Assumir</strong> a responsabilidade.</p></div>
+        <div class="card"><h4>3 · Solve it</h4><p><strong>Resolver</strong> a situação.</p></div>
+        <div class="card"><h4>4 · Do it</h4><p><strong>Fazer</strong>, executar a ação.</p></div>
+      </div>
+      <div class="callout tip"><p><strong>Accountability x “desculpability”:</strong> accountability é autorresponsabilidade, uma <strong>cultura de autoconfiança</strong>. Desculpability é a arte da justificativa, que terceiriza o problema: uma <strong>cultura de autodefesa</strong> (João Cordeiro).</p></div>
+    </section>
+
+    <!-- G2 -->
+    <section id="gov-motivacao">
+      <h2><span class="num">2</span>Governança de TI: motivação</h2>
+
+      <h3>Definições de governança</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Fonte</th><th>Definição</th></tr></thead>
+          <tbody>
+            <tr><td>Dicionário Aurélio</td><td>Governança = <strong>governo</strong></td></tr>
+            <tr><td>Banco Mundial</td><td>Maneira como o <strong>poder é exercido</strong> na administração dos recursos sociais e econômicos de um país, visando o desenvolvimento</td></tr>
+            <tr><td>Mário Gajanigo (2006)</td><td><strong>Governança corporativa</strong> é a capacidade dos dirigentes de implementar <strong>princípios, diretrizes e controles</strong> que garantam, de forma consistente e previsível, o objetivo social e as obrigações legais</td></tr>
+            <tr><td>Definição geral</td><td>Conjunto de <strong>processos, costumes, políticas, leis, regulamentos e instituições</strong> que regulam como uma empresa é <strong>dirigida, administrada ou controlada</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Lei Sarbanes-Oxley (SOX ou Sarbox)</h3>
+      <ul>
+        <li>Lei <strong>americana</strong> de <strong>30/07/2002</strong>.</li>
+        <li>Veio como resposta a <strong>fraudes e escândalos contábeis</strong>: <strong>Enron</strong> (que derrubou a auditoria <strong>Arthur Andersen</strong>), WorldCom, Xerox, Tyco, Adelphia, Peregrine Systems.</li>
+        <li><strong>Objetivos:</strong> criar <strong>mecanismos de auditoria</strong>, <strong>aumentar a transparência</strong> e <strong>evitar fraudes</strong>.</li>
+        <li>Atinge também empresas brasileiras com ações na <strong>bolsa de Nova York (NYSE)</strong>, como Petrobras, TAM e Brasil Telecom.</li>
+      </ul>
+      <details class="area">
+        <summary><span class="n">6</span>Requisitos da Sarbox</summary>
+        <div class="body">
+          <ol>
+            <li>Controlar criação, edição e <strong>versionamento</strong> de documentos;</li>
+            <li>Cadastrar os <strong>riscos</strong> dos processos de negócio e guardar os desenhos de processo;</li>
+            <li>Usar ferramentas como editor de texto e planilha;</li>
+            <li>Publicar o conteúdo da <strong>seção 404</strong> (avaliação <strong>anual</strong> dos controles internos dos relatórios financeiros);</li>
+            <li>Gerenciar documentos controlando <strong>retenção e distribuição</strong>;</li>
+            <li><strong>Digitalizar</strong> e armazenar documentos em papel.</li>
+          </ol>
+        </div>
+      </details>
+
+      <h3>Princípios de boa governança</h3>
+      <p>Honestidade · Confiança e integridade · <strong>Transparência</strong> · Orientação à performance · Responsabilidade e auditoria financeira · Respeito mútuo · Compromisso com a organização.</p>
+
+      <h3>Por que é preciso uma boa governança de TI</h3>
+      <ul>
+        <li><strong>Justificar os grandes investimentos em TI</strong>: otimizar processos, controlar custos, aumentar a eficiência dos funcionários, melhorar e personalizar o serviço ao cliente.</li>
+        <li><strong>Alinhar a TI ao negócio.</strong></li>
+        <li><strong>Agregar valor ao negócio.</strong></li>
+      </ul>
+
+      <h3>Definições de Governança de TI</h3>
+      <div class="definition"><strong>ITGI (2002):</strong> Governança de TI é <strong>parte integral da Governança Corporativa</strong>. É formada pela <strong>liderança, estruturas organizacionais e processos</strong> que garantem que a TI sustente e melhore a estratégia e os objetivos da organização.</div>
+      <ul>
+        <li><strong>Grembergen et al. (2004):</strong> capacidade exercida pela <strong>Diretoria, Gerência Executiva e Gerência de TI</strong> de controlar a formulação e a implementação da estratégia de TI, garantindo a <strong>fusão entre negócio e TI</strong>.</li>
+        <li><strong>Hierarquia (círculos um dentro do outro):</strong> Governança Corporativa ⊃ Governança de TI ⊃ Gerenciamento de TI.</li>
+        <li><strong>CIO</strong> (<em>Chief Information Officer</em>): o executivo mais alto responsável pela TI.</li>
+      </ul>
+
+      <h3>Relação entre Governança Corporativa e Governança de TI</h3>
+      <ul>
+        <li><strong>Weill et al. (2004):</strong> a Diretoria (ligada a acionistas, partes interessadas, monitoramento e divulgação) orienta os Executivos, que definem a <strong>estratégia</strong> e o <strong>comportamento desejável</strong>. Isso vale para os <strong>6 ativos principais</strong>: <strong>Pessoas, Finanças, Físico, Propriedade Intelectual, TI e Relacionamentos</strong>. A TI tem seus próprios mecanismos de governança.</li>
+      </ul>
+      <div class="grid">
+        <div class="card">
+          <h4>Governança Corporativa provê (Feeley, 2007)</h4>
+          <ul>
+            <li>Eficiência e eficácia operacional;</li>
+            <li>Confiabilidade nas demonstrações financeiras;</li>
+            <li>Conformidade com leis e regulamentos;</li>
+            <li>Gestão de riscos corporativos.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Governança de TI provê as 5 áreas</h4>
+          <ul>
+            <li>Alinhamento estratégico;</li>
+            <li>Entrega de valor;</li>
+            <li>Gestão de riscos;</li>
+            <li>Gestão de recursos;</li>
+            <li>Gestão de desempenho.</li>
+          </ul>
+        </div>
+      </div>
+      <p><strong>Perguntas equivalentes (Haes et al., 2004):</strong></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Governança Corporativa</th><th>Governança de TI</th></tr></thead>
+          <tbody>
+            <tr><td>Como os <strong>financiadores</strong> garantem que os <strong>gestores</strong> darão retorno?</td><td>Como a <strong>diretoria</strong> garante que o <strong>CIO</strong> e a TI vão agregar valor?</td></tr>
+            <tr><td>Como garantem que os gestores não vão desviar o capital nem investir em projetos ruins?</td><td>Como garante que o CIO não vai desviar o capital nem investir em projetos ruins?</td></tr>
+            <tr><td>Como os financiadores <strong>controlam</strong> os gestores?</td><td>Como a diretoria <strong>controla</strong> o CIO e a estrutura de TI?</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Metodologias (modelos de boas práticas)</h3>
+      <p>Desenvolvidas por <strong>associações profissionais</strong> e estimuladas por <strong>governos</strong>, tornam a TI mais <strong>transparente, compreensível, controlável e confiável</strong>. Exemplos: COSO, ISO 38500, COBIT, Val IT, ISO 20000, ISO 9000, ISO 27002, BSC, PMBOK, CMMI, ITIL, Seis Sigma, MPS.BR, MoR.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modelo</th><th>Foco</th></tr></thead>
+          <tbody>
+            <tr><td><strong>COBIT</strong> (ISACA)</td><td><strong>Governança e controle</strong> da TI: “o que” controlar. Muito usado em <strong>auditoria</strong> (atender à SOX).</td></tr>
+            <tr><td><strong>ITIL</strong></td><td>Boas práticas de <strong>gerenciamento de serviços de TI</strong>: “como” entregar o serviço no dia a dia.</td></tr>
+            <tr><td><strong>PMBOK</strong> (PMI)</td><td>Boas práticas de <strong>gerenciamento de projetos</strong> (Parte 2 deste resumo).</td></tr>
+            <tr><td><strong>CMMI</strong> (SEI)</td><td><strong>Maturidade de processos</strong>, principalmente de software.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout warn"><p><strong>ITIL e CMMI não caem na recuperação.</strong> Basta saber que existem e para que servem, caso apareçam como exemplo de modelo de governança. Os modelos são <strong>complementares</strong>, não concorrentes.</p></div>
+    </section>
+
+    <!-- G3 -->
+    <section id="gov-ti">
+      <h2><span class="num">3</span>Governança em TI</h2>
+      <div class="definition"><strong>Governança de TI</strong> é um conjunto de <strong>políticas, normas, procedimentos e atividades</strong> com o objetivo de <strong>estruturar o setor de tecnologia</strong> da empresa.</div>
+      <ul>
+        <li><strong>Seguindo as boas práticas, a empresa obtém:</strong> maior segurança, economia de recursos e atualização de processos.</li>
+        <li><strong>Motivação:</strong> com padrões e processos bem definidos, garante a segurança de sistemas e processos e a integridade dos dados, e <strong>reduz os riscos do negócio</strong>. Protege a credibilidade da empresa, dá segurança à informação e define objetivos claros.</li>
+      </ul>
+
+      <h3>Comparações</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Governança de TI</th><th>Governança Corporativa</th></tr></thead>
+          <tbody><tr><td><strong>Pontual e específica</strong>: processos bem definidos para a performance do setor de TI</td><td>Foca na <strong>organização como um todo</strong>: relação com acionistas, conselhos administrativo e fiscal, auditorias</td></tr></tbody>
+        </table>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Governança de TI</th><th>Gestão de TI</th></tr></thead>
+          <tbody><tr><td>Funciona como um <strong>mecanismo de proteção</strong>: garante o funcionamento do setor de TI de acordo com as <strong>normas e políticas</strong></td><td>Mantém o <strong>desempenho do dia a dia</strong> das ferramentas e serviços, promove a <strong>transformação digital</strong> e gerencia a <strong>equipe de TI</strong></td></tr></tbody>
+        </table>
+      </div>
+
+      <h3>As 5 áreas da Governança de TI</h3>
+      <p class="hint">Clique em cada área para ver a explicação.</p>
+      <details class="area">
+        <summary><span class="n">1</span>Alinhamento estratégico</summary>
+        <div class="body"><ul>
+          <li>Alinha <strong>todos os processos de TI</strong> com as <strong>decisões estratégicas</strong> da empresa.</li>
+          <li>Toda a infraestrutura de TI (hardware, software, profissionais) é usada para atingir as metas.</li>
+          <li>Metas de <strong>curto, médio e longo prazo</strong>.</li>
+        </ul></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">2</span>Entrega de valor</summary>
+        <div class="body"><ul>
+          <li>O foco não é só nos <strong>resultados</strong>, mas também nos <strong>princípios</strong> de cada setor.</li>
+          <li>Todas as áreas precisam <strong>coexistir em harmonia</strong>.</li>
+        </ul></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">3</span>Gestão de riscos</summary>
+        <div class="body"><ul>
+          <li>Permite ver <strong>com antecedência</strong> um cenário de riscos e planejar como <strong>resolver ou minimizar</strong>.</li>
+          <li>Principal benefício: <strong>segurança da informação</strong>.</li>
+          <li>Inclui <strong>cibersegurança</strong> (proteção contra ataques) e <strong>backups</strong> (evitam perda de dados).</li>
+        </ul></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">4</span>Gestão de recursos</summary>
+        <div class="body"><ul>
+          <li><strong>Otimizar os recursos tecnológicos e humanos</strong>.</li>
+          <li><strong>Delegar funções</strong> e garantir que cada um faça seu papel da melhor forma.</li>
+        </ul></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">5</span>Gestão de desempenho</summary>
+        <div class="body"><ul>
+          <li><strong>Medir o desempenho</strong> para saber o que a TI consegue executar, o que pode melhorar e o que está fora do seu alcance.</li>
+          <li>O <strong>diagnóstico de fraquezas e potencialidades</strong> permite definir metas realistas.</li>
+        </ul></div>
+      </details>
+
+      <h3>Como implementar: 6 passos</h3>
+      <ol>
+        <li><strong>Planejamento:</strong> o que a governança pode fazer pela empresa? Que pontos a organização precisa atingir? Como alinhar com os outros setores? Quais as <strong>prioridades</strong>?</li>
+        <li><strong>Escolher o framework:</strong> COBIT, ITIL, ISO/IEC 38500, ISO 31000, ISO 27001, PMBOK/SCRUM.</li>
+        <li><strong>Elaborar o plano de implementação</strong> (o COBIT 5 divide em fases): na 1ª fase, aceitar a necessidade da iniciativa e identificar os <strong>pontos fracos</strong>; na 2ª, definir o <strong>escopo</strong>, mapeando objetivos da empresa, de TI e os processos de TI, considerando os cenários de risco.</li>
+        <li><strong>Criar o ambiente apropriado:</strong> apoio das partes interessadas; meta de melhoria; soluções rápidas e de longo prazo; projetos apoiados por estudos de caso; <strong>plano de mudança (“plano B”)</strong>.</li>
+        <li><strong>Operar e medir os resultados:</strong> monitorar os indicadores de forma <strong>constante (diária)</strong>, com envolvimento de <strong>toda a hierarquia</strong>; criar novos indicadores se preciso.</li>
+        <li><strong>Analisar a eficácia:</strong> avaliar o sucesso e a necessidade de <strong>melhoria contínua</strong>; o ciclo se repete.</li>
+      </ol>
+
+      <h3>Fatores para uma governança de TI bem-sucedida</h3>
+      <div class="grid">
+        <div class="card"><h4>Compromisso da alta gestão</h4><p>Iniciativas falham por falta de orientação, apoio e supervisão. É preciso atacar <strong>necessidades reais</strong>, definir <strong>papéis e responsabilidades</strong> e manter estruturas de supervisão.</p></div>
+        <div class="card"><h4>Comunicação efetiva</h4><p>Não supor que todos vão aceitar o novo modelo. A <strong>resistência à mudança</strong> é tratada com abordagem <strong>estruturada e proativa</strong>.</p></div>
+        <div class="card"><h4>Capacitação para as mudanças</h4><p>Superar barreiras <strong>humanas, comportamentais</strong> (pessimismo, não querer aprender) <strong>e culturais</strong>.</p></div>
+        <div class="card"><h4>Foco em resultados rápidos</h4><p>Partir de problemas do dia a dia. Resultados rápidos e <strong>visíveis</strong> geram <strong>adesão, senso de urgência</strong> e apoio para mudanças maiores.</p></div>
+        <div class="card"><h4>Apoio dos stakeholders</h4><p>As partes interessadas sustentam a mudança depois de adotada.</p></div>
+      </div>
+    </section>
+
+    <!-- G4 -->
+    <section id="servicos">
+      <h2><span class="num">4</span>Introdução ao Gerenciamento de Serviços</h2>
+      <div class="definition"><strong>Serviço:</strong> atividades, benefícios ou satisfações <strong>colocados à venda</strong>, ou oferecidos junto com a venda de um bem.<br><strong>Gerenciamento de serviços:</strong> conjunto de condutas que garante <strong>máxima qualidade, eficiência e excelência</strong> dos serviços oferecidos.</div>
+      <ul>
+        <li><strong>Serviços para pessoas:</strong> TV por assinatura, internet, streaming de música, escola, plano de saúde.</li>
+        <li><strong>Serviços ligados a produtos:</strong> atendimento ao cliente, entrega, pós-venda, TI, solução de problemas.</li>
+        <li>Serviço mal executado e mal gerenciado gera <strong>insatisfação</strong>; por isso o gerenciamento é tão importante.</li>
+      </ul>
+
+      <h3>Os 4 pilares</h3>
+      <div class="grid">
+        <div class="card"><h4>Equipe</h4><p>Colaboradores que atuam no serviço (caixa, entregador, manutenção). Eles <strong>representam a marca</strong>, então precisam estar <strong>treinados e alinhados</strong>.</p></div>
+        <div class="card"><h4>Processos</h4><p>Várias etapas e pessoas. <strong>Falha em uma etapa</strong> (ex.: atendente → setor técnico → visita) afeta a satisfação do cliente.</p></div>
+        <div class="card"><h4>Parceiros</h4><p>Fornecedores funcionam como uma <strong>engrenagem</strong>: se atrasam a peça, o serviço atrasa.</p></div>
+        <div class="card"><h4>Procedimentos</h4><p>Como o serviço é oferecido, do 1º contato ao pós-venda. Papéis claros e <strong>padronização</strong>; softwares de gestão ajudam.</p></div>
+      </div>
+      <ul>
+        <li><strong>Objetivo:</strong> garantir a <strong>máxima satisfação do cliente</strong>, alinhando <strong>planejamento, execução, controle, mensuração e avaliação</strong>, cada etapa com um <strong>indicador</strong> (métrica).</li>
+        <li><strong>Importância:</strong> cliente <strong>fiel e defensor</strong> da marca, o que aumenta a lucratividade. <strong>Reconquistar um cliente é mais difícil do que conquistar um novo.</strong></li>
+      </ul>
+    </section>
+
+    <div class="part-title" id="parte-2">Parte 2 · Gestão de Projetos (2º bimestre)</div>
+
+    <!-- 5 -->
     <section id="projeto">
-      <h2><span class="num">1</span>O que é um projeto</h2>
+      <h2><span class="num">5</span>O que é um projeto</h2>
       <div class="definition">Um <strong>projeto</strong> é um <strong>esforço temporário</strong> (com início e fim definidos) realizado para <strong>criar um produto, serviço ou resultado único</strong>.</div>
       <ul>
         <li><strong>Projetos fazem parte da nossa vida</strong>: realizar um sonho, planejar uma viagem, um casamento, concluir uma graduação.</li>
@@ -74,9 +339,9 @@
       <div class="callout tip"><p>Todos os exemplos têm um <strong>objetivo específico</strong>, <strong>começo e fim</strong> e geram um <strong>resultado único</strong>.</p></div>
     </section>
 
-    <!-- 2 -->
+    <!-- 6 -->
     <section id="projeto-processo">
-      <h2><span class="num">2</span>Projetos x Processos</h2>
+      <h2><span class="num">6</span>Projetos x Processos</h2>
       <p>Esta distinção costuma cair em prova:</p>
       <div class="table-wrap">
         <table>
@@ -94,9 +359,9 @@
       </ul>
     </section>
 
-    <!-- 3 -->
+    <!-- 7 -->
     <section id="fases">
-      <h2><span class="num">3</span>Fases de um projeto</h2>
+      <h2><span class="num">7</span>Fases de um projeto</h2>
       <p class="hint">Clique em cada fase para ver a explicação completa.</p>
       <div class="phases">
         <details class="phase">
@@ -174,9 +439,9 @@
       <p>Nos slides as fases aparecem separadas como: <strong>Iniciação, Planejamento, Execução, Controle e Finalização</strong>.</p>
     </section>
 
-    <!-- 4 -->
+    <!-- 8 -->
     <section id="variaveis">
-      <h2><span class="num">4</span>Variáveis do projeto (restrição tripla)</h2>
+      <h2><span class="num">8</span>Variáveis do projeto (restrição tripla)</h2>
       <div class="grid">
         <div class="card"><h4>Escopo</h4><p>O que fazer e o que <strong>não</strong> fazer — os limites do trabalho.</p></div>
         <div class="card"><h4>Tempo</h4><p>O prazo para realizar o projeto.</p></div>
@@ -186,9 +451,9 @@
       <p>No material complementar aparece o <strong>triângulo do projeto</strong>: <strong>Escopo</strong> no centro, <strong>Tempo</strong> e <strong>Custos</strong> nos lados e <strong>Qualidade</strong> na base. Em volta ficam <strong>Integração, Comunicações e Riscos</strong>, apoiados por <strong>Recursos Humanos</strong> e <strong>Aquisições</strong>. Outra versão mostra <em>Scope</em> no centro com <em>Time</em>, <em>Resource</em> e <em>Quality</em> nas pontas.</p>
     </section>
 
-    <!-- 5 -->
+    <!-- 9 -->
     <section id="ciclo">
-      <h2><span class="num">5</span>Ciclo de vida do projeto (detalhado)</h2>
+      <h2><span class="num">9</span>Ciclo de vida do projeto (detalhado)</h2>
       <p>Cada fase tem uma metáfora que ajuda a lembrar seu propósito:</p>
       <p class="hint">Clique em cada fase para ver os detalhes.</p>
       <div class="phases">
@@ -311,9 +576,9 @@
       <div class="callout"><p><strong>Resposta modelo:</strong> “O gráfico mostra a intensidade de cada fase ao longo do tempo. A iniciação ocorre no começo e dura pouco; o planejamento atinge seu pico antes da execução, mas continua até o fim; a execução é a fase de maior esforço; o controle acompanha o projeto inteiro; e o encerramento acontece no final. As fases se sobrepõem, ou seja, não são totalmente sequenciais.”</p></div>
     </section>
 
-    <!-- 6 -->
+    <!-- 10 -->
     <section id="gestao">
-      <h2><span class="num">6</span>O que é Gestão de Projetos</h2>
+      <h2><span class="num">10</span>O que é Gestão de Projetos</h2>
       <div class="definition"><strong>Gestão de Projetos</strong> é a aplicação de <strong>conhecimentos, habilidades, ferramentas e técnicas</strong> às atividades do projeto a fim de <strong>cumprir os seus requisitos</strong>.</div>
       <div class="grid">
         <div class="card">
@@ -337,9 +602,9 @@
       </div>
     </section>
 
-    <!-- 7 -->
+    <!-- 11 -->
     <section id="pilares">
-      <h2><span class="num">7</span>PMBOK: pilares estratégicos</h2>
+      <h2><span class="num">11</span>PMBOK: pilares estratégicos</h2>
       <p>O <strong>PMBOK</strong> (<em>Project Management Body of Knowledge</em> — Guia do Conjunto de Conhecimentos em Gerenciamento de Projetos) é publicado pelo <strong>PMI</strong> (<em>Project Management Institute</em>) e reúne as boas práticas da área.</p>
       <ol>
         <li><strong>Previsibilidade para ambientes complexos</strong> — monitora e antecipa problemas.</li>
@@ -349,9 +614,9 @@
       </ol>
     </section>
 
-    <!-- 8 -->
+    <!-- 12 -->
     <section id="areas">
-      <h2><span class="num">8</span>PMBOK: as 10 áreas de conhecimento</h2>
+      <h2><span class="num">12</span>PMBOK: as 10 áreas de conhecimento</h2>
       <p>Clique em cada área para ver os detalhes.</p>
 
       <details class="area">
@@ -482,9 +747,9 @@
       <div class="callout tip"><p><strong>Para memorizar:</strong> Integração, Escopo, Cronograma, Custos, Qualidade, Recursos, Comunicações, Riscos, Aquisições, Partes interessadas.</p></div>
     </section>
 
-    <!-- 9 -->
+    <!-- 13 -->
     <section id="fluxo">
-      <h2><span class="num">9</span>Fluxo de processos do PMBOK (6ª edição)</h2>
+      <h2><span class="num">13</span>Fluxo de processos do PMBOK (6ª edição)</h2>
       <p>O PMBOK 6ª edição tem <strong>49 processos</strong> em <strong>5 grupos</strong>. O número antes de cada processo indica a área: 4 Integração · 5 Escopo · 6 Cronograma · 7 Custos · 8 Qualidade · 9 Recursos · 10 Comunicações · 11 Riscos · 12 Aquisições · 13 Partes interessadas.</p>
 
       <p class="hint">Clique em cada grupo para ver os processos.</p>
@@ -572,9 +837,9 @@
       <div class="callout tip"><p>A <strong>Integração</strong> aparece em <strong>todos</strong> os grupos (é ela que “costura” o projeto), e o <strong>Planejamento</strong> é o grupo com mais processos, reforçando que <strong>planejamento é fundamental</strong>.</p></div>
     </section>
 
-    <!-- 10 -->
+    <!-- 14 -->
     <section id="ferramentas">
-      <h2><span class="num">10</span>Ferramentas complementares</h2>
+      <h2><span class="num">14</span>Ferramentas complementares</h2>
 
       <h3>Matriz RACI (área de Recursos)</h3>
       <p>Define <strong>quem faz o quê</strong> em cada atividade. Melhora a comunicação, a transparência, a colaboração e a eficiência.</p>
@@ -619,9 +884,9 @@
       </div>
     </section>
 
-    <!-- 11 -->
+    <!-- 15 -->
     <section id="scrum">
-      <h2><span class="num">11</span>Gestão de Projetos de Software e SCRUM</h2>
+      <h2><span class="num">15</span>Gestão de Projetos de Software e SCRUM</h2>
       <p>O <strong>SCRUM</strong> é um <strong>framework ágil</strong> muito usado em projetos de software, com ciclos curtos e entregas incrementais.</p>
 
       <div class="grid">
@@ -668,9 +933,9 @@
       <div class="myth"><div class="no">❌ É só para gente jovem.</div><div class="yes">✅ Qualquer equipe pode usar.</div></div>
     </section>
 
-        <!-- 12 -->
+        <!-- 16 -->
     <section id="abordagens">
-      <h2><span class="num">12</span>PMI e abordagens: preditiva, adaptativa e híbrida</h2>
+      <h2><span class="num">16</span>PMI e abordagens: preditiva, adaptativa e híbrida</h2>
       <div class="callout warn"><p><strong>Assunto falado em aula, sem material em PDF.</strong> Este resumo usa o conteúdo padrão do PMI e do PMBOK. Confira os termos com as suas anotações da aula.</p></div>
 
       <h3>PMI: Project Management Institute</h3>
@@ -682,7 +947,7 @@
         <li><strong>6ª edição do PMBOK (2017):</strong> baseada em <strong>processos</strong> (5 grupos, 10 áreas, 49 processos). É a do material da aula. Já cita as abordagens preditiva, adaptativa e híbrida, e veio junto com o <em>Guia Ágil</em>.</li>
         <li><strong>7ª edição (2021):</strong> deixou de ser centrada em processos e passou a ser baseada em <strong>princípios</strong> e <strong>domínios de desempenho</strong>, para servir a <strong>qualquer abordagem</strong>.</li>
       </ul>
-      <div class="callout"><p><strong>Não confundir:</strong> o <strong>PMI</strong> é a <strong>instituição</strong>, e o <strong>PMBOK</strong> é o <strong>guia</strong> que ela publica. O <strong>CMM/CMMI</strong> veio do <strong>SEI</strong> (Carnegie Mellon), <strong>não</strong> do PMI.</p></div>
+      <div class="callout"><p><strong>Não confundir:</strong> o <strong>PMI</strong> é a <strong>instituição</strong>, e o <strong>PMBOK</strong> é o <strong>guia</strong> que ela publica.</p></div>
 
       <h3>As três abordagens (ciclos de vida de desenvolvimento)</h3>
       <p>A abordagem define <strong>como o produto é planejado e entregue</strong> ao longo do projeto.</p>
@@ -757,187 +1022,116 @@
       <div class="callout tip"><p><strong>Pegadinhas:</strong> ágil <strong>não</strong> é falta de planejamento (o planejamento é <strong>contínuo</strong>). Preditiva <strong>não</strong> é errada nem ultrapassada: é a melhor quando o escopo é estável. Híbrida <strong>não</strong> é bagunça: é uma combinação <strong>planejada</strong>. O fluxo de processos do PMBOK 6 e o gráfico das fases mostram uma visão <strong>preditiva</strong>; o <strong>SCRUM</strong> é um exemplo de abordagem <strong>adaptativa</strong>.</p></div>
     </section>
 
-    <!-- 13 -->
-    <section id="cmmi">
-      <h2><span class="num">13</span>CMM e CMMI (aulas em vídeo)</h2>
-      <p style="color:var(--muted);font-size:14px">Resumo das transcrições dos dois vídeos da pasta <code>videos/</code>. Onde o vídeo foi incompleto ou a transcrição errou um nome, a correção está indicada.</p>
+    <div class="part-title" id="parte-3">Parte 3 · Treino para a prova oral</div>
 
-      <h3>Por que esses modelos existem</h3>
-      <p>Imagine contratar uma empresa para criar um site ou aplicativo e receber <strong>prazos não cumpridos</strong>, <strong>gastos excessivos</strong> por falta de planejamento financeiro e um <strong>software desorganizado</strong>. O CMM e o CMMI foram criados para evitar isso: eles <strong>medem e orientam a maturidade</strong> de quem desenvolve software, para que o cliente (por exemplo, um órgão público) não arrisque tempo e dinheiro comprando um software que não funciona ou não tem a qualidade desejada.</p>
+    <!-- ORAL -->
+    <section id="oral">
+      <h2><span class="num">17</span>Perguntas prováveis da prova oral</h2>
+      <div class="callout tip"><p><strong>Como responder na oral:</strong> (1) comece pela <strong>definição</strong> em uma frase; (2) cite as <strong>partes</strong> (as 5 áreas, os 4 pilares, as 5 fases…); (3) dê um <strong>exemplo</strong>; (4) se der, faça uma <strong>comparação</strong> (“diferente de…”). Treine respondendo <strong>em voz alta</strong> antes de abrir a resposta.</p></div>
 
-      <h3>CMM: Capability Maturity Model</h3>
-      <div class="definition"><strong>CMM</strong> (<em>Capability Maturity Model</em>, ou <strong>Modelo de Maturidade da Capacidade</strong>) é o modo de <strong>medir a maturidade de uma empresa</strong> no desenvolvimento e na administração de software. Ele traça planos para a <strong>evolução</strong> da empresa.</div>
-      <ul>
-        <li>Na área de software, o nome correto é <strong>SW-CMM</strong>, porque depois foram criados CMMs para outras áreas.</li>
-        <li>É um modelo de <strong>capacitação dos processos de desenvolvimento de software</strong>.</li>
-        <li>Foi desenvolvido pelo <strong>SEI</strong> (<em>Software Engineering Institute</em>, Instituto de Engenharia de Software) da <strong>Universidade Carnegie Mellon</strong> (Pittsburgh, Pensilvânia, EUA). A transcrição escreve “CEI”, mas a sigla certa é SEI.</li>
-        <li>Foi patrocinado pelo <strong>Departamento de Defesa dos EUA</strong> (mais especificamente a <strong>Força Aérea</strong>), que queria <strong>avaliar a capacidade dos fornecedores de software</strong>.</li>
-        <li>O projeto foi liderado por <strong>Watts Humphrey</strong>, engenheiro de hardware que antes chefiava o desenvolvimento de software da <strong>IBM</strong>.</li>
-      </ul>
+      <h3>Governança de TI</h3>
+      <details class="area">
+        <summary><span class="n">1</span>Qual a diferença entre governança e gestão?</summary>
+        <div class="body"><p>A <strong>governança</strong> define <strong>o que</strong> deve ser feito e <strong>por quê</strong>: regras, políticas e controles para a empresa agir de forma ética, transparente e dentro da lei, protegendo as partes interessadas. A <strong>gestão</strong> define <strong>como</strong> fazer: planeja, aloca recursos, lidera e acompanha o desempenho no dia a dia. Não são dois departamentos; são níveis complementares. A governança dá a direção e controla, a gestão executa.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">2</span>O que é accountability? Quais são os 4 pilares?</summary>
+        <div class="body"><p>É a <strong>responsabilização</strong>, a obrigação de <strong>prestar contas</strong> e responder pelos próprios atos, com transparência e assumindo as consequências. Os pilares são <strong>See it</strong> (enxergar o problema), <strong>Own it</strong> (assumir), <strong>Solve it</strong> (resolver) e <strong>Do it</strong> (executar). O oposto é a <strong>“desculpability”</strong>, que é buscar justificativas e terceirizar o problema.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">3</span>O que é Governança de TI?</summary>
+        <div class="body"><p>É um conjunto de <strong>políticas, normas, procedimentos e atividades</strong> que estruturam o setor de TI da empresa. Segundo o <strong>ITGI</strong>, é <strong>parte da Governança Corporativa</strong> e é formada por liderança, estruturas e processos que garantem que a TI sustente a estratégia do negócio. Traz mais segurança, economia de recursos e processos atualizados.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">4</span>Por que uma empresa precisa de Governança de TI?</summary>
+        <div class="body"><p>Para <strong>justificar os investimentos em TI</strong>, <strong>alinhar a TI ao negócio</strong> e <strong>agregar valor</strong>. Ela também garante a segurança da informação e a integridade dos dados, reduz riscos e protege a credibilidade da empresa. Exemplo histórico: depois de fraudes como a da <strong>Enron</strong>, os EUA criaram a <strong>Lei Sarbanes-Oxley (2002)</strong>, que exige auditoria e controles internos, e isso depende de uma TI bem governada.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">5</span>O que é a Lei Sarbanes-Oxley?</summary>
+        <div class="body"><p>Lei <strong>americana de 2002</strong>, criada depois de escândalos contábeis (Enron, WorldCom). Busca <strong>criar mecanismos de auditoria, aumentar a transparência e evitar fraudes</strong>. Vale também para empresas brasileiras na bolsa de Nova York, como a Petrobras. Exige, por exemplo, controle de versões de documentos, registro de riscos e a <strong>seção 404</strong>: avaliação anual dos controles internos dos relatórios financeiros.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">6</span>Qual a diferença entre Governança de TI e Governança Corporativa? E entre Governança de TI e Gestão de TI?</summary>
+        <div class="body"><p>A <strong>corporativa</strong> cuida da <strong>empresa toda</strong> (acionistas, conselhos, auditorias); a <strong>de TI</strong> é <strong>específica do setor de tecnologia</strong> e está <strong>dentro</strong> da corporativa. Já a <strong>gestão de TI</strong> cuida do <strong>dia a dia</strong> (ferramentas, serviços, equipe, transformação digital), enquanto a <strong>governança de TI</strong> é um <strong>mecanismo de proteção</strong> que garante que a TI siga as normas e políticas. A ordem é: Governança Corporativa ⊃ Governança de TI ⊃ Gestão de TI.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">7</span>Quais são as 5 áreas da Governança de TI?</summary>
+        <div class="body"><p><strong>Alinhamento estratégico</strong> (TI alinhada às metas da empresa), <strong>entrega de valor</strong> (resultados e princípios em harmonia), <strong>gestão de riscos</strong> (prever e reduzir riscos; segurança da informação, backups), <strong>gestão de recursos</strong> (otimizar pessoas e tecnologia) e <strong>gestão de desempenho</strong> (medir para definir metas realistas).</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">8</span>Como implementar a Governança de TI?</summary>
+        <div class="body"><p>Em 6 passos: <strong>1)</strong> planejar (objetivos e prioridades); <strong>2)</strong> escolher o framework (COBIT, ISO 38500, PMBOK…); <strong>3)</strong> elaborar o plano de implementação (identificar pontos fracos e definir o escopo); <strong>4)</strong> criar o ambiente apropriado (apoio dos envolvidos, plano B); <strong>5)</strong> operar e medir os resultados com indicadores; <strong>6)</strong> analisar a eficácia e buscar melhoria contínua.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">9</span>O que faz uma governança de TI dar certo?</summary>
+        <div class="body"><p><strong>Compromisso da alta gestão</strong>, <strong>comunicação efetiva</strong> (tratar a resistência à mudança), <strong>capacitação</strong> para superar barreiras humanas e culturais, <strong>foco em resultados rápidos</strong> (geram adesão e senso de urgência) e <strong>apoio dos stakeholders</strong>.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">10</span>O que é gerenciamento de serviços e quais os seus pilares?</summary>
+        <div class="body"><p>Serviço é uma atividade ou benefício vendido, ou oferecido junto com um produto. O <strong>gerenciamento de serviços</strong> é o conjunto de condutas que garante <strong>qualidade, eficiência e excelência</strong>, com o objetivo de <strong>satisfazer o cliente</strong>. Pilares: <strong>equipe, processos, parceiros e procedimentos</strong>. Cada etapa precisa de um indicador. Importa porque cliente satisfeito vira fiel, e reconquistar um cliente é mais difícil que conquistar um novo.</p></div>
+      </details>
 
-      <h3>Empresa imatura x empresa madura</h3>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th></th><th><strong>Organização imatura</strong></th><th><strong>Organização madura</strong> (o objetivo)</th></tr></thead>
-          <tbody>
-            <tr><td>Processo</td><td>Improvisado, imprevisível, sem controle (“caótico”)</td><td>Controlado, definido e com qualidade muito boa</td></tr>
-            <tr><td>Papéis</td><td>Indefinidos; dependem de “heróis” que apagam incêndios</td><td><strong>Papéis e responsabilidades bem definidos</strong></td></tr>
-            <tr><td>Histórico</td><td>Sem registros; não dá para medir evolução</td><td><strong>Base histórica</strong>: registro das atividades para medir e verificar a evolução do desempenho</td></tr>
-            <tr><td>Comunicação</td><td>Descoordenada</td><td><strong>Comunicação efetiva</strong> entre o gerente e toda a equipe</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h3>Linha do tempo do CMM</h3>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Data</th><th>Fato</th></tr></thead>
-          <tbody>
-            <tr><td>Década de 1980 / 1986</td><td>Início dos trabalhos de criação do CMM</td></tr>
-            <tr><td>Junho de 1987</td><td>Primeira descrição do modelo de maturidade do processo de software</td></tr>
-            <tr><td>Setembro de 1987</td><td>Versão preliminar do <strong>questionário de maturidade</strong></td></tr>
-            <tr><td>Agosto de 1991</td><td><strong>CMM 1.0</strong>, a primeira versão publicada</td></tr>
-            <tr><td>1993</td><td><strong>CMM 1.1</strong>, versão melhorada</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>O SW-CMM foi um <strong>sucesso</strong>, mas era <strong>específico para software</strong>. Por isso surgiram outros CMMs:</p>
-      <ul>
-        <li><strong>P-CMM (People-CMM):</strong> recursos humanos;</li>
-        <li><strong>SA-CMM:</strong> aquisição de software;</li>
-        <li><strong>SE-CMM:</strong> engenharia de sistemas.</li>
-      </ul>
-      <div class="callout"><p><strong>Problema:</strong> cada modelo usava <strong>termos diferentes</strong>, o que dificultava aplicar vários CMMs juntos na mesma empresa. Foi isso que motivou a criação do <strong>CMMI</strong>.</p></div>
-
-      <h3>Os 5 níveis de maturidade do CMM (SW-CMM)</h3>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Nível</th><th>Processo</th><th>Áreas-chave de processo (KPAs)</th><th>Pessoas</th></tr></thead>
-          <tbody>
-            <tr><td><strong>1 – Inicial</strong></td><td><strong>Imprevisível e sem controle</strong> (caótico)</td><td><strong>Não tem KPAs</strong>: o trabalho é feito de qualquer maneira</td><td>“<strong>Heróis</strong>” individuais apagando incêndios e controlando crises; disciplinas descoordenadas</td></tr>
-            <tr><td><strong>2 – Repetível</strong></td><td><strong>Disciplinado</strong>, com regras</td><td><strong>Planejamento de projetos</strong>, <strong>gerenciamento de requisitos</strong> (atividades bem controladas)</td><td>Apoio administrativo, mais comprometimento</td></tr>
-            <tr><td><strong>3 – Definido</strong></td><td><strong>Consistente e padronizado</strong></td><td>Engenharia de produto de software, <strong>coordenação intergrupos</strong>, revisões (por pares), <strong>programa de treinamento</strong></td><td><strong>Treinamento planejado</strong>; grupos bem definidos trabalhando juntos</td></tr>
-            <tr><td><strong>4 – Gerenciado</strong></td><td><strong>Previsível e controlado</strong>: sabe-se as datas e aonde se vai chegar</td><td><strong>Gerenciamento quantitativo do processo</strong>, gerenciamento da qualidade</td><td>Forte senso de trabalho em equipe</td></tr>
-            <tr><td><strong>5 – Otimizado</strong></td><td><strong>Continuamente melhorado</strong>: qualidade excelente</td><td><strong>Prevenção de defeitos</strong>, <strong>gerenciamento de mudança de tecnologia</strong>, gerenciamento de mudança de processo</td><td>Equipe integrada e <strong>todos envolvidos na melhoria do processo</strong></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="callout tip"><p><strong>Chave do nível 5:</strong> melhoria <strong>contínua</strong> do processo. Compare o 1 (<strong>imprevisível</strong>) com o 4 (<strong>previsível</strong>). <strong>KPA</strong> = <em>Key Process Area</em> (área-chave de processo).</p></div>
-
-      <h3>CMMI: Capability Maturity Model Integration</h3>
-      <div class="definition"><strong>CMMI</strong> (<em>Capability Maturity Model Integration</em>, ou <strong>Modelo de Capacitação e Maturidade Integrado</strong>) é um <strong>conjunto de boas práticas</strong> que orienta a implementação de atividades para alcançar <strong>metas pré-estabelecidas</strong>, <strong>aumentando a maturidade organizacional</strong> e ajudando a obter os resultados esperados pela área de TI.</div>
-      <ul>
-        <li>O <strong>“I” significa Integração</strong>: o CMMI juntou os vários CMMs num modelo só, facilitando a implantação.</li>
-        <li>É o <strong>sucessor do CMM</strong>. Tem origem em <strong>três modelos</strong>: <strong>SW-CMM</strong> (software), <strong>EIA-SECM</strong> (engenharia de sistemas) e <strong>IPD-CMM</strong> (desenvolvimento integrado de produto).</li>
-        <li>Integra disciplinas como <strong>engenharia de software</strong> e <strong>engenharia de sistemas</strong> (que vale para qualquer sistema, não só computacional), além do <strong>desenvolvimento integrado do produto e do processo</strong>.</li>
-        <li>Usa a <strong>colaboração dos stakeholders</strong> para satisfazer os requisitos e as expectativas dos clientes, e também controla as <strong>fontes de aquisição</strong> (fornecedores).</li>
-        <li>O CMMI <strong>descreve orientações</strong> para definir e implantar processos. Ele <strong>não descreve os processos propriamente ditos</strong> (diz <em>o que</em> fazer, não <em>como</em>).</li>
-        <li><strong>Objetivo principal</strong> (questão CESPE, considerada <strong>CERTA</strong>): dar às organizações <strong>diretrizes baseadas em melhores práticas</strong> para melhorar processos e habilidades, cobrindo o <strong>ciclo de vida completo</strong> de produtos e serviços: <strong>concepção, desenvolvimento, aquisição, entrega e manutenção</strong>.</li>
-      </ul>
-
-      <h3>Linha do tempo do CMMI</h3>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Data</th><th>Versão / fato</th></tr></thead>
-          <tbody>
-            <tr><td>1999</td><td>Primeiro esboço (<em>draft</em>), versão <strong>0.2</strong></td></tr>
-            <tr><td>Agosto de 2000</td><td><strong>CMMI 1.0</strong></td></tr>
-            <tr><td>Março de 2002</td><td><strong>CMMI 1.1</strong> (o vídeo curto chama essa de “primeira versão”)</td></tr>
-            <tr><td>Agosto de 2006</td><td><strong>CMMI 1.2</strong></td></tr>
-            <tr><td>Novembro de 2010</td><td><strong>CMMI 1.3</strong>: suporte ao <strong>desenvolvimento ágil</strong> e melhoria nas práticas de alta maturidade</td></tr>
-            <tr><td>2016</td><td>O Instituto CMMI foi <strong>comprado pela ISACA</strong>, que hoje o administra</td></tr>
-            <tr><td>Março de 2018</td><td><strong>CMMI 2.0</strong>, a versão mais recente citada</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>Em 2015, mais de <strong>1,9 mil empresas</strong> do mundo estavam no ranking de maturidade CMMI, com crescimento de mais de <strong>28%</strong> sobre o ano anterior.</p>
-
-      <h3>Os 5 níveis de maturidade do CMMI</h3>
-      <div class="grid">
-        <div class="card"><h4>1 – Inicial</h4><p>Processo imprevisível, pouco controlado, reativo.</p></div>
-        <div class="card"><h4>2 – Gerenciado</h4><p>Processos planejados e controlados por <strong>projeto</strong>.</p></div>
-        <div class="card"><h4>3 – Definido</h4><p>Processos padronizados para a <strong>organização</strong>.</p></div>
-        <div class="card"><h4>4 – Quantitativamente gerenciado</h4><p>Processo <strong>medido</strong> e controlado com números.</p></div>
-        <div class="card"><h4>5 – Em otimização</h4><p><strong>Melhoria contínua</strong> da organização.</p></div>
-      </div>
-      <div class="callout"><p><strong>Pegadinha:</strong> o nível 2 do <strong>CMM</strong> é <strong>Repetível</strong>, e o do <strong>CMMI</strong> é <strong>Gerenciado</strong>. O nível 4 do CMM é <strong>Gerenciado</strong>, e o do CMMI é <strong>Quantitativamente gerenciado</strong>.</p></div>
-      <p style="color:var(--muted);font-size:14px">Complemento (não está no vídeo, mas ajuda a entender a questão abaixo): o CMMI 1.3 tem duas representações. A <strong>por estágios</strong> usa os <strong>níveis de maturidade</strong> 1 a 5 acima, para a organização inteira. A <strong>contínua</strong> usa <strong>níveis de capacidade</strong> por área de processo: <strong>0 Incompleto, 1 Executado, 2 Gerenciado, 3 Definido</strong>.</p>
-
-      <h3>Benefícios do CMMI 2.0 (dados do Instituto CMMI)</h3>
-      <div class="grid">
-        <div class="card"><h4>−54%</h4><p>de retrabalho</p></div>
-        <div class="card"><h4>até +70%</h4><p>de qualidade do produto</p></div>
-        <div class="card"><h4>até +54%</h4><p>de produtividade</p></div>
-        <div class="card"><h4>até +23%</h4><p>na contenção de defeitos (média)</p></div>
-        <div class="card"><h4>até +38%</h4><p>de velocidade de desenvolvimento</p></div>
-      </div>
-      <p>Ou seja: adotar o CMMI melhora o <strong>processo de desenvolvimento como um todo</strong>, e não só a medição da capacidade.</p>
-
-      <h3>Avaliação: SCAMPI</h3>
-      <p>O CMMI tem um método de avaliação (<em>appraisal</em>) chamado <strong>SCAMPI</strong> (<em>Standard CMMI Appraisal Method for Process Improvement</em>; a transcrição escreve “SCAMP”). É um <strong>método de checagem</strong> que determina o <strong>nível de aderência</strong> de um processo, ou conjunto de processos, ao <strong>modelo de referência</strong> do CMMI.</p>
-      <ul>
-        <li>A <strong>certificação expira</strong>: depois de um tempo, a empresa precisa ser <strong>reavaliada</strong> para manter o nível.</li>
-        <li>O site do Instituto CMMI permite buscar avaliações por <strong>país, nível e ano</strong>. Cada resultado mostra a empresa, o líder da avaliação, os patrocinadores (<em>sponsors</em>), a empresa parceira e a <strong>validade</strong>.</li>
-      </ul>
-
-      <h3>Estrutura do CMMI</h3>
-      <ul>
-        <li><strong>Área de Processo (PA, <em>Process Area</em>):</strong> conjunto de práticas relacionadas que, executadas <strong>coletivamente</strong>, satisfazem metas importantes para melhorar aquela área. É o equivalente às KPAs do CMM.</li>
-        <li><strong>Metas específicas:</strong> valem para <strong>uma</strong> área de processo; descrevem o que deve ser implementado para satisfazê-la e são usadas nas avaliações.</li>
-        <li><strong>Práticas específicas</strong>, com <strong>produtos típicos de trabalho</strong> e <strong>subpráticas</strong>.</li>
-        <li><strong>Metas genéricas</strong> e <strong>práticas genéricas</strong> (valem para várias áreas), com subpráticas e elaborações.</li>
-        <li>Cada PA tem <strong>propósito</strong>, <strong>notas introdutórias</strong> e <strong>áreas relacionadas</strong> (as PAs formam uma rede).</li>
-        <li>Tipos de componente: <strong>requerido</strong> (metas), <strong>esperado</strong> (práticas) e <strong>informativo</strong> (subpráticas, produtos típicos, notas).</li>
-      </ul>
-      <div class="callout tip"><p><strong>Exemplo, PA Gerenciamento de Requisitos.</strong> Meta específica: <strong>gerenciar os requisitos</strong> e identificar as <strong>inconsistências</strong> com os planos e produtos de trabalho. Prática específica: <strong>manter a rastreabilidade bidirecional</strong> dos requisitos (saber de onde veio cada um, por exemplo de uma entrevista). Produtos de trabalho: <strong>matriz de rastreabilidade</strong> e <strong>sistema de acompanhamento dos requisitos</strong>.</p></div>
-
-      <h3>As 4 categorias de áreas de processo</h3>
-      <p class="hint">Clique em cada categoria para ver os exemplos.</p>
-      <div class="phases">
-        <details class="phase">
-          <summary><div class="step">1</div><h4>Gerenciamento de Processos</h4><p>Definição, planejamento, recursos e melhoria dos processos</p></summary>
-          <div class="more"><p>Foco no processo organizacional, definição do processo organizacional, treinamento organizacional, desempenho do processo organizacional, inovação e desenvolvimento organizacional.</p></div>
-        </details>
-        <details class="phase">
-          <summary><div class="step">2</div><h4>Gerenciamento de Projetos</h4><p>Gerência dos projetos</p></summary>
-          <div class="more"><p>Planejamento de projetos, monitoramento e controle de projetos, gerência de fornecedores etc.</p></div>
-        </details>
-        <details class="phase">
-          <summary><div class="step">3</div><h4>Engenharia</h4><p>Desenvolvimento e manutenção comuns às engenharias</p></summary>
-          <div class="more"><p>Gerência de requisitos, desenvolvimento de requisitos, solução técnica etc.</p></div>
-        </details>
-        <details class="phase">
-          <summary><div class="step">4</div><h4>Suporte</h4><p>Apoio ao desenvolvimento e à manutenção</p></summary>
-          <div class="more"><p>Gerência de configuração, garantia da qualidade do processo e do produto etc.</p></div>
-        </details>
-      </div>
-
-      <h3>CMMI na prática</h3>
-      <ul>
-        <li><strong>Empresas certificadas no Brasil</strong> (exemplos do vídeo): nível 2, SERPRO, HP, BSI Tecnologia, Embraer, Serasa, Linknet; nível 3, IBM São Paulo (SW-CMM), Politec, Unitec (BA), CPqD (SP); nível 4, CPM Praxis (BA); nível 5, IBM, CPM Praxis, Accenture e Instituto Atlântico (CE).</li>
-        <li><strong>Avaliações de 2008 a 2018:</strong> a maioria das empresas avaliadas ficou no <strong>nível 3</strong>, e muitas no nível 5. Foram milhares de empresas.</li>
-        <li><strong>Avaliações por país:</strong> 1º <strong>China</strong> (crescimento disparado, quase <strong>1.800 avaliações em 2018</strong>), 2º <strong>EUA</strong>, 3º <strong>Índia</strong> (polo de software terceirizado em busca de qualidade), 4º <strong>México</strong>.</li>
-        <li><strong>Licitações:</strong> o CMMI é usado como exigência em compras públicas. Exemplo: o edital da <strong>Ancine (2011)</strong> exigia certificado válido de <strong>CMMI nível 3</strong> ou <strong>MPS.BR nível C</strong>. O <strong>MPS.BR</strong> é o <strong>concorrente brasileiro</strong> do CMMI. Para empresas de software, a certificação é um <strong>investimento</strong> necessário para participar de licitações.</li>
-        <li><strong>Livros indicados:</strong> um de 2010 sobre como <strong>integrar o CMMI com métodos ágeis</strong>, e um de 2016 sobre <strong>CMMI-DEV e CMMI-SVC</strong> aplicados em três organizações de Maringá (PR).</li>
-      </ul>
-
-      <h3>Questões de concurso comentadas</h3>
-      <div class="card">
-        <h4>1) Câmara de Carmo do Cajuru/MG, 2018</h4>
-        <p>“O nível de capacidade 2 do CMMI, na versão 1.3, corresponde ao nível: a) definido · b) executado · c) <strong>gerenciado</strong> · d) incompleto.”</p>
-        <p><strong>Resposta: C, Gerenciado.</strong> Pela escala de capacidade, 0 = Incompleto, 1 = Executado, 2 = Gerenciado, 3 = Definido.</p>
-      </div>
-      <div class="card" style="margin-top:12px">
-        <h4>2) CESPE/Cebraspe, 2011 (certo ou errado)</h4>
-        <p>“O objetivo principal do CMMI é prover as organizações de diretrizes fundamentadas em melhores práticas e contribuir, assim, para a melhoria dos processos e habilidades organizacionais, cobrindo o ciclo de vida de produtos e serviços completos nas fases de concepção, desenvolvimento, aquisição, entrega e manutenção.”</p>
-        <p><strong>Resposta: CERTO.</strong></p>
-      </div>
+      <h3>Gestão de Projetos</h3>
+      <details class="area">
+        <summary><span class="n">11</span>O que é um projeto? Qual a diferença para um processo?</summary>
+        <div class="body"><p>Projeto é um <strong>esforço temporário</strong>, com início e fim, para criar um <strong>produto, serviço ou resultado único</strong>. Ex.: construir uma ponte, criar um sistema. <strong>Processo</strong> é uma <strong>rotina contínua e repetitiva</strong>. Ex.: folha de pagamento, linha de produção.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">12</span>Quais são as fases do ciclo de vida de um projeto?</summary>
+        <div class="body"><p><strong>Iniciação</strong> (“definir o destino”: ideias e necessidades), <strong>planejamento</strong> (“traçar o caminho”: metas, gerente, atividades, cronograma, equipe), <strong>execução</strong> (“manter o rumo”: fazer o que foi planejado, comunicação) e <strong>finalização</strong> (“apurar e aprender”: entrega e lições aprendidas). O <strong>controle</strong> acontece do início ao fim. No gráfico, as fases se sobrepõem e a execução tem o pico mais alto.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">13</span>O que é a restrição tripla?</summary>
+        <div class="body"><p>São as variáveis <strong>escopo, tempo e custo</strong> (com a <strong>qualidade</strong> no centro). Mexer em uma afeta as outras: aumentar o escopo exige mais tempo ou mais dinheiro. Na abordagem preditiva o escopo é fixo; na ágil, o tempo e o custo são fixos e o escopo varia.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">14</span>O que é o PMI e o PMBOK?</summary>
+        <div class="body"><p>O <strong>PMI</strong> é a <strong>instituição</strong> (EUA, 1969, sem fins lucrativos) que reúne profissionais de projetos e dá certificações como a <strong>PMP</strong>. O <strong>PMBOK</strong> é o <strong>guia de boas práticas</strong> que ele publica. Na 6ª edição tem <strong>10 áreas de conhecimento</strong>, <strong>5 grupos de processos</strong> e <strong>49 processos</strong>. Seus pilares: previsibilidade, padronização, melhor tomada de decisão e visibilidade do projeto.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">15</span>Quais são as 10 áreas de conhecimento do PMBOK?</summary>
+        <div class="body"><p><strong>Integração, Escopo, Cronograma, Custos, Qualidade, Recursos, Comunicações, Riscos, Aquisições e Partes Interessadas.</strong> A Integração une todas as outras e é a principal responsabilidade do gerente de projeto.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">16</span>Quais são os 5 grupos de processos?</summary>
+        <div class="body"><p><strong>Iniciação</strong> (2 processos, ex.: Termo de Abertura), <strong>Planejamento</strong> (24, o maior grupo), <strong>Execução</strong> (10), <strong>Monitoramento e Controle</strong> (12) e <strong>Encerramento</strong> (1). Total: 49.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">17</span>Qual a diferença entre risco e problema? Como se trata um risco?</summary>
+        <div class="body"><p><strong>Risco</strong> é algo que <strong>pode acontecer</strong> (é identificado antes); <strong>problema</strong> é algo que <strong>já está acontecendo</strong>. O objetivo é aumentar a chance e o impacto dos riscos <strong>positivos</strong> e reduzir os <strong>negativos</strong>. Pela criticidade: <strong>alta</strong> pede reuniões frequentes e reserva de contingência; <strong>média</strong>, acompanhamento periódico e marcos; <strong>baixa</strong>, acompanhamento leve.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">18</span>O que é a Matriz RACI?</summary>
+        <div class="body"><p>Ferramenta da área de <strong>Recursos</strong> que define papéis em cada atividade: <strong>R</strong>esponsible (executa), <strong>A</strong>ccountable (aprova e responde pela entrega; <strong>só um por atividade</strong>), <strong>C</strong>onsulted (consultado, comunicação de mão dupla) e <strong>I</strong>nformed (informado, mão única).</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">19</span>Explique o SCRUM.</summary>
+        <div class="body"><p>Framework <strong>ágil</strong> para projetos de software. <strong>Artefatos</strong> (como no slide): Product Backlog (lista do que implementar), Sprint (ciclo de 2 a 4 semanas) e Sprint Backlog (o que entra na sprint). <strong>Papéis:</strong> Product Owner (define e prioriza o backlog), Dev Team (faz o trabalho) e Scrum Master (facilitador, remove obstáculos). <strong>Reuniões:</strong> Sprint Planning, Daily Scrum, Sprint Review e Retrospective. Agilidade não é velocidade; é <strong>adaptação às mudanças</strong> com disciplina.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">20</span>Quais as diferenças entre as abordagens preditiva, adaptativa e híbrida?</summary>
+        <div class="body"><p><strong>Preditiva</strong> (cascata): tudo planejado no início, fases em sequência, mudanças evitadas, entrega no final; boa para requisitos estáveis, como uma ponte. <strong>Adaptativa</strong> (ágil): planejamento contínuo, entregas frequentes, cliente participa o tempo todo; boa para alta incerteza, como um app com SCRUM. <strong>Híbrida</strong>: combina as duas, ex.: contrato e orçamento preditivos com desenvolvimento em sprints. A escolha depende da incerteza, das mudanças esperadas, do cliente, de regulação e da cultura da equipe.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">21</span>Como Governança de TI e Gestão de Projetos se conectam?</summary>
+        <div class="body"><p>O <strong>PMBOK</strong> é um dos frameworks citados no passo 2 da implementação da governança (“escolher o framework”). A governança decide <strong>quais</strong> projetos de TI fazer e <strong>por quê</strong> (alinhamento estratégico, entrega de valor); a gestão de projetos garante que eles sejam feitos <strong>dentro do escopo, prazo e custo</strong>. A gestão de riscos aparece nas duas.</p></div>
+      </details>
     </section>
 
-    <!-- 14 -->
+    <!-- 18 -->
     <section id="revisao">
-      <h2><span class="num">14</span>Revisão rápida para a prova</h2>
+      <h2><span class="num">18</span>Revisão rápida para a prova</h2>
       <ul class="review">
+        <li><strong>Governança</strong> = “o que e por quê” (regras, ética, transparência, conformidade). <strong>Gestão</strong> = “como” (execução, operacional). Complementares, não são dois departamentos.</li>
+        <li><strong>Accountability</strong> = prestar contas e assumir as consequências: <strong>See it → Own it → Solve it → Do it</strong>. Oposto: “desculpability”.</li>
+        <li><strong>Sarbanes-Oxley</strong> (EUA, 2002, após a Enron): auditoria, transparência, evitar fraudes; <strong>seção 404</strong> = avaliação anual dos controles internos.</li>
+        <li><strong>Por que governar a TI:</strong> justificar investimentos, alinhar a TI ao negócio, agregar valor.</li>
+        <li><strong>ITGI:</strong> Governança de TI é <strong>parte da Governança Corporativa</strong>. Corporativa ⊃ Gov. de TI ⊃ Gestão de TI.</li>
+        <li><strong>Gov. de TI x Corporativa:</strong> específica da TI x empresa toda. <strong>Gov. de TI x Gestão de TI:</strong> mecanismo de proteção (normas) x dia a dia.</li>
+        <li><strong>5 áreas:</strong> alinhamento estratégico · entrega de valor · gestão de riscos · gestão de recursos · gestão de desempenho.</li>
+        <li><strong>6 passos:</strong> planejar → escolher framework → plano de implementação → ambiente apropriado → operar e medir → analisar a eficácia.</li>
+        <li><strong>Sucesso:</strong> alta gestão, comunicação, capacitação, resultados rápidos, stakeholders.</li>
+        <li><strong>Serviços — 4 pilares:</strong> equipe, processos, parceiros, procedimentos. Objetivo: <strong>satisfação do cliente</strong>, com indicadores.</li>
         <li><strong>Projeto</strong> = esforço <strong>temporário</strong> para um resultado <strong>único</strong>. <strong>Processo</strong> = rotina <strong>repetitiva</strong>.</li>
         <li><strong>Fases:</strong> Iniciação → Planejamento → Execução → (Controle o tempo todo) → Finalização.</li>
         <li><strong>Metáforas:</strong> Definir o destino · Traçar o caminho · Manter o rumo · Apurar e aprender.</li>
@@ -955,19 +1149,10 @@
         <li><strong>PMI</strong> = instituição (EUA, 1969, sem fins lucrativos) que publica o <strong>PMBOK</strong> e certifica (<strong>PMP</strong>).</li>
         <li><strong>Abordagens:</strong> <strong>preditiva</strong> (tudo planejado no início, entrega no final, ex.: ponte) · <strong>adaptativa/ágil</strong> (planejamento contínuo, entregas frequentes, ex.: SCRUM) · <strong>híbrida</strong> (combina as duas).</li>
         <li><strong>Preditiva fixa o escopo</strong>; <strong>ágil fixa tempo e custo</strong>, e o escopo varia.</li>
-        <li><strong>CMM</strong> = Modelo de Maturidade da Capacidade (SW-CMM), criado pelo <strong>SEI/Carnegie Mellon</strong> para o <strong>Departamento de Defesa dos EUA</strong> avaliar fornecedores de software. CMM 1.0 em 1991.</li>
-        <li><strong>Níveis do CMM:</strong> 1 Inicial (caótico, heróis, sem KPAs) → 2 <strong>Repetível</strong> → 3 Definido → 4 <strong>Gerenciado</strong> → 5 Otimizado (melhoria contínua).</li>
-        <li><strong>CMMI</strong>: o “I” é de <strong>Integração</strong>, juntando SW-CMM, EIA-SECM e IPD-CMM. Diz <em>o que</em> fazer, não <em>como</em>. Hoje é administrado pela <strong>ISACA</strong> (desde 2016). Versão mais recente: 2.0 (2018).</li>
-        <li><strong>Níveis de maturidade do CMMI:</strong> 1 Inicial → 2 <strong>Gerenciado</strong> → 3 Definido → 4 <strong>Quantitativamente gerenciado</strong> → 5 Em otimização.</li>
-        <li><strong>Níveis de capacidade do CMMI 1.3:</strong> 0 Incompleto · 1 Executado · 2 <strong>Gerenciado</strong> · 3 Definido.</li>
-        <li><strong>SCAMPI</strong> = método de avaliação do CMMI (aderência ao modelo). A certificação <strong>expira</strong>.</li>
-        <li><strong>4 categorias de PAs:</strong> Gerenciamento de Processos · Gerenciamento de Projetos · Engenharia · Suporte.</li>
-        <li><strong>Gerenciamento de Requisitos:</strong> rastreabilidade bidirecional → matriz de rastreabilidade.</li>
-        <li><strong>MPS.BR</strong> é o concorrente brasileiro. Licitações exigem, por exemplo, <strong>CMMI 3 ou MPS.BR C</strong> (Ancine 2011).</li>
       </ul>
     </section>
 
-    <footer>Resumo de estudo · Gestão de Projetos · 1ª aula</footer>
+    <footer>Resumo de estudo · GTI · Recuperação (prova oral)</footer>
   </main>
 </div>
 

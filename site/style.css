@@ -124,7 +124,8 @@ body {
   border-right: 1px solid var(--border);
 }
 .sidebar h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 8px 10px; }
-.sidebar ol { list-style: none; margin: 0; padding: 0; counter-reset: toc; }
+.sidebar ol { list-style: none; margin: 0; padding: 0; }
+.sidebar { counter-reset: toc; }
 .sidebar li { counter-increment: toc; }
 .sidebar a {
   display: flex;
@@ -401,6 +402,27 @@ details.group b { font-variant-numeric: tabular-nums; color: var(--accent); marg
 
 /* Review checklist */
 .review li { margin: 8px 0; }
+
+/* Divisão em partes (recuperação) */
+.part-title {
+  margin: 36px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.sidebar .nav-part {
+  margin: 16px 8px 4px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--muted);
+}
+.hero .callout { margin: 0 0 14px; }
 
 footer { color: var(--muted); font-size: 13px; text-align: center; padding: 20px; }
 
