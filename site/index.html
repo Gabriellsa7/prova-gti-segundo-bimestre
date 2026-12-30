@@ -24,7 +24,7 @@
       <li><a href="#gov-gestao">Governança x Gestão</a></li>
       <li><a href="#gov-motivacao">Gov. de TI: motivação</a></li>
       <li><a href="#gov-ti">Governança em TI</a></li>
-      <li><a href="#servicos">Gerenciamento de Serviços</a></li>
+      <li><a href="#servicos">Serviços, SLA e SLM</a></li>
     </ol>
     <p class="nav-part">Parte 2 · Projetos</p>
     <ol start="5">
@@ -52,7 +52,7 @@
     <div class="hero">
       <div class="eyebrow">GTI · Recuperação (prova oral)</div>
       <h1>Governança de TI e Gestão de Projetos</h1>
-      <p>Todo o conteúdo da recuperação em um só lugar: governança x gestão, accountability, motivação e Lei Sarbanes-Oxley, as 5 áreas e os 6 passos da Governança de TI, gerenciamento de serviços, e toda a parte de projetos (ciclo de vida, PMBOK, RACI, riscos, SCRUM, abordagens). No fim, 21 perguntas prováveis da oral com resposta modelo.</p>
+      <p>Todo o conteúdo da recuperação em um só lugar: governança x gestão, accountability, motivação e Lei Sarbanes-Oxley, as 5 áreas e os 6 passos da Governança de TI, gerenciamento de serviços (com SLA, SLM e SLA melancia), e toda a parte de projetos (ciclo de vida, PMBOK, RACI, riscos, SCRUM, abordagens). No fim, 23 perguntas prováveis da oral com resposta modelo.</p>
       <div class="callout warn"><p><strong>Não caem na recuperação:</strong> ITIL e CMM/CMMI.</p></div>
       <ul class="sources">
         <li>Slides 0.1, 1.2, 1.3 e 2.0 (1º bimestre)</li>
@@ -312,6 +312,35 @@
         <li><strong>Objetivo:</strong> garantir a <strong>máxima satisfação do cliente</strong>, alinhando <strong>planejamento, execução, controle, mensuração e avaliação</strong>, cada etapa com um <strong>indicador</strong> (métrica).</li>
         <li><strong>Importância:</strong> cliente <strong>fiel e defensor</strong> da marca, o que aumenta a lucratividade. <strong>Reconquistar um cliente é mais difícil do que conquistar um novo.</strong></li>
       </ul>
+
+      <h3 id="sla">SLA e SLM</h3>
+      <div class="definition"><strong>SLA</strong> (<em>Service Level Agreement</em>, Acordo de Nível de Serviço): <strong>acordo documentado</strong> entre o provedor e o cliente que define <strong>qual serviço</strong> será entregue e <strong>com que nível de qualidade</strong>, com metas mensuráveis.<br><strong>SLM</strong> (<em>Service Level Management</em>, Gerenciamento de Nível de Serviço): <strong>processo contínuo</strong> de negociar, monitorar, relatar e melhorar os SLAs.</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th></th><th>SLA</th><th>SLM</th></tr></thead>
+          <tbody>
+            <tr><td><strong>O que é</strong></td><td>O <strong>acordo</strong> (documento)</td><td>O <strong>processo</strong> que cuida do acordo</td></tr>
+            <tr><td><strong>Pergunta</strong></td><td>O que foi <strong>prometido</strong>?</td><td>Está sendo <strong>cumprido</strong>? Como melhorar?</td></tr>
+            <tr><td><strong>Duração</strong></td><td>Vale por um período e é revisado</td><td>Contínuo, em ciclo</td></tr>
+            <tr><td><strong>Exemplo</strong></td><td>“Internet disponível 99,9% do mês; chamado crítico respondido em até 1 hora”</td><td>Medir a disponibilidade todo mês, apresentar o relatório ao cliente e corrigir os desvios</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li><strong>O que um SLA costuma ter:</strong> descrição do serviço, metas e indicadores, horário de atendimento, responsabilidades de cada parte, forma de medição e <strong>penalidades</strong> (multa ou desconto) se não for cumprido.</li>
+        <li><strong>Métricas comuns:</strong> disponibilidade, tempo de resposta, tempo de resolução e satisfação do cliente.</li>
+        <li><strong>Ciclo do SLM:</strong> definir e negociar → documentar no SLA → monitorar → relatar → revisar e melhorar.</li>
+      </ul>
+
+      <h3 id="sla-melancia">SLA melancia</h3>
+      <div class="definition"><strong>SLA melancia</strong> (<em>watermelon SLA</em>): <strong>verde por fora, vermelho por dentro</strong>. Os indicadores mostram que as metas foram cumpridas (verde), mas o <strong>cliente está insatisfeito</strong> (vermelho).</div>
+      <ul>
+        <li><strong>Exemplo 1:</strong> o SLA promete 99,9% de disponibilidade e o mês fecha dentro da meta. Só que os cerca de 40 minutos fora do ar foram na hora de maior venda da loja.</li>
+        <li><strong>Exemplo 2:</strong> o suporte fecha todos os chamados no prazo, mas sem resolver o problema, e o cliente precisa abrir outro.</li>
+        <li><strong>Por que acontece:</strong> mede-se só o <strong>lado técnico</strong>, e não o <strong>impacto no negócio</strong> nem a <strong>experiência do cliente</strong>; ou as metas foram definidas sem ouvir o cliente.</li>
+        <li><strong>Como evitar:</strong> definir as metas <strong>junto com o cliente</strong>, medir também a <strong>satisfação</strong> (pesquisas, chamados reabertos), olhar o serviço de ponta a ponta e <strong>revisar o SLA</strong> periodicamente. Isso é papel do <strong>SLM</strong>.</li>
+      </ul>
+      <div class="callout tip"><p><strong>Para não esquecer:</strong> SLA é o <strong>acordo</strong>, SLM é a <strong>gestão</strong> do acordo, e melancia é quando o <strong>relatório está verde e o cliente está vermelho</strong>.</p></div>
     </section>
 
     <div class="part-title" id="parte-2">Parte 2 · Gestão de Projetos (2º bimestre)</div>
@@ -1070,50 +1099,58 @@
         <summary><span class="n">10</span>O que é gerenciamento de serviços e quais os seus pilares?</summary>
         <div class="body"><p>Serviço é uma atividade ou benefício vendido, ou oferecido junto com um produto. O <strong>gerenciamento de serviços</strong> é o conjunto de condutas que garante <strong>qualidade, eficiência e excelência</strong>, com o objetivo de <strong>satisfazer o cliente</strong>. Pilares: <strong>equipe, processos, parceiros e procedimentos</strong>. Cada etapa precisa de um indicador. Importa porque cliente satisfeito vira fiel, e reconquistar um cliente é mais difícil que conquistar um novo.</p></div>
       </details>
+      <details class="area">
+        <summary><span class="n">11</span>O que é SLA e o que é SLM? Qual a diferença?</summary>
+        <div class="body"><p><strong>SLA</strong> é o Acordo de Nível de Serviço: um <strong>documento</strong> entre provedor e cliente que define o serviço e as <strong>metas mensuráveis</strong> de qualidade, como 99,9% de disponibilidade ou resposta em até 1 hora. <strong>SLM</strong> é o Gerenciamento de Nível de Serviço: o <strong>processo contínuo</strong> de negociar, monitorar, relatar e melhorar esses acordos. Ou seja, o SLA é o que foi prometido, e o SLM garante que a promessa seja cumprida e continue fazendo sentido.</p></div>
+      </details>
+      <details class="area">
+        <summary><span class="n">12</span>O que significa SLA melancia?</summary>
+        <div class="body"><p>É o SLA <strong>verde por fora e vermelho por dentro</strong>: os indicadores dizem que as metas foram cumpridas, mas o <strong>cliente está insatisfeito</strong>. Ex.: o suporte fecha todos os chamados no prazo, mas sem resolver o problema. Acontece quando se mede só o lado técnico, e não a experiência do cliente e o impacto no negócio. Para evitar, definem-se as metas <strong>com o cliente</strong>, mede-se também a <strong>satisfação</strong> e revisa-se o SLA periodicamente.</p></div>
+      </details>
 
       <h3>Gestão de Projetos</h3>
       <details class="area">
-        <summary><span class="n">11</span>O que é um projeto? Qual a diferença para um processo?</summary>
+        <summary><span class="n">13</span>O que é um projeto? Qual a diferença para um processo?</summary>
         <div class="body"><p>Projeto é um <strong>esforço temporário</strong>, com início e fim, para criar um <strong>produto, serviço ou resultado único</strong>. Ex.: construir uma ponte, criar um sistema. <strong>Processo</strong> é uma <strong>rotina contínua e repetitiva</strong>. Ex.: folha de pagamento, linha de produção.</p></div>
       </details>
       <details class="area">
-        <summary><span class="n">12</span>Quais são as fases do ciclo de vida de um projeto?</summary>
+        <summary><span class="n">14</span>Quais são as fases do ciclo de vida de um projeto?</summary>
         <div class="body"><p><strong>Iniciação</strong> (“definir o destino”: ideias e necessidades), <strong>planejamento</strong> (“traçar o caminho”: metas, gerente, atividades, cronograma, equipe), <strong>execução</strong> (“manter o rumo”: fazer o que foi planejado, comunicação) e <strong>finalização</strong> (“apurar e aprender”: entrega e lições aprendidas). O <strong>controle</strong> acontece do início ao fim. No gráfico, as fases se sobrepõem e a execução tem o pico mais alto.</p></div>
       </details>
       <details class="area">
-        <summary><span class="n">13</span>O que é a restrição tripla?</summary>
+        <summary><span class="n">15</span>O que é a restrição tripla?</summary>
         <div class="body"><p>São as variáveis <strong>escopo, tempo e custo</strong> (com a <strong>qualidade</strong> no centro). Mexer em uma afeta as outras: aumentar o escopo exige mais tempo ou mais dinheiro. Na abordagem preditiva o escopo é fixo; na ágil, o tempo e o custo são fixos e o escopo varia.</p></div>
       </details>
       <details class="area">
-        <summary><span class="n">14</span>O que é o PMI e o PMBOK?</summary>
+        <summary><span class="n">16</span>O que é o PMI e o PMBOK?</summary>
         <div class="body"><p>O <strong>PMI</strong> é a <strong>instituição</strong> (EUA, 1969, sem fins lucrativos) que reúne profissionais de projetos e dá certificações como a <strong>PMP</strong>. O <strong>PMBOK</strong> é o <strong>guia de boas práticas</strong> que ele publica. Na 6ª edição tem <strong>10 áreas de conhecimento</strong>, <strong>5 grupos de processos</strong> e <strong>49 processos</strong>. Seus pilares: previsibilidade, padronização, melhor tomada de decisão e visibilidade do projeto.</p></div>
       </details>
       <details class="area">
-        <summary><span class="n">15</span>Quais são as 10 áreas de conhecimento do PMBOK?</summary>
+        <summary><span class="n">17</span>Quais são as 10 áreas de conhecimento do PMBOK?</summary>
         <div class="body"><p><strong>Integração, Escopo, Cronograma, Custos, Qualidade, Recursos, Comunicações, Riscos, Aquisições e Partes Interessadas.</strong> A Integração une todas as outras e é a principal responsabilidade do gerente de projeto.</p></div>
       </details>
       <details class="area">
-        <summary><span class="n">16</span>Quais são os 5 grupos de processos?</summary>
+        <summary><span class="n">18</span>Quais são os 5 grupos de processos?</summary>
         <div class="body"><p><strong>Iniciação</strong> (2 processos, ex.: Termo de Abertura), <strong>Planejamento</strong> (24, o maior grupo), <strong>Execução</strong> (10), <strong>Monitoramento e Controle</strong> (12) e <strong>Encerramento</strong> (1). Total: 49.</p></div>
       </details>
       <details class="area">
-        <summary><span class="n">17</span>Qual a diferença entre risco e problema? Como se trata um risco?</summary>
+        <summary><span class="n">19</span>Qual a diferença entre risco e problema? Como se trata um risco?</summary>
         <div class="body"><p><strong>Risco</strong> é algo que <strong>pode acontecer</strong> (é identificado antes); <strong>problema</strong> é algo que <strong>já está acontecendo</strong>. O objetivo é aumentar a chance e o impacto dos riscos <strong>positivos</strong> e reduzir os <strong>negativos</strong>. Pela criticidade: <strong>alta</strong> pede reuniões frequentes e reserva de contingência; <strong>média</strong>, acompanhamento periódico e marcos; <strong>baixa</strong>, acompanhamento leve.</p></div>
       </details>
       <details class="area">
-        <summary><span class="n">18</span>O que é a Matriz RACI?</summary>
+        <summary><span class="n">20</span>O que é a Matriz RACI?</summary>
         <div class="body"><p>Ferramenta da área de <strong>Recursos</strong> que define papéis em cada atividade: <strong>R</strong>esponsible (executa), <strong>A</strong>ccountable (aprova e responde pela entrega; <strong>só um por atividade</strong>), <strong>C</strong>onsulted (consultado, comunicação de mão dupla) e <strong>I</strong>nformed (informado, mão única).</p></div>
       </details>
       <details class="area">
-        <summary><span class="n">19</span>Explique o SCRUM.</summary>
+        <summary><span class="n">21</span>Explique o SCRUM.</summary>
         <div class="body"><p>Framework <strong>ágil</strong> para projetos de software. <strong>Artefatos</strong> (como no slide): Product Backlog (lista do que implementar), Sprint (ciclo de 2 a 4 semanas) e Sprint Backlog (o que entra na sprint). <strong>Papéis:</strong> Product Owner (define e prioriza o backlog), Dev Team (faz o trabalho) e Scrum Master (facilitador, remove obstáculos). <strong>Reuniões:</strong> Sprint Planning, Daily Scrum, Sprint Review e Retrospective. Agilidade não é velocidade; é <strong>adaptação às mudanças</strong> com disciplina.</p></div>
       </details>
       <details class="area">
-        <summary><span class="n">20</span>Quais as diferenças entre as abordagens preditiva, adaptativa e híbrida?</summary>
+        <summary><span class="n">22</span>Quais as diferenças entre as abordagens preditiva, adaptativa e híbrida?</summary>
         <div class="body"><p><strong>Preditiva</strong> (cascata): tudo planejado no início, fases em sequência, mudanças evitadas, entrega no final; boa para requisitos estáveis, como uma ponte. <strong>Adaptativa</strong> (ágil): planejamento contínuo, entregas frequentes, cliente participa o tempo todo; boa para alta incerteza, como um app com SCRUM. <strong>Híbrida</strong>: combina as duas, ex.: contrato e orçamento preditivos com desenvolvimento em sprints. A escolha depende da incerteza, das mudanças esperadas, do cliente, de regulação e da cultura da equipe.</p></div>
       </details>
       <details class="area">
-        <summary><span class="n">21</span>Como Governança de TI e Gestão de Projetos se conectam?</summary>
+        <summary><span class="n">23</span>Como Governança de TI e Gestão de Projetos se conectam?</summary>
         <div class="body"><p>O <strong>PMBOK</strong> é um dos frameworks citados no passo 2 da implementação da governança (“escolher o framework”). A governança decide <strong>quais</strong> projetos de TI fazer e <strong>por quê</strong> (alinhamento estratégico, entrega de valor); a gestão de projetos garante que eles sejam feitos <strong>dentro do escopo, prazo e custo</strong>. A gestão de riscos aparece nas duas.</p></div>
       </details>
     </section>
@@ -1132,6 +1169,8 @@
         <li><strong>6 passos:</strong> planejar → escolher framework → plano de implementação → ambiente apropriado → operar e medir → analisar a eficácia.</li>
         <li><strong>Sucesso:</strong> alta gestão, comunicação, capacitação, resultados rápidos, stakeholders.</li>
         <li><strong>Serviços — 4 pilares:</strong> equipe, processos, parceiros, procedimentos. Objetivo: <strong>satisfação do cliente</strong>, com indicadores.</li>
+        <li><strong>SLA</strong> = o <strong>acordo</strong> (metas mensuráveis do serviço). <strong>SLM</strong> = o <strong>processo</strong> de negociar, monitorar e melhorar os SLAs.</li>
+        <li><strong>SLA melancia:</strong> verde por fora (metas cumpridas), vermelho por dentro (cliente insatisfeito).</li>
         <li><strong>Projeto</strong> = esforço <strong>temporário</strong> para um resultado <strong>único</strong>. <strong>Processo</strong> = rotina <strong>repetitiva</strong>.</li>
         <li><strong>Fases:</strong> Iniciação → Planejamento → Execução → (Controle o tempo todo) → Finalização.</li>
         <li><strong>Metáforas:</strong> Definir o destino · Traçar o caminho · Manter o rumo · Apurar e aprender.</li>
